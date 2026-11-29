@@ -1,5 +1,5 @@
 {
-  "edition": "2026-11-28",
+  "edition": "2026-11-29",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -1652,6 +1652,191 @@
         {
           "name": "Game Rant: main story missions list",
           "url": "https://gamerant.com/gta-6-main-story-missions-chapters-list/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-don-gone",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 18,
+      "date": "2026-11-29",
+      "title": "GTA 6 Don Gone walkthrough: clearing out Donnie's trailer",
+      "dek": "Brian wants it to look like Donnie skipped town. Jason packs up the trailer, deals with some unhappy visitors and gets rid of the car. Don't miss the revolver in the trunk. Spoilers are hidden.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 1"
+        ],
+        [
+          "Giver",
+          "Brian Heder"
+        ],
+        [
+          "Play as",
+          "Jason Duval"
+        ],
+        [
+          "Where",
+          "Donnie's trailer, Key Lento"
+        ],
+        [
+          "Missable",
+          "Donnie's H&L .38 revolver (car trunk)"
+        ],
+        [
+          "Reward",
+          "$200 (one guide)"
+        ],
+        [
+          "Next",
+          "Recalibration"
+        ]
+      ],
+      "body": "A short, low-pressure clean-up job after the chaos of Swamped. Most of it is searching a small trailer, then one fistfight and a drive out of town.\n## How to start\nBrian texts Jason after Swamped. Head to Donnie's trailer in Key Lento; the marker is on the map.\n## Objectives\n- Pick up Donnie's bag from the bed.\n- Pack his belongings. The game slows time and highlights each item. Look for a framed photo near the TV, a flight schedule by the Patriot Beer neon sign, his clothes, his ID, a message on his phone and a map stuck to the fridge. Guides disagree a little on exact spots, so sweep the whole room.\n- Step outside. Three of the Aviators from the earlier bar fight are waiting. You can fight them with your fists or run straight for the car.\n- Put the bag in Donnie's car and drive out of Key Lento. The road north works; one guide says the bridge south to a quiet island works too, since the game only checks that you've left the area.\n- Destroy the car. Any method counts: pour out the gas can from the trunk and light it, shoot the engine until it goes, or drive it into the sea.\n- Walk away. Brian calls and the mission ends.\n## Tips\n- Open the trunk before you torch the car. Two guides say Donnie's H&L .38 revolver is in there, a unique variant that's gone for good if the car burns with it inside. The gas can sits next to it.\n- Keep the Aviators fight to fists. Pulling a gun brings the police.\n- Pick a quiet spot for the fire and stand well back. One guide says witnesses or standing next to the wreck can stop the objective from ticking over.\n- There's an optional prompt to take one of Donnie's drugs \"for Donnie\". It costs some health for a brief stamina boost and does nothing else.\n- Taking down the flag outside is listed as a step by one guide and as an optional extra by another.\n## Optional: Donnie's Lost Drugs\nGTABase lists a side job from Brian around this point to recover Donnie's lost product. Do it before Tourist Trap if you want it, since that mission locks you out of Key Lento for a long stretch.\n## Not yet confirmed\nOne guide says Donnie's aviator sunglasses are in the bathroom and can be missed, and counts the neon sign as a collectible. Neither shows up in the other guides. Only GTABase gives a cash reward ($200).\n## What happens (spoilers)\n!! The point of the job is to make Donnie's disappearance look like he packed up and left on his own, so nothing leads back to Brian's business.\n## Next\nRecalibration, which starts with a call from Lucia and a marker on Jason's house.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Don Gone walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-don-gone-mission-walkthrough/"
+        },
+        {
+          "name": "GTABase: Don Gone",
+          "url": "https://www.gtabase.com/gta-6/missions/don-gone"
+        },
+        {
+          "name": "Beat Cop: leaving Key Lento and destroying Donnie's car",
+          "url": "https://beatcopgame.com/how-to-leave-key-lento-and-destroy-donnies-car-in-gta-6/"
+        },
+        {
+          "name": "GTABase: story missions list",
+          "url": "https://www.gtabase.com/gta-6/missions/"
+        },
+        {
+          "name": "KeenGamer: story missions in order",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-recalibration",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 19,
+      "date": "2026-11-29",
+      "title": "GTA 6 Recalibration walkthrough: beers, fishing and a cookout with Cal",
+      "dek": "A quiet day out: buy Cal a six-pack, take the boat out fishing and grill the catch. How it ends with Lucia depends on what you chose after Swamped. Spoilers are hidden.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 1"
+        ],
+        [
+          "Giver",
+          "Lucia Caminos"
+        ],
+        [
+          "Play as",
+          "Jason Duval"
+        ],
+        [
+          "Where",
+          "Liquor store, Cal's house and dock, Key Lento"
+        ],
+        [
+          "Choices",
+          "None; the ending reflects your Swamped choice"
+        ],
+        [
+          "Reward",
+          "No cash"
+        ],
+        [
+          "Next",
+          "Tourist Trap (point of no return)"
+        ]
+      ],
+      "body": "Recalibration is a breather and the game's fishing tutorial. Nothing here can really go wrong, but read the warning at the bottom before you head into the next mission.\n## How to start\nLucia calls while you're doing Don Gone (or once it's done). The marker sits on Jason's house in Key Lento and the mission starts when he gets home.\n## Objectives\n- Drive to the marked liquor store and take a six-pack from the fridge for Cal. A single can won't count. It's paid for automatically.\n- Go to Cal's place. He's out back on a lounger by the water.\n- Take his boat to the marked fishing spot, a couple of minutes out.\n- Catch fish with Cal (controls below).\n- Head back to Cal's dock, open the grill and cook three pieces of fish, turning them so both sides cook without burning.\n- Lucia leaves before eating. Follow her out to the front of the house, then drive her home to end the mission.\n## Fishing, step by step\n- Hold L2 (LT on Xbox) to ready the rod and press R2 (RT) to cast.\n- Turn the right stick clockwise to draw the lure in slowly.\n- When the rod tip dips and the controller rumbles harder, press R2 to hook the fish.\n- Push the left stick against the direction the fish is pulling, and spin the right stick to reel. Reel hardest when it tires.\n## Tips\n- Drive slowly on the way to the store if you want to hear the whole conversation.\n- Eating at the table gives a small health buff.\n## Relationship notes\nOnly one guide covers this so far, so treat it as unconfirmed. It says if Jason told Lucia about Brian's news at the end of Swamped, she backs him up here; if you let that prompt pass, the drive home turns into an argument and the relationship drops a level. The same guide says the day out earns relationship hearts.\n## Not yet confirmed\nGTABase lists one unlock as a reward without naming it; another guide says there's no cash and no unlock. One guide also says some players found the end-of-chapter lock starting as soon as Recalibration began, so save before you go home.\n## What happens (spoilers)\n!! Cal is grieving Donnie. On the boat, Jason drops the cover story he'd given Cal and tells him what the Kingfishers really did, and Cal says goodbye to his friend out on the water.\n!! Lucia later calls with word from Kat that the job with Mattia is back on, which sets up Tourist Trap.\n## Before Tourist Trap: point of no return\nTourist Trap, Home Sweet Home and Discharge Time run back to back with no free roam, and you won't control Jason again for a long time. Before you start it:\n- Make a manual save in a separate slot and don't overwrite it.\n- Put spare cash into Family Savings (guides suggest at least $5,000). Cash in your pocket doesn't survive the next stretch.\n- Finish anything you want in Key Lento. The Key Lento house is lost for good; Kenton's treasure dives, Cal's fishing and the Kingfishers hideouts come back later.\n- VGC adds that you lose access to Jason's Ultimate Edition vehicles for a while.\n## Next\nTourist Trap.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Recalibration walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-recalibration-mission-walkthrough/"
+        },
+        {
+          "name": "GTABase: Recalibration",
+          "url": "https://www.gtabase.com/gta-6/missions/recalibration"
+        },
+        {
+          "name": "The Games Wiki: Recalibration",
+          "url": "https://thegameswiki.com/gta6/wiki/recalibration"
+        },
+        {
+          "name": "VGC: read this before finishing Chapter 1",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+        },
+        {
+          "name": "GTABase: story missions list",
+          "url": "https://www.gtabase.com/gta-6/missions/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-tourist-trap",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 20,
+      "date": "2026-11-29",
+      "title": "GTA 6 Tourist Trap walkthrough: the Visitor Center bag job",
+      "dek": "Mattia's pickup job goes badly wrong. This is Chapter 1's point of no return, so save first. Then it's a long fight out as Lucia with an injured Jason. Spoilers are hidden.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 1 (point of no return)"
+        ],
+        [
+          "Giver",
+          "Lucia Caminos and Mattia"
+        ],
+        [
+          "Play as",
+          "Jason, then Lucia"
+        ],
+        [
+          "Where",
+          "Visitor Center and docks; ends at Cal's house"
+        ],
+        [
+          "Reward",
+          "No cash"
+        ],
+        [
+          "Next",
+          "Home Sweet Home"
+        ]
+      ],
+      "body": "Tourist Trap starts the end of Chapter 1. Once you begin, the game runs straight through this mission, Home Sweet Home and Discharge Time with no free roam in between.\n## Before you go\n- Make a manual save in its own slot.\n- Move spare cash into Family Savings (guides suggest $5,000 or more). Cash on hand doesn't carry over.\n- Finish what you want to do in Key Lento, including Donnie's Lost Drugs and fixing up the house. The Key Lento house is lost for good. Kenton's treasure dives, Cal's fishing and the Kingfishers hideouts return later.\n- VGC warns you also lose Jason's Ultimate Edition vehicles for a while.\n## How to start\nAfter Recalibration, Lucia lets you know the job with Mattia is on. Guides place the start at the beach at the south end of Key Lento where she's working, or at Jason's house at night. The marker reads Take Up Mattia's Offer. Don't approach until you're ready.\n## Objectives\n- Accept Mattia's job. You get disguises and a lift to the Visitor Center.\n- Find the lockers and take the bag. GTABase puts the locker on the second floor at the end of the walkway.\n- Head back to the car. Police stop you on the way; this is scripted and can't be avoided.\n- Follow the officer, then go for the bag when the shooting starts.\n- Jason is hit and control switches to Lucia. Fight your way out of the building, keeping the police off Jason, who has a pistol and follows you.\n- Reach the dock and drag Jason onto a boat while holding off the police. The mission fails if Jason dies.\n- Get out to open water, then head to Cal's house.\n## Tips\n- Lucia starts with basic health and focus here. Pick up the Moreland 850 shotgun from a downed officer on the way out of the interrogation room.\n- Take out shotgun-armed officers first; they're the biggest threat to Jason.\n- At the dock, Focus Mode (L3 + R3) highlights explosive canisters in red. Shoot them to take out police cars.\n- On the water, two guides say a hard right turn at the bridge helps shake the police boats. You can also shoot their drivers or engines.\n- Killing police is part of the story here and doesn't count against your criminal profile, but GTABase and a wiki guide say shooting civilians does.\n## Not yet confirmed\nA wiki guide says walking to the locker hand in hand earns a relationship heart. VGC suggests using any health items you're carrying, while the other guides say Lucia starts with none.\n## What happens (spoilers)\n!! The bag pickup is a police setup. Captain Méndez arrives wanting the bag for himself, and his crooked officers turn on the honest ones in the room.\n!! Jason is badly wounded going for the bag. Lucia gets him to the boat and calls Cal, who takes him to a hospital in Vice City while Lucia keeps the bag.\n!! Mattia's car is gone when they come out, leaving it unclear whether he ran or set them up.\n## Next\nHome Sweet Home, which picks up straight away as Lucia.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Tourist Trap walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-tourist-trap-mission-walkthrough/"
+        },
+        {
+          "name": "VGC: read this before finishing Chapter 1",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-1-warning-read-this-before-finishing-chapter-1-of-gta-6/"
+        },
+        {
+          "name": "GTABase: Tourist Trap",
+          "url": "https://www.gtabase.com/gta-6/missions/tourist-trap"
+        },
+        {
+          "name": "The Games Wiki: Tourist Trap",
+          "url": "https://thegameswiki.com/gta6/wiki/tourist-trap"
+        },
+        {
+          "name": "GTABase: story missions list",
+          "url": "https://www.gtabase.com/gta-6/missions/"
         }
       ]
     }
