@@ -129,6 +129,12 @@ footer.site ul{list-style:none;margin:0;padding:0}footer.site li{margin-bottom:4
 .map a text{font:800 17px var(--head);fill:var(--ink)}
 .map a:hover text,.map a:focus text{fill:var(--pinkdeep);text-decoration:underline}
 .map a:hover .pin{fill:var(--pinkdeep)}
+.map .county{font:700 11px var(--head);letter-spacing:.14em;fill:var(--teal);opacity:.75}
+.mapguide{display:block;margin:22px 0 0;padding:16px 20px;border:2px solid var(--ink);background:#fff;text-decoration:none;color:var(--ink)}
+.mapguide span{display:inline-block;background:var(--pink);color:#fff;font:800 13px/1 var(--head);text-transform:uppercase;letter-spacing:.06em;padding:5px 8px}
+.mapguide b{display:block;font:900 34px/1 var(--head);margin:10px 0 6px}
+.mapguide em{display:block;font-style:normal;color:var(--ink2);max-width:70ch}
+.mapguide:hover b{color:var(--pinkdeep)}
 .map figcaption{font-size:13.5px;color:var(--ink2);padding:6px 4px 2px}
 `;
 
@@ -147,8 +153,9 @@ footer.site ul{list-style:none;margin:0;padding:0}footer.site li{margin-bottom:4
 <path class="land" d="M18 40 H392 V96 C372 132 360 196 354 256 C349 316 330 352 300 364 C274 372 258 352 244 324 C224 284 210 236 190 190 C178 160 166 128 136 116 C104 104 52 104 18 94 Z"/>
 <ellipse class="lake" cx="268" cy="168" rx="26" ry="20"/>
 ${[[262,392,9,4],[244,400,8,3.5],[226,406,8,3.5],[208,410,7,3],[190,412,6,3],[172,413,5,2.5]].map(([cx,cy,rx,ry]) => `<ellipse class="land" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`).join("")}
+${[["LUMMOX COUNTY",112,66],["KELLY CO.",212,136],["LEONARD CO.",338,128],["VICE-DALE CO.",318,236],["MARIANA COUNTY",292,352]].map(([t,x,y]) => `<text class="county" x="${x}" y="${y}" text-anchor="middle" aria-hidden="true">${t}</text>`).join("")}
 ${pins.map(([slug, x, y, name, anchor]) => { const [lx, ly] = label(x, y, anchor); return `<a href="${slug}.html"><circle class="pin" cx="${x}" cy="${y}" r="8"/><text x="${lx}" y="${ly}" text-anchor="${anchor === "below" ? "middle" : anchor}">${esc(name)}</text></a>`; }).join("\n")}
-</svg><figcaption>Schematic only: rough positions from Rockstar's descriptions, not the in-game map. Tap a region to read about it.</figcaption></figure>`;
+</svg><figcaption>Schematic only, not the in-game map: rough positions of the six regions and five counties. Rockstar's official map is a free download on its GTA VI site. Tap a region to read about it.</figcaption></figure>`;
   };
 
   const articleCss = `
@@ -360,8 +367,9 @@ ${listItems(missions, false)}` : `
 
   const at = secById["around-town"];
   files[at.file] = page(at.file, "GTA 6 map and regions of Leonida | The Leonida Herald", "A guide to Leonida, GTA VI's state: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park.", at.id, sectionCss + mapCss, secHead(at) + `
+${bySection("around-town").filter(a => a.kind === "map-guide").map(g => `<a class="mapguide" href="${g.slug}.html"><span>Map guide</span><b>${esc(g.title)}</b><em>${esc(g.dek)}</em></a>`).join("")}
 <div class="split"><div>${listItems(bySection("around-town").filter(a => a.kind === "region"), false)}</div><div>${leonidaMap()}</div></div>
-${bySection("around-town").some(a => a.kind !== "region") ? `<h2 style="font:900 38px/1 var(--head);margin:30px 0 6px">Side quests and activities</h2>${listItems(bySection("around-town").filter(a => a.kind !== "region"), false)}` : `<div class="empty"><h2>Side quests start at launch</h2><p>Strangers, odd jobs and side activities will be listed here region by region once the game is out on November 19.</p></div>`}`);
+${bySection("around-town").some(a => a.kind !== "region" && a.kind !== "map-guide") ? `<h2 style="font:900 38px/1 var(--head);margin:30px 0 6px">Side quests and activities</h2>${listItems(bySection("around-town").filter(a => a.kind !== "region" && a.kind !== "map-guide"), false)}` : `<div class="empty"><h2>Side quests start at launch</h2><p>Strangers, odd jobs and side activities will be listed here region by region once the game is out on November 19.</p></div>`}`);
 
   const cl = secById["classifieds"];
   const tagClass = s => s === "Ultimate Edition" ? "ue" : s === "Pre-order bonus" ? "po" : "";
@@ -406,7 +414,7 @@ ${bySection("around-town").some(a => a.kind !== "region") ? `<h2 style="font:900
   const flagFor = a => `<a class="flag" href="${secById[a.section].file}">${esc(secById[a.section].name)}</a>`;
   const bylineFor = a => `By <b>The Leonida Herald</b>, ${longDate(a.date)}${a.updated && a.updated !== a.date ? ` · Updated ${longDate(a.updated)}` : ""}`;
   const cast = bySection("whos-who");
-  const regions = bySection("around-town");
+  const regions = bySection("around-town").filter(a => a.kind === "region");
   const frontLd = { "@context": "https://schema.org", "@type": "WebSite", name: "The Leonida Herald", url: SITE, description: "Independent guides to Grand Theft Auto VI." };
   files["index.html"] = head("The Leonida Herald: GTA 6 guides, characters, map and walkthroughs", "Independent, spoiler-conscious guides to Grand Theft Auto VI: characters, the map of Leonida, shops, launch guides and mission walkthroughs.", "index.html",
     `<script type="application/ld+json">${JSON.stringify(frontLd)}</script>`) + `

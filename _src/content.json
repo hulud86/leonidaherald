@@ -507,22 +507,34 @@
       "kind": "region",
       "date": "2026-11-17",
       "title": "Vice City",
-      "dek": "Leonida's neon-lit centerpiece, with art deco hotels on Ocean Beach, the busy streets of Little Cuba and a cruise port that calls itself the capital of the world.",
+      "dek": "Leonida's biggest city and the heart of GTA VI: 14 districts of beaches, neon, towers and traffic on the south-east coast, about twice the size of Los Santos.",
       "facts": [
+        [
+          "County",
+          "Vice-Dale"
+        ],
         [
           "Type",
           "Major city"
         ],
         [
-          "Known areas",
-          "Ocean Beach, Little Cuba, VC Port"
+          "Districts",
+          "14, from Downtown to Ocean Beach"
         ],
         [
-          "Feel",
-          "Nightlife, beaches, excess"
+          "Airport",
+          "VCIA, west of downtown"
+        ],
+        [
+          "Ammu-Nation",
+          "Balsero, Stockyard and Southside"
+        ],
+        [
+          "Story",
+          "Arrives late in Chapter 1"
         ]
       ],
-      "body": "Vice City returns as the heart of GTA VI. It's a modern take on the series' classic Miami-style city, swapping the 1980s for the present day while keeping the sun, the neon and the excess.\n## Places to know\n- Ocean Beach, with white sand and pastel art deco hotels\n- Little Cuba, a compact, busy neighborhood of narrow streets\n- VC Port, which bills itself as the cruise ship capital of the world\n## Getting around\nRaised freeways and crowded streets make the city slower to cross than the open countryside. Previews suggest that breaking line of sight will matter more than raw speed when you're trying to lose the police here.\n## Still to come\nAfter launch, we'll map Vice City's shops, safehouses, side activities and the best escape routes.",
+      "body": "Vice City returns as the heart of GTA VI: a present-day take on the series' Miami-style city, with the sun, the neon and the excess intact. It sits on Leonida's south-east coast in Vice-Dale County, and it's big. Guides reckon it's about twice the size of GTA V's Los Santos.\n## The districts\nThe official map names 14 districts across the mainland and Vice Beach:\n- Downtown, the skyscraper core, and Bayside on the water next to it\n- Little Cuba, Balsero and Salton, the neighborhoods west of downtown\n- Stockyard and the Decor District, the arty, warehouse-heavy north side\n- Crosstown, Rockridge and La Perle further north\n- Tequesta and Port Vice City, the cruise port that calls itself the cruise capital of the world\n- Ocean Beach and Washington Beach across the bay on Vice Beach, with the pastel art deco hotels\n## Islands and the airport\nBetween the mainland and Vice Beach sit a scatter of islands, including Starfish Island, the Rialto Islands, Catalan Key, Gloriana Key and Dalton Island. Vice City International Airport (VCIA) is west of downtown, and the town of Hamlet sits inland to the south-west.\n## Places to know\n- Nine1Nine, the nightclub where Day Release ends.\n- Ammu-Nation branches in Balsero, Stockyard and Southside, with more in Hamlet and Capri.\n- The Sahara Arena, Fleeca Field and Boone Speedway in Vice-Dale County.\n- Vice City's tallest broadcasting tower, which you can climb.\n- Public art worth finding, including a pixel fountain in Tequesta and a sculpture in Washington Beach.\n## Getting around\nRaised freeways and busy streets make the city slower to cross than the open countryside. A motorbike is handy for weaving through traffic, and a boat is often the quickest way between the islands.\n## In the story\nYou first get to Vice City on a night out in Day Release, and Chapter 1 ends at a Vice City hospital. See the Crime Beat for walkthroughs.",
       "sources": [
         {
           "name": "GamesRadar",
@@ -531,8 +543,22 @@
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "AlcastHQ: GTA 6 map",
+          "url": "https://alcasthq.com/gta-6-map/"
         }
-      ]
+      ],
+      "updated": "2026-12-02",
+      "unconfirmed": true
     },
     {
       "slug": "leonida-keys",
@@ -540,22 +566,34 @@
       "kind": "region",
       "date": "2026-11-17",
       "title": "Leonida Keys",
-      "dek": "A laid-back island chain of boat parties, dive bars and reef diving. It's also Jason's home turf.",
+      "dek": "The island chain trailing off Leonida's south coast, and where GTA VI begins: Jason's home on Key Lento, Brian's marina, dive bars, wrecks and boat parties.",
       "facts": [
+        [
+          "County",
+          "Mariana"
+        ],
         [
           "Type",
           "Tropical island chain"
         ],
         [
-          "Spotted",
-          "The Rusty Anchor dive bar"
+          "Main islands",
+          "Key Lento, Southwind, the Permit and Riquezas Keys"
+        ],
+        [
+          "Airfield",
+          "Mile Zero Air Station"
         ],
         [
           "Activities",
-          "Boating, scuba diving"
+          "Boating, scuba diving, wreck hunting"
+        ],
+        [
+          "Story",
+          "Most of Chapter 1"
         ]
       ],
-      "body": "The Leonida Keys are a string of tropical islands south of the mainland, with an easygoing pace to match. It's where Jason lives and works, so expect to spend a good part of the early game here.\n## Places to know\n- The Rusty Anchor, one of the dive bars Rockstar has highlighted\n- Bays full of boat parties\n- Brian Heder's boatyard, the base of his smuggling business\n## Things to do\nScuba diving is one of the confirmed activities, with turtles and other sea life to find, along with some hazards beneath the surface. With so much water around, boats will be one of the best ways to get around.\n## Still to come\nAfter launch, we'll add dive spots, boat locations and any Keys side jobs.",
+      "body": "The Leonida Keys are the string of islands trailing off the south of the state, part of Mariana County. The pace is easygoing, and it's where Jason lives and works, so you'll spend most of Chapter 1 here.\n## The islands\n- Key Lento, the main island and Jason's home turf, with Gambit Bay and Peregrine Bay around it.\n- Southwind further down the chain, beside Leonida Bay.\n- The Permit Keys, the Riquezas Keys, Maroon Key and Abismo Key, small islands best reached by boat.\n- Mile Zero Air Station, an airfield near the end of the chain.\n## Places to know on Key Lento\n- Jason's stilt house, which Brian Heder lets him use rent-free.\n- The Rusty Anchor, the dive bar where Jason and his friends drink.\n- Brian's marina, base for his boats and planes.\n- Island Dreams, Kenton's dive shop, which opens up wreck diving.\n- Coastal Auto Care for repairs and mods, Chuck's Tackle & Shot for guns, and a Fleeca bank branch.\n## Things to do\n- Scuba diving, with sea life, hazards and sunken treasure. Kenton's jobs start you off.\n- Fishing and boat trips; a lot of early missions involve a boat.\n- Selling to Donnie at his trailer once Clean Up After Donnie is done, and fencing goods through Brian's lockup after Lab Fees.\n- One guide hints at an underwater rescue to find in Gambit Bay.\n## In the story\nChapter 1 runs almost entirely through the Keys. Tap to reveal what happens to Jason's home here.\n!! The stilt house on Key Lento is ransacked and destroyed late in Chapter 1, so it stops being a safehouse.",
       "sources": [
         {
           "name": "GamesRadar",
@@ -564,8 +602,21 @@
         {
           "name": "GTABase: map",
           "url": "https://gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "AlcastHQ: GTA 6 map",
+          "url": "https://alcasthq.com/gta-6-map/"
         }
-      ]
+      ],
+      "updated": "2026-12-02"
     },
     {
       "slug": "grassrivers",
@@ -573,22 +624,34 @@
       "kind": "region",
       "date": "2026-11-17",
       "title": "Grassrivers",
-      "dek": "Leonida's vast wetlands, full of stilt houses, mangroves, alligators and stranger things hidden in the water.",
+      "dek": "Leonida's take on the Everglades: miles of marsh and mangrove across Mariana County, home to alligators, airboats and the Kingfishers gang.",
       "facts": [
+        [
+          "County",
+          "Mariana"
+        ],
         [
           "Type",
           "Wetlands and mangroves"
         ],
         [
-          "Wildlife",
-          "Alligators and worse"
+          "Includes",
+          "Pelican Valley, Gullet Marsh, Tola Bay"
+        ],
+        [
+          "Nearby towns",
+          "Capri, Watson Bay"
+        ],
+        [
+          "Danger",
+          "Alligators and the Kingfishers"
         ],
         [
           "Activities",
-          "Hunting, airboat rides"
+          "Hunting, airboats, fishing"
         ]
       ],
-      "body": "The Grassrivers are GTA VI's version of the Everglades: miles of marsh and mangrove forest, with buildings on stilts along the edges. It's a world away from Vice City's streets.\n## What to expect\n- Alligators are the headline attraction, and the area is a hunting spot\n- Rockstar warns of deadlier predators below the surface and some disturbing discoveries deeper in\n- Other people out here hunting are likely to be armed, so don't assume a quiet swamp is a safe one\n## Getting around\nAirboats look like the natural choice for crossing the water, and fans have spotted a hovercraft in the trailers.\n## Still to come\nAfter launch, we'll add hunting spots, hidden locations and any wetland side quests.",
+      "body": "The Grassrivers are GTA VI's version of the Everglades: miles of marsh and mangrove forest across Mariana County, with buildings on stilts along the edges. It's a world away from Vice City's streets.\n## The area\n- The Grassrivers proper, running down to Tola Bay on the coast.\n- Pelican Valley, the swamp further east, with Gullet Marsh and the Pelican River.\n- Watson Bay, a Gulf-coast town on the western edge, and Capri, an inland town with its own Ammu-Nation (Woodhatch).\n## Who's out here\nThe Kingfishers, the swamp gang Jason runs into again and again in Chapter 1, have their base west of Pelican Valley. Other people hunting out here are likely to be armed, so don't assume a quiet swamp is a safe one.\n## Things to do\n- Hunting, with alligators the headline animal. Rockstar warns of deadlier things below the surface too.\n- Airboat runs, which make crossing the wetlands quick and fun.\n- Exploring: guides point to an old plane wreck on a swamp bank in Pelican Valley.\n- At night, flyers at a bar in Hamlet send you towards Gullet Marsh. One guide calls it a nod to an old GTA San Andreas legend.\n## In the story\nSeveral Chapter 1 jobs take Jason into the swamps, including Clean Up After Donnie, Clear Skies and Swamped. See the Crime Beat for walkthroughs.",
       "sources": [
         {
           "name": "GamesRadar",
@@ -597,8 +660,22 @@
         {
           "name": "Esports.net",
           "url": "https://www.esports.net/news/where-is-gta-6-set/"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "AlcastHQ: GTA 6 map",
+          "url": "https://alcasthq.com/gta-6-map/"
         }
-      ]
+      ],
+      "updated": "2026-12-02",
+      "unconfirmed": true
     },
     {
       "slug": "port-gellhorn",
@@ -606,22 +683,30 @@
       "kind": "region",
       "date": "2026-11-17",
       "title": "Port Gellhorn",
-      "dek": "Leonida's forgotten coast: a faded resort town of empty strip malls and run-down motels, where the drug trade is filling the gap.",
+      "dek": "A faded Gulf-coast resort in Kelly County, where tired motels and closed attractions have given way to a drug economy.",
       "facts": [
+        [
+          "County",
+          "Kelly"
+        ],
         [
           "Type",
           "Faded coastal resort"
         ],
         [
-          "Spotted",
-          "Starlet Motel, Delights cabaret"
+          "Places",
+          "Starlet Motel, La Cascara Motel, Gellhorn Raceway"
         ],
         [
-          "Mood",
-          "Decline, with a new drug economy"
+          "Nearby",
+          "Wild Hog Point, Draper Island, Buckskin Swamp, Manifest Canyon"
+        ],
+        [
+          "Service",
+          "Moses registers cars here"
         ]
       ],
-      "body": "Port Gellhorn used to be a tourist destination. Now its glory days are long gone, and what's left is a stretch of tired motels, abandoned attractions and empty strip malls.\n## Places to know\n- The Starlet Motel\n- The Delights cabaret\n- Deserted strip malls and closed-down attractions\n## What's happening here\nRockstar says the drug trade has moved in to fill the economic gap, creating a new local economy. That points to plenty of criminal opportunity on Leonida's west coast.\n## Still to come\nAfter launch, we'll add Port Gellhorn's businesses, side jobs and points of interest.",
+      "body": "Port Gellhorn used to be a tourist destination on Leonida's west coast. Its glory days are long gone, and what's left is tired motels, abandoned attractions and empty strip malls. Rockstar says the drug trade has moved in to fill the gap.\n## The area\n- Port Gellhorn itself, on Borrachero Sound, with Wild Hog Point and the Crude Islands nearby.\n- Draper Island and Draper Bay offshore.\n- Buckskin Swamp to the south, and Manifest Canyon in the north of Kelly County.\n## Places to know\n- The Starlet Motel and the La Cascara Motel.\n- The Delights cabaret.\n- Gellhorn Raceway.\n- Moses, who can register cars for you, is based in town.\n## Oddities\n- Guides say a car with its alarm going off turns up near the Starlet Motel around 2 a.m. once you reach Chapter 2.\n- A monument in Manifest Canyon has symbols nobody has explained yet.\n## In the story\nTap to reveal when the story reaches the west coast.\n!! After the Chapter 1 finale, Jason and Lucia hole up at the Starlet Motel, and Chapter 2 opens there.",
       "sources": [
         {
           "name": "GamesRadar",
@@ -630,8 +715,22 @@
         {
           "name": "Mobalytics",
           "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-interactive-map"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "AlcastHQ: GTA 6 map",
+          "url": "https://alcasthq.com/gta-6-map/"
         }
-      ]
+      ],
+      "updated": "2026-12-02",
+      "unconfirmed": true
     },
     {
       "slug": "ambrosia",
@@ -639,8 +738,12 @@
       "kind": "region",
       "date": "2026-11-17",
       "title": "Ambrosia",
-      "dek": "An industrial town by Lake Leonida, built around the Allied Crystal sugar refinery and run by a local biker gang.",
+      "dek": "An industrial sugar town on the shore of Lake Leonida, dominated by the Allied Crystal refinery and run by a local biker gang.",
       "facts": [
+        [
+          "Location",
+          "Shore of Lake Leonida, central Leonida"
+        ],
         [
           "Type",
           "Industrial town"
@@ -652,9 +755,13 @@
         [
           "Power",
           "A local biker gang"
+        ],
+        [
+          "Nearby",
+          "Belville, Waning Sands, Richard Barebone State Park"
         ]
       ],
-      "body": "Despite the sweet name, there's little sweet about Ambrosia. It's a working industrial town beside Lake Leonida, and most people here depend on the Allied Crystal sugar refinery that dominates the skyline.\n## What to expect\n- Old-fashioned blue-collar values, enforced by the biker gang that controls the area\n- Factories, rail yards and heavy industry rather than beaches\n- A very different crowd from Vice City, so expect different kinds of jobs and trouble\n## Still to come\nAfter launch, we'll add Ambrosia's missions, the biker gang's role and what's worth visiting.",
+      "body": "Despite the sweet name, there's little sweet about Ambrosia. It's a working industrial town on the shore of Lake Leonida, and most people here depend on the Allied Crystal sugar refinery that dominates the skyline.\n## What to expect\n- Old-fashioned blue-collar values, enforced by the biker gang that controls the area.\n- Factories, rail yards and heavy industry rather than beaches.\n- A very different crowd from Vice City, so expect different jobs and different trouble.\n## Around the lake\n- Lake Leonida, the biggest lake in the state, with Little Hardin Island.\n- Richard Barebone State Park on the northern side.\n- The towns of Belville and Waning Sands to the east. Waning Sands has the Evergreen Mall.\n- Guides disagree about which county Ambrosia sits in: some put it in Kelly County, others in Leonard.\n## Oddities\nIn Belville, players have found what looks like the answer to a mystery photo of a house from GTA San Andreas: The Definitive Edition, hidden among the houses.\n## In the story\nThe story hadn't reached Ambrosia as of our latest walkthroughs. We'll add its missions to the Crime Beat as we cover them.",
       "sources": [
         {
           "name": "GamesRadar",
@@ -663,8 +770,22 @@
         {
           "name": "PC Gamer",
           "url": "https://www.pcgamer.com/games/grand-theft-auto/gta6-map"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "Beebom: GTA 6 map",
+          "url": "https://beebom.com/gta-6-map/"
         }
-      ]
+      ],
+      "updated": "2026-12-02",
+      "unconfirmed": true
     },
     {
       "slug": "mount-kalaga-national-park",
@@ -672,22 +793,30 @@
       "kind": "region",
       "date": "2026-11-17",
       "title": "Mount Kalaga National Park",
-      "dek": "The wild northern border of Leonida, home to hunting, fishing, kayaking, off-road trails and some deeply suspicious locals.",
+      "dek": "Leonida's northern wilderness in Lummox County: forest, hills, lakes and a gold mine, with backwoods towns and some very wary locals.",
       "facts": [
+        [
+          "County",
+          "Lummox"
+        ],
         [
           "Type",
           "National park wilderness"
         ],
         [
-          "Location",
-          "Northern border of Leonida"
+          "Towns nearby",
+          "Grayson, Bonanza, Moreau, Millport"
+        ],
+        [
+          "Landmarks",
+          "MacAlister Gold Mine, Kalaga Reservoir, Dawson Dam"
         ],
         [
           "Activities",
           "Hunting, fishing, kayaking, off-roading"
         ]
       ],
-      "body": "Mount Kalaga National Park forms Leonida's northern edge, a big stretch of forest and hills for anyone who wants to get away from the city.\n## Things to do\n- Hunting, with deer and mountain lions mentioned by Rockstar\n- Fishing and kayaking\n- Off-road trails for trucks and bikes\n## Who lives here\nThe backwoods are home to hermits and paranoid types hiding from the government. Some will make for strange encounters, and some may be dangerous.\n## Still to come\nAfter launch, we'll add the best hunting grounds, trail routes and any secrets hidden in the park.",
+      "body": "Mount Kalaga National Park forms Leonida's northern edge in Lummox County, a big stretch of forest and hills for anyone who wants to get away from the city.\n## The area\n- The park itself, in the south-west of Lummox County, with the Zephyr Islands offshore.\n- Grayson on San Malo Bay, and Bonanza and Moreau further east.\n- Millport and its basin in the far corner.\n- The MacAlister Gold Mine, Kalaga Reservoir, Dawson Dam and Lake Tallaloko.\n## Things to do\n- Hunting, with deer and mountain lions.\n- Fishing and kayaking on the lakes and rivers.\n- Off-road trails for trucks and bikes.\n## Who lives here\nThe backwoods are home to hermits and people hiding from the government. Some make for strange encounters; some may be dangerous.\n## Oddities\n- Jacob's Tavern in Millport has a nod to Red Dead Redemption 2.\n- Stone circles on the mountain have players puzzled, and nobody has explained them yet.",
       "sources": [
         {
           "name": "GamesRadar",
@@ -696,8 +825,22 @@
         {
           "name": "GTABase: map",
           "url": "https://gtabase.com/gta-6/map/"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "AlcastHQ: GTA 6 map",
+          "url": "https://alcasthq.com/gta-6-map/"
         }
-      ]
+      ],
+      "updated": "2026-12-02",
+      "unconfirmed": true
     },
     {
       "slug": "gta-6-mission-prologue",
@@ -2132,6 +2275,72 @@
           "url": "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/"
         }
       ]
+    },
+    {
+      "slug": "gta-6-map-guide",
+      "section": "around-town",
+      "kind": "map-guide",
+      "date": "2026-12-02",
+      "title": "GTA 6 map guide: Leonida's five counties, six regions and every major town",
+      "dek": "Rockstar released the full map of Leonida on launch day. Here's how the state is laid out, county by county, how big it is, and how to clear the fog for the explore-everything trophy.",
+      "facts": [
+        [
+          "Official map",
+          "Free download from Rockstar since November 19, 2026"
+        ],
+        [
+          "Counties",
+          "Vice-Dale, Mariana, Kelly, Leonard, Lummox"
+        ],
+        [
+          "Headline regions",
+          "6"
+        ],
+        [
+          "Size",
+          "About twice GTA V's map, per Rockstar"
+        ],
+        [
+          "Printed scale",
+          "1 inch to half a mile"
+        ],
+        [
+          "Trophy",
+          "The Goodtime State (explore all of Leonida)"
+        ]
+      ],
+      "body": "On launch day Rockstar put a full map of Leonida on its GTA VI website as a free poster you can download and print. It settles years of guesswork: the state is split into five counties, with the six headline regions Rockstar talked about before launch spread across them.\n## How big is it?\nRockstar describes Leonida as roughly twice the size of GTA V's map, and guides that have measured against the scale bar on the poster put it at around 60 to 70 square miles, about a third of it water. Rockstar hasn't published an official figure, so treat any exact number as an estimate. Vice City on its own is reckoned to be about twice the size of Los Santos.\n## The five counties\n## Vice-Dale County (south-east)\nHome to Vice City and Vice Beach, the airport (VCIA) west of downtown, and the inland town of Hamlet. This is where most of the city side of the story happens. See our Vice City guide for the neighborhoods.\n## Mariana County (the south)\nThe swampy, watery bottom of the state: the Grassrivers and Pelican Valley wetlands, Watson Bay on the Gulf coast, the inland town of Capri, and the Leonida Keys trailing off to the south, including Key Lento, Southwind and Mile Zero Air Station. Chapter 1 is spent almost entirely here.\n## Kelly County (the west)\nPort Gellhorn and its sounds and sandbars on the Gulf coast, Draper Island offshore, Buckskin Swamp to the south and Manifest Canyon to the north.\n## Leonard County (the north-east)\nLake Leonida, the biggest lake in the state, plus the towns of Belville and Waning Sands (home of the Evergreen Mall) and Richard Barebone State Park. Ambrosia sits on the lake's shore; guides disagree about whether it falls in Leonard or Kelly County.\n## Lummox County (the north)\nMount Kalaga National Park and the backwoods around it: the towns of Grayson, Bonanza, Moreau and Millport, the MacAlister Gold Mine, Kalaga Reservoir and Dawson Dam.\n## Clearing the fog\nThe in-game map starts covered and clears in patches as you travel. Flying is by far the quickest way to uncover it, because passing over a patch clears the whole thing. Work through one region at a time instead of zigzagging, keep an eye on fuel, and clearing everything earns the trophy The Goodtime State.\n## Things to look out for\nPlayers are still finding references and oddities around the map. A few that guides have flagged so far, with no spoilers:\n- An Ocean Beach hotel that's a nod to GTA: Vice City.\n- A tavern in Millport with a nod to Red Dead Redemption 2.\n- Flyers at a bar in Hamlet that point to Gullet Marsh after dark.\n- Stone circles on Mount Kalaga and a strange monument in Manifest Canyon, both still unexplained.\n## Region guides\nFor what to do in each area, see our guides to Vice City, the Leonida Keys, the Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga National Park.",
+      "sources": [
+        {
+          "name": "Rockstar Games: GTA VI",
+          "url": "https://www.rockstargames.com/VI"
+        },
+        {
+          "name": "RockstarINTEL: full map revealed",
+          "url": "https://rockstarintel.com/full-gta-vi-map-officially-revealed/"
+        },
+        {
+          "name": "PowerPyx: full world map",
+          "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/"
+        },
+        {
+          "name": "DLCompare: map guide",
+          "url": "https://www.dlcompare.com/gaming-news/gta-6-map-guide-5-counties-14-vice-city-districts-secrets-92710"
+        },
+        {
+          "name": "AlcastHQ: GTA 6 map",
+          "url": "https://alcasthq.com/gta-6-map/"
+        },
+        {
+          "name": "Grand Leonida: official map explained",
+          "url": "https://grandleonida.com/guides/leonida-map-explained/"
+        },
+        {
+          "name": "Beebom: GTA 6 map",
+          "url": "https://beebom.com/gta-6-map/"
+        }
+      ],
+      "unconfirmed": true
     }
   ],
   "shops": [
