@@ -153,7 +153,7 @@ footer.site ul{list-style:none;margin:0;padding:0}footer.site li{margin-bottom:4
 <path class="land" d="M18 40 H392 V96 C372 132 360 196 354 256 C349 316 330 352 300 364 C274 372 258 352 244 324 C224 284 210 236 190 190 C178 160 166 128 136 116 C104 104 52 104 18 94 Z"/>
 <ellipse class="lake" cx="268" cy="168" rx="26" ry="20"/>
 ${[[262,392,9,4],[244,400,8,3.5],[226,406,8,3.5],[208,410,7,3],[190,412,6,3],[172,413,5,2.5]].map(([cx,cy,rx,ry]) => `<ellipse class="land" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/>`).join("")}
-${[["LUMMOX COUNTY",112,66],["KELLY CO.",212,136],["LEONARD CO.",338,128],["VICE-DALE CO.",318,236],["MARIANA COUNTY",292,352]].map(([t,x,y]) => `<text class="county" x="${x}" y="${y}" text-anchor="middle" aria-hidden="true">${t}</text>`).join("")}
+${[["LUMMOX COUNTY",112,66],["KELLY CO.",212,136],["LEONARD CO.",338,128],["VICE-DALE CO.",318,236],["MARIANA CO.",292,336]].map(([t,x,y]) => `<text class="county" x="${x}" y="${y}" text-anchor="middle" aria-hidden="true">${t}</text>`).join("")}
 ${pins.map(([slug, x, y, name, anchor]) => { const [lx, ly] = label(x, y, anchor); return `<a href="${slug}.html"><circle class="pin" cx="${x}" cy="${y}" r="8"/><text x="${lx}" y="${ly}" text-anchor="${anchor === "below" ? "middle" : anchor}">${esc(name)}</text></a>`; }).join("\n")}
 </svg><figcaption>Schematic only, not the in-game map: rough positions of the six regions and five counties. Rockstar's official map is a free download on its GTA VI site. Tap a region to read about it.</figcaption></figure>`;
   };
