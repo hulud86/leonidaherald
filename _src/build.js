@@ -38,6 +38,10 @@ a{color:var(--teal);text-underline-offset:3px}a:hover{color:var(--pinkdeep)}
 .spoiler summary{cursor:pointer;font:800 18px/1 var(--head);color:var(--pink);padding:12px 0;text-transform:uppercase;letter-spacing:.04em}
 .spoiler[open] summary{border-bottom:1px solid var(--paper2);margin-bottom:10px}
 .unconfirmed{border-left:6px solid var(--teal);background:#fff;padding:10px 14px;margin:0 0 18px;font-size:17px}
+.photo{margin:0 0 16px;border:2px solid var(--ink);background:#fff}
+.photo img{display:block;width:100%;height:auto}
+.photo figcaption{font-size:13px;color:var(--ink2);padding:6px 8px}
+img.mug.pic{object-fit:cover;padding:0}
 /* masthead */
 .mast{padding:22px 0 0}
 .mast .ears{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:14.5px;color:var(--ink2)}
@@ -281,6 +285,8 @@ ${script || ""}
 `;
 
   const files = {};
+  // Optional picture: a = {image: {src: "images/x.jpg", alt: "...", credit: "..."}}
+  const pic = (a, cls) => a.image ? `<img class="${cls}" src="${esc(a.image.src)}" alt="${esc(a.image.alt || a.title)}" loading="lazy">` : "";
 
   // Article pages
   for (const a of content.articles) {
@@ -327,7 +333,7 @@ ${bodyHtml}
     </div>
   </article>
   <aside class="glance" aria-label="At a glance">
-    ${a.kind === "character" ? `<div class="mug" aria-hidden="true">${esc(initials(a.title))}</div>` : ""}
+    ${a.image ? `<figure class="photo">${pic(a, "")}${a.image.credit ? `<figcaption>${esc(a.image.credit)}</figcaption>` : ""}</figure>` : a.kind === "character" ? `<div class="mug" aria-hidden="true">${esc(initials(a.title))}</div>` : ""}
     <div class="box"><h2>At a glance</h2><dl>${(a.facts || []).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>
   </aside>
 </div>
@@ -336,7 +342,7 @@ ${bodyHtml}
   }
 
   // Section pages
-  const listItems = (list, withMug) => `<ul class="list${withMug ? "" : " plain"}">${list.map(a => `<li><a href="${a.slug}.html">${withMug ? `<div class="mug" aria-hidden="true">${esc(initials(a.title))}</div>` : ""}<div><b>${esc(a.title)}</b><span>${esc(a.dek)}</span></div></a></li>`).join("")}</ul>`;
+  const listItems = (list, withMug) => `<ul class="list${withMug ? "" : " plain"}">${list.map(a => `<li><a href="${a.slug}.html">${withMug ? (a.image ? pic(a, "mug pic") : `<div class="mug" aria-hidden="true">${esc(initials(a.title))}</div>`) : ""}<div><b>${esc(a.title)}</b><span>${esc(a.dek)}</span></div></a></li>`).join("")}</ul>`;
   const secHead = s => `<div class="sechead"><h1>${esc(s.name)}</h1><p>${esc(s.blurb)}</p></div>`;
 
   const ww = secById["whos-who"];
@@ -434,7 +440,7 @@ ${masthead("front")}
   </section>
   <section class="block" aria-labelledby="poi-h">
     <header><h2 id="poi-h">Persons of interest</h2><a href="whos-who.html">All characters in Who's Who</a></header>
-    <div class="poi">${cast.map(c => `<a href="${c.slug}.html"><div class="mug" aria-hidden="true">${esc(initials(c.title))}</div><div><b>${esc(c.title.replace(/ \(.*\)/, ""))}</b><span>${esc(c.dek.split(/[:.]/)[0])}</span></div></a>`).join("")}</div>
+    <div class="poi">${cast.map(c => `<a href="${c.slug}.html">${c.image ? pic(c, "mug pic") : `<div class="mug" aria-hidden="true">${esc(initials(c.title))}</div>`}<div><b>${esc(c.title.replace(/ \(.*\)/, ""))}</b><span>${esc(c.dek.split(/[:.]/)[0])}</span></div></a>`).join("")}</div>
   </section>
   <section class="block" aria-labelledby="town-h">
     <header><h2 id="town-h">Around town</h2><a href="around-town.html">The full regional guide</a></header>

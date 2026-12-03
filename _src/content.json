@@ -126,41 +126,62 @@
       "kind": "character",
       "date": "2026-11-17",
       "title": "Jason Duval",
-      "dek": "One of GTA VI's two playable leads: an Army veteran from a family of hustlers, doing jobs for drug runners in the Keys and looking for a way out.",
+      "dek": "One of GTA VI's two playable leads: an Army veteran scraping by in the Leonida Keys on smuggling work for his landlord, until Lucia comes home and one job changes everything.",
       "facts": [
         [
           "Role",
           "Playable protagonist"
         ],
         [
-          "Partner",
-          "Lucia Caminos"
+          "First played",
+          "Gone Fishing, Chapter 1"
         ],
         [
-          "Known associates",
-          "Brian Heder, Cal Hampton"
+          "Home at the start",
+          "Stilt house on Key Lento, rent-free from Brian Heder"
         ],
         [
-          "Home turf",
-          "Leonida Keys"
+          "Car",
+          "'70 Ganado"
+        ],
+        [
+          "Strengths",
+          "Guns, boats and planes"
+        ],
+        [
+          "Circle",
+          "Lucia Caminos, Cal Hampton, Brian and Lori Heder, Donnie"
+        ],
+        [
+          "Played by",
+          "Dylan Rourke (widely reported, not confirmed by Rockstar)"
         ]
       ],
-      "body": "Jason is one of the two characters you play in GTA VI. Rockstar's profile describes a man who grew up surrounded by grifters and small-time crooks, joined the Army to get away from a rough youth, and came home to find the same life waiting for him. These days he does work for drug runners in the Keys.\n## What we know\n- He lives in a property owned by Brian Heder, an old-school smuggler, and helps Brian out in return.\n- His friend Cal Hampton is part of the same circle around Brian.\n- His relationship with Lucia Caminos is at the heart of the story. The trailers frame them as a criminal couple, and many fans compare them to Bonnie and Clyde.\n- The trailers suggest the pair end up working with veteran bank robber Raul Bautista.\n## His missions\nJason's story starts with Gone Fishing, the second mission, where he and Cal collect a drop for a pilot named Donnie. See the Crime Beat for our walkthrough.\n## Still to come\nWe'll add more of his story missions, safehouses and key moments to this page after launch, with spoilers hidden behind a tap.",
+      "body": "Jason Duval is one of the two characters you play in GTA VI, and you spend most of Chapter 1 in his shoes. He grew up around con artists and small-time crooks, joined the Army to get away from a rough adolescence, and drifted back into the same kind of life once he was out. When the story begins he's living in the Leonida Keys, doing whatever his landlord needs.\n## Who he is\nJason is calm under pressure and capable with a gun, a boat or a plane, which is why the people around him keep handing him the hard jobs. He's far less sure of himself when it comes to settling down and what comes next. Rockstar's own description sums him up as a man who wants an easy life and keeps finding that it only gets harder.\n## Life in the Keys\n- He lives rent-free in a stilt house on Key Lento owned by Brian Heder, an old-school smuggler. In return he collects Brian's rents, fixes things for his tenants and helps move product.\n- His best friend Cal Hampton works the same circle, and many early jobs are the two of them together.\n- He drives a battered '70 Ganado, which gets a free respray early in the story at Coastal Auto Care.\n- Brian's pilot Donnie keeps getting into trouble, and Jason is usually the one sent to sort it out.\n## Jason and Lucia\nJason and Lucia Caminos were together before she went to prison, and he's been waiting for her to get out. Much of Chapter 1 is about him getting ready for her homecoming, and once she's back the two of them work as a team. Your choices in conversations and optional moments shape how close they are.\n## His story so far\nThese are the major turns in Jason's story through the start of Chapter 2. Tap to reveal.\n!! Jason's work for Brian turns deadly when the Kingfishers gang kills Donnie and grabs Brian's wife, Lori, during the Swamped mission. Afterwards Brian announces he's getting out of the drug business.\n!! Jason later tells Cal the truth about how Donnie died, and the two say goodbye to him out on the water.\n!! The Visitor Center job in Tourist Trap is a setup run by a crooked police captain, Méndez. Jason is badly wounded and Cal rushes him to a hospital in Vice City.\n!! While he's in hospital his stilt house is ransacked and destroyed, so the Key Lento home you've been using is gone for good.\n!! Lucia breaks him out of the hospital under fire, and the pair flee west to a motel in Kelly County. The news names them as the people behind the Visitor Center shootout.\n## Where to start\nJason's first mission is Gone Fishing, straight after the Prologue. Our Crime Beat has every story mission so far in order, with the spoilers hidden.",
       "sources": [
+        {
+          "name": "Rockstar Games: GTA VI",
+          "url": "https://www.rockstargames.com/VI"
+        },
+        {
+          "name": "Vice City Times: Jason Duval",
+          "url": "https://vicecitytimes.com/gta-vi/characters/jason-duval/"
+        },
+        {
+          "name": "GTA 6 Bible: Jason Duval",
+          "url": "https://gta6bible.com/characters/jason-duval/"
+        },
+        {
+          "name": "Tech4Gamers: Jason Duval",
+          "url": "https://gta.tech4gamers.com/gta-6/characters/jason-duval/"
+        },
         {
           "name": "Game Informer",
           "url": "https://www.gameinformer.com/2025/05/06/rockstar-details-9-of-grand-theft-auto-vi-presumably-many-many-characters"
-        },
-        {
-          "name": "Push Square",
-          "url": "https://www.pushsquare.com/news/2025/05/meet-the-cast-of-gta-6-ps5s-craziest-group-of-criminal-misfits-yet"
-        },
-        {
-          "name": "GTABase: characters",
-          "url": "https://gtabase.com/gta-6/characters"
         }
       ],
-      "updated": "2026-11-19"
+      "updated": "2026-12-02",
+      "unconfirmed": true
     },
     {
       "slug": "lucia-caminos",
@@ -168,41 +189,61 @@
       "kind": "character",
       "date": "2026-11-17",
       "title": "Lucia Caminos",
-      "dek": "GTA VI's other lead: a fighter fresh out of Leonida Penitentiary, chasing the better life her mother wanted for the family.",
+      "dek": "GTA VI's other lead: a fighter fresh out of prison, determined to build the life her mother wanted, and the one who takes charge when everything goes wrong.",
       "facts": [
         [
           "Role",
           "Playable protagonist"
         ],
         [
-          "Partner",
-          "Jason Duval"
+          "First played",
+          "The Prologue, Chapter 1"
+        ],
+        [
+          "Before the story",
+          "Served time in Leonida Penitentiary"
         ],
         [
           "Family roots",
           "Liberty City"
         ],
         [
-          "Backstory",
-          "Served time in Leonida Penitentiary"
+          "Strengths",
+          "Hand-to-hand fighting, driving"
+        ],
+        [
+          "Circle",
+          "Jason Duval, her friend Kat, Mattia Tauro"
+        ],
+        [
+          "Played by",
+          "Manni L. Perez (confirmed by her Game Awards 2026 nomination)"
         ]
       ],
-      "body": "Lucia is GTA VI's second playable character, and the first woman to lead a GTA game in the modern era. Her father taught her to fight from a young age. According to Rockstar's profile, that toughness landed her in Leonida Penitentiary after she fought for her family, and she got out partly through luck.\n## What we know\n- Her family's story stretches back to Liberty City, the series' take on New York. Her mother has wanted a better life for them ever since.\n- She and Jason are a couple, and the game is built around the two of them deciding how far to go together.\n- The trailers show her alongside Jason in heists and robberies, apparently including jobs set up by Raul Bautista.\n## Her missions\nHer story starts in the Prologue, the game's first mission; see the Crime Beat for our walkthrough.\n## Still to come\nWe'll add more of her story missions, key choices and side content after launch. Major plot points will be hidden behind a spoiler tap, so you can read this page safely at any point in the game.",
+      "body": "Lucia Caminos is GTA VI's second playable character and the first woman to lead a main GTA story. You meet her first: the game opens with her in a prison cell. Her father taught her to fight almost as soon as she could walk, and Rockstar describes fighting for her family as what landed her in Leonida Penitentiary.\n## Who she is\nLucia is the more decisive half of the couple. Where Jason tends to react to whatever comes at him, she makes plans and pushes for them. She wants the good life her mother dreamed about back in Liberty City, and she intends to get it through smart choices rather than luck.\n## Back on the outside\n- She comes out of prison on parole, wearing an ankle monitor at first and dealing with surprise visits from her parole officer.\n- Jason picks her up on release and she moves into his house on Key Lento.\n- Her closest friend is Kat, whom she knew inside. Kat's boyfriend Mattia Tauro is the one who brings the couple their first big outside job.\n- She has big plans for her and Jason, starting with trying to buy his house from Brian.\n## Playing as Lucia\nYou play as Lucia in the Prologue and then more and more as the story goes on. She's strong in a fistfight and a confident driver, and from the end of Chapter 1 the story often hands her the lead.\n## Her story so far\nThe major turns in Lucia's story through the start of Chapter 2. Tap to reveal.\n!! The Prologue reveals why she went to prison: she left her young son, Tommy, at a coffee shop while she took part in a robbery. She was arrested, and Tommy was taken into child welfare. Getting back to him drives her.\n!! When the Visitor Center job goes wrong and Jason is shot, Lucia gets him out, keeps hold of the bag and slips through a police manhunt on Key Lento.\n!! She then fights her way into the Vice City hospital to break Jason out, and the two escape in an ambulance.\n!! At the motel in Kelly County she opens the bag and finds an old statue and a hard drive. Both look like they'll matter later.\n## Where to start\nLucia's story begins in the Prologue, the first mission of the game. See the Crime Beat for every story mission so far, with spoilers hidden.",
       "sources": [
         {
-          "name": "Game Informer",
-          "url": "https://www.gameinformer.com/2025/05/06/rockstar-details-9-of-grand-theft-auto-vi-presumably-many-many-characters"
+          "name": "Rockstar Games: GTA VI",
+          "url": "https://www.rockstargames.com/VI"
         },
         {
-          "name": "Push Square",
-          "url": "https://www.pushsquare.com/news/2025/05/meet-the-cast-of-gta-6-ps5s-craziest-group-of-criminal-misfits-yet"
+          "name": "Insider Gaming: Lucia actress revealed",
+          "url": "https://insider-gaming.com/gta-6-lucia-actress-officially-revealed-during-2026-game-awards-nominations/"
         },
         {
-          "name": "GTABase: characters",
-          "url": "https://gtabase.com/gta-6/characters"
+          "name": "SVG: Who plays Lucia",
+          "url": "https://www.svg.com/2321223/lucia-caminos-gta-6-actress-manni-l-perez/"
+        },
+        {
+          "name": "Red Bull: Lucia in GTA 6",
+          "url": "https://www.redbull.com/int-en/gta-6-lucia-caminos"
+        },
+        {
+          "name": "Mobalytics: Jason and Lucia's backstory",
+          "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-jason-lucia-backstory"
         }
       ],
-      "updated": "2026-11-19"
+      "updated": "2026-12-02"
     },
     {
       "slug": "cal-hampton",
@@ -210,7 +251,7 @@
       "kind": "character",
       "date": "2026-11-17",
       "title": "Cal Hampton",
-      "dek": "Jason's homebody friend, who'd rather sit at home with a beer, eavesdrop on the Coast Guard and read up on conspiracy theories.",
+      "dek": "Jason's best friend: a homebody and part-time conspiracy theorist who gets dragged into Brian's smuggling jobs, and comes through when it counts.",
       "facts": [
         [
           "Role",
@@ -225,11 +266,19 @@
           "Brian Heder"
         ],
         [
+          "Home",
+          "Key Lento, with his own dock"
+        ],
+        [
           "Hobby",
           "Listening in on Coast Guard radio"
+        ],
+        [
+          "Gives missions",
+          "Unwanted Attention, Feng Shui"
         ]
       ],
-      "body": "Cal is Jason's friend and another member of Brian Heder's circle in the Keys. Where Jason wants something bigger, Cal is happy where he is: at home, with a few beers, listening to Coast Guard radio traffic and browsing the stranger corners of the internet.\n## What we know\n- Rockstar plays him as the paranoid one, the kind of guy who half-believes everything he reads online.\n- Monitoring Coast Guard communications would be a handy skill for anyone moving goods by boat, which hints at how he might help the crew.\n- His comfortable routine looks likely to be disrupted once Jason and Lucia's plans pick up speed.\n## Still to come\nAfter launch, we'll note the missions Cal appears in and anything he unlocks, such as information, jobs or equipment.",
+      "body": "Cal is Jason's closest friend and another member of Brian Heder's circle in the Keys. Where Jason wants something bigger, Cal is happy at home with a few beers, the Coast Guard radio and the stranger corners of the internet.\n## Who he is\n- He's the paranoid one, the kind of guy who half-believes everything he reads online. That makes him funny company and occasionally useful.\n- Listening in on the Coast Guard is a handy habit for anyone moving goods by boat.\n- He's loyal: he'll help Jason with anything from a stolen car to moving furniture.\n## Missions with Cal\n- Gone Fishing: Cal rides along on Jason's first job, a drug pickup off the Keys.\n- Unwanted Attention: Cal takes Jason to lift a car out of a police impound, which introduces the police scanner.\n- Feng Shui: Cal decides Jason's house isn't ready for Lucia and the two rearrange it.\n- Recalibration: a quiet day of beers, fishing and a cookout at Cal's place.\n## His story so far\nTap to reveal.\n!! Cal is close to Brian's pilot Donnie and takes his death hard. On the fishing trip in Recalibration, Jason finally tells him what really happened, and Cal says goodbye to his friend out on the water.\n!! When Jason is shot at the Visitor Center, it's Cal who drives him to a hospital in Vice City.",
       "sources": [
         {
           "name": "VGC",
@@ -238,8 +287,17 @@
         {
           "name": "Game Informer",
           "url": "https://www.gameinformer.com/2025/05/06/rockstar-details-9-of-grand-theft-auto-vi-presumably-many-many-characters"
+        },
+        {
+          "name": "Vice City Times: Jason Duval",
+          "url": "https://vicecitytimes.com/gta-vi/characters/jason-duval/"
+        },
+        {
+          "name": "GTA 6 Bible: Jason Duval",
+          "url": "https://gta6bible.com/characters/jason-duval/"
         }
-      ]
+      ],
+      "updated": "2026-12-02"
     },
     {
       "slug": "boobie-ike",
@@ -395,7 +453,7 @@
       "kind": "character",
       "date": "2026-11-17",
       "title": "Brian Heder",
-      "dek": "An old-school smuggler from the Keys' glory days who still moves product through his boatyard, and Jason's landlord.",
+      "dek": "Old-school Keys smuggler, Jason's landlord and the man behind most of Chapter 1's jobs, until losing his pilot makes him think about getting out.",
       "facts": [
         [
           "Role",
@@ -403,7 +461,7 @@
         ],
         [
           "Base",
-          "A boatyard in the Keys"
+          "His marina on Key Lento"
         ],
         [
           "Wife",
@@ -411,10 +469,18 @@
         ],
         [
           "Ties",
-          "Jason Duval, Cal Hampton"
+          "Jason Duval, Cal Hampton, Donnie"
+        ],
+        [
+          "Gives missions",
+          "Lab Fees, Pipework, Hey Arnold!, Down to Earth, Swamped, Don Gone"
+        ],
+        [
+          "Fence",
+          "His lockup buys stolen goods after Lab Fees"
         ]
       ],
-      "body": "Brian ran drugs during the golden age of smuggling in the Keys and never really stopped. He still moves product through his boatyard, though these days he prefers to have other people do the dirty work.\n## What we know\n- Jason lives in one of Brian's properties and does jobs for him in return.\n- Cal Hampton is one of his associates.\n- His third wife, Lori, works with him at the boatyard.\n- He's one of the first faces you see in the second trailer, which suggests he plays an early role in Jason's story.\n## Still to come\nAfter launch, we'll add the jobs Brian gives you, where to find his boatyard, and how his story connects to the main plot.",
+      "body": "Brian ran drugs during the golden age of smuggling in the Keys and never really stopped. He still moves product by boat and plane from his marina on Key Lento, though these days he'd rather other people did the dirty work. For most of Chapter 1 that means Jason.\n## Who he is\n- Jason lives rent-free in one of Brian's properties, a stilt house on Key Lento, and works off the rent by collecting from Brian's other tenants and running his errands.\n- His third wife, Lori, is part of the business.\n- His pilot Donnie flies product for him, and Donnie's habit of getting into trouble drives several missions.\n- After Lab Fees, Brian's lockup becomes a place to sell stolen goods.\n## Jobs from Brian\n- Lab Fees and Pipework: collecting rent from tenants who'd rather not pay.\n- Hey Arnold!: tracking down a man who has stopped returning Brian's calls, ending with the game's first big choice.\n- Down to Earth: a seaplane pickup and three drops with Lucia, Jason's first real flying mission.\n- Swamped and Don Gone: the fallout from a deal gone wrong with the Kingfishers.\n## His story so far\nTap to reveal.\n!! A meeting with the Kingfishers in Swamped turns out to be an ambush. Donnie is dead, and the gang grabs Lori during the escape, which sets off the chase that ends the mission.\n!! Afterwards Brian says he's done with the drug business, and Lori backs him. He then has Jason make Donnie's disappearance look like Donnie simply left town.\n!! Lucia's plan to buy Jason's house from Brian never gets off the ground.",
       "sources": [
         {
           "name": "Insider Gaming",
@@ -423,8 +489,17 @@
         {
           "name": "GTABase: characters",
           "url": "https://gtabase.com/gta-6/characters"
+        },
+        {
+          "name": "Vice City Times: Jason Duval",
+          "url": "https://vicecitytimes.com/gta-vi/characters/jason-duval/"
+        },
+        {
+          "name": "GTA 6 Bible: Jason Duval",
+          "url": "https://gta6bible.com/characters/jason-duval/"
         }
-      ]
+      ],
+      "updated": "2026-12-02"
     },
     {
       "slug": "vice-city",

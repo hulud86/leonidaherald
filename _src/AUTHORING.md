@@ -38,3 +38,8 @@ Shops go in `shops` (`name`, `where`, `status`, `note`) with `shopSources`.
 3. Shop stock and prices for the Classifieds page.
 4. Strategy guides (money, weapons, vehicles, heists, beginner tips).
 5. Keep existing pages accurate (character pages, launch and editions guides).
+
+## Pictures
+- An article can carry an optional `image`: `{"src": "images/<file>.jpg", "alt": "...", "credit": "..."}`. Put the file in the repo's `images/` folder. On character pages it replaces the initials block, in the At a glance column, the Who's Who list and the front page.
+- Only use pictures the site owner has supplied: their own console screenshots, or images they've confirmed they have the right to use. Never download images from other websites, including Rockstar's, and never use a picture that shows a story spoiler.
+- Keep files small (under about 300 KB, around 1200 px wide) and always write alt text.
