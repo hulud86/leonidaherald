@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-04",
+  "edition": "2026-12-05",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -2524,6 +2524,182 @@
         {
           "name": "GIGA: Moses solution (German)",
           "url": "https://www.giga.de/games/gta-6-moses-27-loesung-mit-dem-slim-jim-autos-knacken--01M8PQX6DT3F9JW3DP0BT543XP"
+        },
+        {
+          "name": "VGC: Chapter 2 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-daily-driver",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 28,
+      "date": "2026-12-05",
+      "title": "GTA 6 Daily Driver walkthrough: stealing the '82 Crawler for Moses",
+      "dek": "Moses sends Lucia to take back a white '82 Crawler from customers who never paid. It's short, and it ends with a free garage and the real estate app.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 2"
+        ],
+        [
+          "Giver",
+          "Moses"
+        ],
+        [
+          "Play as",
+          "Lucia"
+        ],
+        [
+          "Where",
+          "Near Moses's garage, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "A text from Moses after the Moses mission"
+        ],
+        [
+          "Reward",
+          "$1,250, plus $500 if the car is in good shape; Port Gellhorn garage; Vice City Real Estate app"
+        ],
+        [
+          "Next",
+          "Slam Dunk"
+        ]
+      ],
+      "body": "Daily Driver is the first car job Moses gives Lucia. It takes a few minutes, but the garage you get at the end is worth having.\n## How it starts\nSoon after the Moses mission, Moses texts Lucia a photo of the car he wants. That puts the mission on your map. PowerPyx and GTABase describe the car as an '82 Canis Crawler, taken back from customers who didn't pay for it.\n## Objectives\n- Head to the search area. The Crawler is a white jeep near the middle of it. GTABase and PowerPyx place it by the old Traders' Union building; VGC describes the spot as a scrap yard.\n- If you're not sure which car it is, check the photo in Moses's text.\n- Deal with the guards. A few armed men hang around the car. You can fight them, or just get in and drive off. VGC says you can hop the fence and sneak up on the car if you'd rather avoid a fight.\n- Drive out through the gate and take the Crawler to Moses's garage in Port Gellhorn. It's a short drive. Pull into the garage to finish.\n## Tips\n- The bonus depends on the car's condition, so drive carefully on the way back. Shooting near the car or rushing past the guards risks dents.\n- If you go in quietly, the guards don't get the chance to shoot up the jeep.\n## Rewards\n- PowerPyx and GTABase both give $1,250 for the delivery and $500 more if the Crawler arrives in good condition.\n- Moses gives Lucia the Port Gellhorn garage shortly afterwards, so you can store more cars.\n- The Vice City Real Estate app appears on your phone. You use it to buy more garages.\n## After this mission\nMoses later texts the locations of other wanted cars to steal and bring back. VGC says these jobs don't pay much, and that the same kind of job returns later with supercars.\n## Not yet confirmed\nGTABase's own summary box lists \"up to $1,375\", which doesn't match the $1,250 plus $500 in its walkthrough text or PowerPyx's figures. Guides also disagree about the order: VGC and GIGA put Daily Driver before Slam Dunk, while PowerPyx lists Slam Dunk first. The two don't depend on each other, so you can probably do either first.\n## Next\nSlam Dunk: Dunk has a plan to get proper painkillers for Jason.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Daily Driver walkthrough",
+          "url": "https://videogameschronicle.com/guide/gta-6-daily-driver-mission-walkthrough"
+        },
+        {
+          "name": "GTABase: Daily Driver",
+          "url": "https://www.gtabase.com/gta-6/missions/daily-driver"
+        },
+        {
+          "name": "PowerPyx: Daily Driver walkthrough",
+          "url": "https://www.powerpyx.com/?p=369770"
+        },
+        {
+          "name": "VGC: Chapter 2 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-slam-dunk",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 29,
+      "date": "2026-12-05",
+      "title": "GTA 6 Slam Dunk walkthrough: Dr. Bill, the docks and the airstrip shootout",
+      "dek": "Dunk's plan to get Jason real painkillers goes wrong twice. Get the escape and the shootout right, and Dunk becomes a fence for Lucia. Spoilers are hidden.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 2"
+        ],
+        [
+          "Giver",
+          "Dunk"
+        ],
+        [
+          "Play as",
+          "Lucia"
+        ],
+        [
+          "Where",
+          "Dunk's trailer, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "Calls from Dunk after the earlier Chapter 2 missions"
+        ],
+        [
+          "Reward",
+          "Dunk as a fence; $1,700 from Dunk the next day; two robbery tips"
+        ],
+        [
+          "Next",
+          "Breakfast Run"
+        ]
+      ],
+      "body": "Slam Dunk is the end of the hunt for Jason's painkillers that started in Girl's Trip. It has a tricky escape and the toughest gunfight of the chapter so far.\n## How it starts\nOnce the earlier Chapter 2 missions are done, Dunk starts calling. The mission appears at his trailer in Port Gellhorn.\n## Before you go\nGIGA recommends topping up Lucia first by eating, drinking water or using the exercise options at the motel, since extra health helps in the shootout. Bring Zombix for healing.\n## Objectives\n- Talk to Dunk outside his trailer, then follow him to a small shop where a doctor he knows turns up.\n- Wait by the bins with Dunk. The game skips ahead to evening, whatever time you started.\n- Go in and talk to Dr. Bill. He won't help, so Dunk forces him into the car.\n- Drive to the docks, where the Kolts gang is waiting. Follow their man slowly to the office.\n- When things go bad, reverse straight out and only then turn the car around. VGC warns that driving forward here will almost certainly get you killed.\n- Lose the Kolts. Sharp turns help, and the markers at the edge of the screen show how close they are.\n- When Bill makes a run for it, stop, catch him and put him back in the car. PowerPyx and GIGA say he ends up in the boot.\n- Drive to the meeting spot southwest of Port Gellhorn, near the airstrip. GIGA calls it Wild Hog Point and says the side road is easy to miss at night.\n- Survive the shootout, then go into the main building and find Dunk.\n- Drive Dunk back to his trailer. Lucia takes the pills to Jason and the mission ends outside the motel.\n## The shootout\n- Stay behind your car and pick enemies off one at a time. Many carry SMGs or assault rifles, so don't push forward.\n- Use Focus Mode to spot them. GIGA warns there's one on a roof and more waiting inside the building.\n- Heal with Zombix as you go, and loot bodies for ammo, cash and better guns.\n- For the drive home, leave your wrecked car and take one of the gang's vehicles. GIGA suggests the Imponte '82 Ruiner if you don't have a good car yet.\n## Rewards\n- Dunk offers to sell stolen goods for you on the drive back, which unlocks him as a fence. GIGA says you drop bags in the boot of the old car behind his trailer.\n- PowerPyx and GIGA both say Dunk sends $1,700 through BuckMe the next day.\n- Dunk's call also marks two robbery locations on the map. GIGA names them as Scattered Pines and Lost Vista.\n- Searching one particular body after the shootout pays about $1,000 (PowerPyx) or a little over $1,100 (GIGA). The spoiler section explains whose.\n## What happens (spoilers)\n!! Dr. Bill is a retired doctor who can't write prescriptions any more but has done business with the Kolts, so Dunk tries to use him as a go-between.\n!! The Kolts get suspicious because Bill turned up with you, which is why the docks turn into a shootout.\n!! At the airstrip, Bill jumps out of the boot when it's opened and is shot dead by the Kolts before they turn on you. His body is the one worth searching.\n!! Dunk finds the painkillers inside and calls it the score of a lifetime.\n## Next\nBreakfast Run: Jason is on his feet again, and he and Lucia go out for breakfast.",
+      "sources": [
+        {
+          "name": "VGC: Slam Dunk walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-slam-dunk-mission-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Slam Dunk walkthrough",
+          "url": "https://www.powerpyx.com/?p=369768"
+        },
+        {
+          "name": "GIGA: Slam Dunk solution (German)",
+          "url": "https://www.giga.de/games/gta-6-gott-sei-dunk-29-loesung-finde-schmerzmittel--01M8S601HVS9J8GPM14ZNYW22Y"
+        },
+        {
+          "name": "VGC: Chapter 2 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-breakfast-run",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 30,
+      "date": "2026-12-05",
+      "title": "GTA 6 Breakfast Run walkthrough: Jason and Lucia's robbery spree",
+      "dek": "Jason is back, and breakfast turns into a string of timed hold-ups across Port Gellhorn. Finishing it lets you switch between Jason and Lucia.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 2"
+        ],
+        [
+          "Giver",
+          "Jason (a call after Slam Dunk)"
+        ],
+        [
+          "Play as",
+          "Lucia and Jason"
+        ],
+        [
+          "Where",
+          "Starlet Motel, then around Port Gellhorn"
+        ],
+        [
+          "Unlocks",
+          "Jason's call, about half a day after Slam Dunk"
+        ],
+        [
+          "Reward",
+          "Cash from each robbery; character switching; a car for Jason; the Trust trophy"
+        ],
+        [
+          "Next",
+          "Coffee Break"
+        ]
+      ],
+      "body": "Breakfast Run is a quick run of hold-ups with the two leads working together. It also brings Jason back as a playable character.\n## How it starts\nAfter Slam Dunk, wait for Jason to call. VGC and PowerPyx say it takes about half a day in the game. Sleeping at the motel or finishing other open missions speeds it up. When the motel marker turns pink, go back and check on Jason.\n## How the robberies work\n- One of you keeps the customers covered while the other deals with the till. You play whichever one is handling the money.\n- Aim at the staff to make them hurry up and empty the till, then grab the cash from the counter.\n- Each shop is on a short timer before the police arrive. GIGA says about a minute at the diner and around 30 to 35 seconds at later shops. Leave with a few seconds to spare.\n- VGC suggests threatening every customer, or some may jump you. GIGA says robbing customers is optional and pays little.\n- Leaving a shop takes you straight to the next one.\n## Objectives\n- Drive to Hank's Waffles in Port Gellhorn and rob it as Lucia. GIGA says the two tills hold about $500 between them.\n- Rob a liquor store. GIGA counts $276.\n- Rob a thrift store as Jason. GIGA says the clerk won't go to the till at first, so keep threatening him until he does.\n- Rob the remaining stops, which include gas stations. At one of them an armed attendant opens fire on Jason. Move from cover to cover to the door; Lucia covers you, and you don't have to kill him.\n- Lose the police. VGC and PowerPyx say you'll have two stars. GIGA says it's three if you killed anyone, which brings tougher units. Side roads, fields and dirt tracks help.\n- A short scene back at the motel ends the mission.\n## Rewards\n- Whatever cash you grabbed. GIGA says the total depends on how cleanly you work each shop.\n- Jason becomes playable in the open world again. GIGA says you can now switch between Jason and Lucia at any time.\n- A personal vehicle. GIGA says Jason gets a 1972 Declasse Tulip; PowerPyx says both of them get one.\n- The Trust trophy or achievement.\n## Story notes (spoilers)\n!! The opening scene skips several days while Jason recovers. Lucia tries to get into the stolen hard drive on Vicki's laptop, without luck.\n!! The next morning Vicki comes to collect her laptop, which leads into Coffee Break.\n## Not yet confirmed\nGuides list different shops after the first three. GIGA describes two gas stations, one at Watson Bay, plus a stop at Moses's garage to upgrade the getaway car. PowerPyx lists a gas station and a second liquor store. VGC mentions only the diner, a liquor store and a thrift store. Expect at least five stops.\n## Next\nCoffee Break, which has no title card but appears in your mission list.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Breakfast Run walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-breakfast-run-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Breakfast Run walkthrough",
+          "url": "https://www.powerpyx.com/?p=369771"
+        },
+        {
+          "name": "GIGA: Breakfast Run solution (German)",
+          "url": "https://www.giga.de/games/gta-6-fruehstueck-to-go-30-loesung-endlich-charaktere-wechseln--01M8S8JZAEQG8X251XGWXBS5Q9"
         },
         {
           "name": "VGC: Chapter 2 mission list",
