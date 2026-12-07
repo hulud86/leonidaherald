@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-06",
+  "edition": "2026-12-07",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -2704,6 +2704,243 @@
         {
           "name": "VGC: Chapter 2 mission list",
           "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-coffee-break",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 31,
+      "date": "2026-12-07",
+      "title": "GTA 6 Coffee Break walkthrough: the $15,000 plan and four new jobs",
+      "dek": "A short stop at the motel kitchen that sets Jason and Lucia a savings target and opens up four money-making jobs. It also teaches the partner controls.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 2"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Where",
+          "Starlet Motel, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "Starts straight after Breakfast Run"
+        ],
+        [
+          "Cost",
+          "$2 for a coffee"
+        ],
+        [
+          "Reward",
+          "Partner commands and free switching; four jobs on the map"
+        ],
+        [
+          "Next",
+          "Afternoon Delight"
+        ]
+      ],
+      "body": "Coffee Break is a short, quiet mission with no combat. What matters is what it opens up afterwards.\n## How it starts\nIt follows straight on from Breakfast Run. You begin outside the Starlet Motel with both leads.\n## Objectives\n- Walk with Lucia to the motel kitchen in the southern corner of the property. The marker shows the way.\n- On the way, Wyman stops you and talks about dirt racing at the Thrillbilly Mud Club. This is what adds the Thrillbillies side mission to your map.\n- In the kitchen, use the coffee machine to buy Lucia a coffee. PowerPyx and GIGA both put it at $2. A cutscene follows.\n- Go back to the car and hold right on the D-pad to bring up the partner menu. This is the tutorial for the partner system.\n## The partner system\n- With your partner beside you, you can give simple orders. GIGA says one of them is to have your partner drive you to a marked spot.\n- You can also switch between Jason and Lucia at any time outside missions that lock you to one of them. PowerPyx says it's R1 on PlayStation and RB on Xbox.\n## The four jobs\nAfter the cutscene, the couple set a target of $15,000 in their shared BuckMe account, the money they need to move to Vice City. VGC, PowerPyx and GIGA all agree that four jobs then appear on the map and can be done in any order:\n- Thrillbillies, at the Mud Club (a side mission for Billy).\n- Hit Avery Pawn, a pawn shop robbery in Port Gellhorn. See our Hit Avery Pawn guide.\n- Hit Kingpin Bowling, a bigger robbery.\n- Impounded Vehicle, at the police impound lot.\nGIGA's advice is to start with the pawn shop, since it pays quickly and teaches the robbery tools, and to leave Kingpin Bowling until you have better guns, armor and healing. It calls the impound lot the easiest of the four. VGC adds that older ways of earning, such as shop robberies and selling cars, also count towards the target.\n## Story notes (spoilers)\n!! In the cutscene Jason and Lucia agree to keep working together and aim for something bigger than shop hold-ups.\n!! The plan is to get in touch with Jason's old friend Dre'Quan there. GIGA says they hope he can help them sell the stolen hard drive and a statue.\n## Not yet confirmed\nGIGA says Lucia's car was seized by the police after Breakfast Run, which is what the Impounded Vehicle job is about. We haven't seen this in a second guide.\n## Next\nAfternoon Delight, which starts with a call from Vicki once you've worked on the jobs for a while.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Coffee Break walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-coffee-break-walkthrough"
+        },
+        {
+          "name": "PowerPyx: Coffee Break walkthrough",
+          "url": "https://www.powerpyx.com/?p=369772"
+        },
+        {
+          "name": "GIGA: Coffee Break solution (German)",
+          "url": "https://www.giga.de/games/gta-6-kaffeepause-31-loesung-beste-entscheidung-was-ihr-waehlen-solltet--01M8VDDACKM521H28ZT7W8F9K1"
+        },
+        {
+          "name": "VGC: Chapter 2 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-afternoon-delight",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 32,
+      "date": "2026-12-07",
+      "title": "GTA 6 Afternoon Delight walkthrough: Delights safe code and the dance choice",
+      "dek": "Vicki wants help robbing her boss at the Delights club. The safe code is 2008, and whether Jason dances changes the route but not the $10,000 payout.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 2"
+        ],
+        [
+          "Giver",
+          "Vicki (a call)"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Where",
+          "Delights, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "Vicki's call some time after Coffee Break"
+        ],
+        [
+          "Safe code",
+          "2008"
+        ],
+        [
+          "Reward",
+          "$10,000 from Vicki the next day, plus loose cash"
+        ],
+        [
+          "Next",
+          "More jobs towards the $15,000, then the move to Vice City"
+        ]
+      ],
+      "body": "Afternoon Delight is a club robbery with one choice in the middle. It's the biggest single payout towards the $15,000 Vice City fund.\n## How it starts\nAfter Coffee Break, keep working on the money jobs. Vicki calls with a plan to rob her boss and split the takings. Either Jason or Lucia can start it; the other joins you.\n## Objectives\n- Drive to Delights. It's ladies' night, so only Lucia gets in the front door. Don't start a fight with the bouncers; VGC says that fails the mission.\n- As Lucia, talk to Vicki at the bar. She explains the plan and the office safe.\n- As Jason, go round the back. Wait for the two bouncers to wander off, climb the fence and use the open back door.\n- In the male dancers' dressing room you meet Mario and Lucky. A dancer is missing, and Mario asks Jason to fill in. This is the choice (see below).\n- Open the office safe. The code is 2008; VGC, PowerPyx and GIGA all give the same number. GIGA says there's also loose cash on the desk, and at least $1,800 from the club in total.\n- Fight your way out and get to the getaway car.\n- Lose the bikers who chase you, then deliver the bag to Vicki. GIGA places the hand-over at an abandoned spot on the waterfront.\n## The choice: help or don't help\n- Help: Jason goes on stage with Mario and Lucky, using simple button prompts. The route is longer and has more scenes. Afterwards Jason has no clothes, so there's an extra stop at a clothes shop. PowerPyx says the bikers have less time to call for help, so the chase is easier.\n- Don't help: the dancers walk out and the show flops. Jason fires into the ceiling and the robbery starts at once. It's shorter, but security is alerted straight away and PowerPyx and GIGA say the bike chase is rougher.\nBoth routes pay the same and lead to the same next step, so pick whichever you prefer.\n## Tips\n- Shoot the bikers' tyres to stop them quickly (GIGA).\n- Keep off main roads during the escape so the police don't join in.\n- VGC notes that killing the chasing bikers leads to fewer problems than just outrunning them.\n- Making noise before you have the money alerts security early.\n## Rewards\n- Vicki sends $10,000 through BuckMe the next in-game day. All three guides agree on the amount.\n- Plus the cash you grabbed in the club.\n## What happens (spoilers)\n!! On the help route, Lucia slips into the office while Jason is on stage, but two guards catch her. Jason has to fight through the bikers with a pool cue to get her back.\n!! GIGA describes a lap-dance scene for Lucia on this route, with options that affect the couple's relationship.\n!! VGC says this is the last time you see Vicki in person, though you can still phone her.\n## Next\nFinish the remaining jobs to reach $15,000. PowerPyx lists Prepare for Vice City and then Checking Out as the story missions that follow. GIGA lists Thrillbillies as the next numbered mission, since it's open from Coffee Break.",
+      "sources": [
+        {
+          "name": "VGC: Afternoon Delight walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-afternoon-delight-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Afternoon Delight walkthrough",
+          "url": "https://www.powerpyx.com/?p=369780"
+        },
+        {
+          "name": "GIGA: Afternoon Delight solution (German)",
+          "url": "https://www.giga.de/games/gta-6-afternoon-delight-32-loesung-helfen-und-tanzen-oder-nicht--01M8VNY26RSC85GXH9BBVNWA9T"
+        },
+        {
+          "name": "VGC: Chapter 2 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-thrillbillies-mud-club-guide",
+      "section": "around-town",
+      "kind": "side-quest",
+      "date": "2026-12-07",
+      "title": "GTA 6 Thrillbillies walkthrough: how to finish Billy's Mud Club race",
+      "dek": "Wyman's tip at the motel leads to a dirt-bike race at the Thrillbilly Mud Club. You don't need to win, just not finish last. It starts Billy's run of side missions.",
+      "facts": [
+        [
+          "Type",
+          "Side mission (Strangers and Freaks)"
+        ],
+        [
+          "Giver",
+          "Billy, via Wyman"
+        ],
+        [
+          "Play as",
+          "Jason or Lucia"
+        ],
+        [
+          "Where",
+          "Thrillbilly Mud Club, Frogswater, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "Wyman's chat during Coffee Break"
+        ],
+        [
+          "Cost",
+          "Outfits, plus $250 or more to rent a bike"
+        ],
+        [
+          "Reward",
+          "Up to $2,500 for first place"
+        ],
+        [
+          "Next",
+          "Twist Wrist, Smash, Grab"
+        ]
+      ],
+      "body": "Thrillbillies is one of the four jobs that open up after Coffee Break. It's a simple race, and it introduces Billy, who has more work for you later.\n## How it starts\nDuring Coffee Break, Wyman stops you at the Starlet Motel and tells you about dirt racing at the Mud Club. The marker then appears in Frogswater, Kelly County. Push Square calls it Check Out the Mud Club; PowerPyx and GIGA list it as Thrillbillies.\n## Objectives\n- Go to the Mud Club. Wyman says you need the right clothes.\n- Buy a top and bottoms for both Jason and Lucia at the shop by the entrance. A T-shirt and shorts will do.\n- Watch the scene that introduces Billy and his crew, Ricky, Brittney and Wyman.\n- Rent a dirt bike at the rental stand. You can choose a Manchez or a Sanchez. The Sanchez is slightly faster and costs a little more; PowerPyx recommends it, and GIGA puts the difference at $50. Push Square gives the rental as $250.\n- Ride to the start line, then complete the race against 13 other riders.\n## Winning the race\n- You don't have to win. All three guides say you only need to avoid finishing last; GIGA says you have to beat at least one of Billy's crew.\n- Keep clear of cars and bigger vehicles. A hit can throw you off the bike.\n- Hang back from the pack in tight corners, where riders pile up.\n- Use the left stick in the air to land with both wheels together.\n- Short taps of the handbrake help you hold the inside line on sharp bends (GIGA).\n## Rewards\n- First place pays $2,500, paid into BuckMe. Lower places pay less.\n- Billy says he'll be in touch, which leads to his next job.\n## Billy's missions\nPowerPyx lists Billy's line as Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler and Hometown Heroes. We'll cover them as guides confirm the details.\n## Not yet confirmed\nGuides disagree on third place: PowerPyx says $625 and GIGA $675.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "Push Square: Check Out the Mud Club walkthrough",
+          "url": "https://www.pushsquare.com/guides/gta-6-check-out-the-mud-club-billy-thrillbillies-walkthrough"
+        },
+        {
+          "name": "PowerPyx: Thrillbillies walkthrough",
+          "url": "https://www.powerpyx.com/?p=369773"
+        },
+        {
+          "name": "GIGA: Thrillbillies solution (German)",
+          "url": "https://www.giga.de/games/gta-6-thrillbillys-33-loesung-schaue-beim-mud-club-vorbei--01M8VQRB41JGC8W9712NH4NHTP"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-hit-avery-pawn-guide",
+      "section": "around-town",
+      "kind": "side-quest",
+      "date": "2026-12-07",
+      "title": "GTA 6 Hit Avery Pawn guide: getting the safe code and escaping",
+      "dek": "The pawn shop in Port Gellhorn is the easiest of the robberies that open after Coffee Break. The safe code is different in every game, and the staff will give it up if you push them.",
+      "facts": [
+        [
+          "Type",
+          "Optional Chapter 2 job"
+        ],
+        [
+          "Giver",
+          "Lucia (after Coffee Break)"
+        ],
+        [
+          "Play as",
+          "Jason or Lucia"
+        ],
+        [
+          "Where",
+          "Avery Pawn, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Safe code",
+          "Random for each player"
+        ],
+        [
+          "Wanted level",
+          "Two stars"
+        ],
+        [
+          "Reward",
+          "Cash and jewellery; depends on how much you take"
+        ]
+      ],
+      "body": "Hit Avery Pawn is a smash-and-grab with a bonus safe in the back office. GIGA suggests doing it first of the four Coffee Break jobs, since it's quick and shows how robberies work.\n## How it starts\nFinish Coffee Break. The pawn shop is one of four jobs marked on your map, and either lead can start it.\n## Before you go\n- Cover your face. PC Gamer suggests a mask, hat and sunglasses; GIGA says to put on the neck scarf.\n- Have a fast motorbike nearby for the getaway.\n## Getting the safe code\n- Go in with your partner, draw your gun and aim at the staff behind the counter.\n- Keep threatening one of them until the prompt changes to Safe Code, then select it. The code shows on screen.\n- The code is random. VGC and PC Gamer both say it differs between players, so codes posted online won't work in your game.\n- Don't kill or knock out the staff before you have it, or you can't get the code (VGC). GIGA says if they won't talk, look for a note pinned up in the back room.\n## Robbing the shop\n- Smash the display cases and take the jewellery.\n- Go behind the counter, through the staff door and the back room, where another employee usually waits. Threaten them too.\n- The safe is in the office beside the desk. Enter the code and take the cash and jewellery.\n- VGC says you can also wipe the CCTV footage and turn off the alarms in the office.\n## Getting away\n- Breaking a case or door brings two stars of police attention (PowerPyx).\n- You can leave before the police arrive, but you'll take less.\n- A fast bike weaving through traffic, or a cross-country route, loses them quickest. PowerPyx and GIGA both recommend this.\n## Selling the loot\nJewellery has to be fenced. Leave the bag at Dunk's trailer in Port Gellhorn; you unlock him as a fence in Slam Dunk. The money counts towards the $15,000 Vice City target.\n## Not yet confirmed\nNone of our sources give a reliable figure for what the robbery pays, since it depends on how much you grab.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Avery Pawn safe code",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-avery-pawn-shop-safe-code-how-to-find-and-open-the-safe/"
+        },
+        {
+          "name": "PC Gamer: Avery Pawn safe code",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/"
+        },
+        {
+          "name": "PowerPyx: Hit Avery Pawn walkthrough",
+          "url": "https://www.powerpyx.com/?p=372039"
+        },
+        {
+          "name": "GIGA: Coffee Break solution (German)",
+          "url": "https://www.giga.de/games/gta-6-kaffeepause-31-loesung-beste-entscheidung-was-ihr-waehlen-solltet--01M8VDDACKM521H28ZT7W8F9K1"
         }
       ]
     }
