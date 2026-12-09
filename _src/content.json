@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-08",
+  "edition": "2026-12-09",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -2745,8 +2745,7 @@
           "Afternoon Delight"
         ]
       ],
-      "body": "Coffee Break is a short, quiet mission with no combat. What matters is what it opens up afterwards.\n## How it starts\nIt follows straight on from Breakfast Run. You begin outside the Starlet Motel with both leads.\n## Objectives\n- Walk with Lucia to the motel kitchen in the southern corner of the property. The marker shows the way.\n- On the way, Wyman stops you and talks about dirt racing at the Thrillbilly Mud Club. This is what adds the Thrillbillies side mission to your map.\n- In the kitchen, use the coffee machine to buy Lucia a coffee. PowerPyx and GIGA both put it at $2. A cutscene follows.\n- Go back to the car and hold right on the D-pad to bring up the partner menu. This is the tutorial for the partner system.\n## The partner system\n- With your partner beside you, you can give simple orders. GIGA says one of them is to have your partner drive you to a marked spot.\n- You can also switch between Jason and Lucia at any time outside missions that lock you to one of them. PowerPyx says it's R1 on PlayStation and RB on Xbox.\n## The four jobs\nAfter the cutscene, the couple set a target of $15,000 in their shared BuckMe account, the money they need to move to Vice City. VGC, PowerPyx and GIGA all agree that four jobs then appear on the map and can be done in any order:\n- Thrillbillies, at the Mud Club (a side mission for Billy).\n- Hit Avery Pawn, a pawn shop robbery in Port Gellhorn. See our Hit Avery Pawn guide.\n- Hit Kingpin Bowling, a bigger robbery.\n- Impounded Vehicle, at the police impound lot.\nGIGA's advice is to start with the pawn shop, since it pays quickly and teaches the robbery tools, and to leave Kingpin Bowling until you have better guns, armor and healing. It calls the impound lot the easiest of the four. VGC adds that older ways of earning, such as shop robberies and selling cars, also count towards the target.\n## Story notes (spoilers)\n!! In the cutscene Jason and Lucia agree to keep working together and aim for something bigger than shop hold-ups.\n!! The plan is to get in touch with Jason's old friend Dre'Quan there. GIGA says they hope he can help them sell the stolen hard drive and a statue.\n## Not yet confirmed\nGIGA says Lucia's car was seized by the police after Breakfast Run, which is what the Impounded Vehicle job is about. We haven't seen this in a second guide.\n## Next\nAfternoon Delight, which starts with a call from Vicki once you've worked on the jobs for a while.",
-      "unconfirmed": true,
+      "body": "Coffee Break is a short, quiet mission with no combat. What matters is what it opens up afterwards.\n## How it starts\nIt follows straight on from Breakfast Run. You begin outside the Starlet Motel with both leads.\n## Objectives\n- Walk with Lucia to the motel kitchen in the southern corner of the property. The marker shows the way.\n- On the way, Wyman stops you and talks about dirt racing at the Thrillbilly Mud Club. This is what adds the Thrillbillies side mission to your map.\n- In the kitchen, use the coffee machine to buy Lucia a coffee. PowerPyx and GIGA both put it at $2. A cutscene follows.\n- Go back to the car and hold right on the D-pad to bring up the partner menu. This is the tutorial for the partner system.\n## The partner system\n- With your partner beside you, you can give simple orders. GIGA says one of them is to have your partner drive you to a marked spot.\n- You can also switch between Jason and Lucia at any time outside missions that lock you to one of them. PowerPyx says it's R1 on PlayStation and RB on Xbox.\n## The four jobs\nAfter the cutscene, the couple set a target of $15,000 in their shared BuckMe account, the money they need to move to Vice City. VGC, PowerPyx and GIGA all agree that four jobs then appear on the map and can be done in any order:\n- Thrillbillies, at the Mud Club (a side mission for Billy). See our Thrillbillies guide.\n- Hit Avery Pawn, a pawn shop robbery in Port Gellhorn. See our Hit Avery Pawn guide.\n- Hit Kingpin Bowling, a bigger robbery. See our Hit Kingpin Bowling guide.\n- Impounded Vehicle, at the police impound lot. See our Impounded Vehicle guide.\nGIGA's advice is to start with the pawn shop, since it pays quickly and teaches the robbery tools, and to leave Kingpin Bowling until you have better guns, armor and healing. It calls the impound lot the easiest of the four. VGC adds that older ways of earning, such as shop robberies and selling cars, also count towards the target.\n## Story notes (spoilers)\n!! In the cutscene Jason and Lucia agree to keep working together and aim for something bigger than shop hold-ups.\n!! The plan is to get in touch with Jason's old friend Dre'Quan there. GIGA says they hope he can help them sell the stolen hard drive and a statue.\n## Lucia's car\nLucia's own car is impounded after Breakfast Run, which is what the Impounded Vehicle job is about. GIGA and PowerPyx both say so. See our Impounded Vehicle guide.\n## Next\nAfternoon Delight, which starts with a call from Vicki once you've worked on the jobs for a while.",
       "sources": [
         {
           "name": "VGC: Coffee Break walkthrough",
@@ -2763,8 +2762,13 @@
         {
           "name": "VGC: Chapter 2 mission list",
           "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        },
+        {
+          "name": "PowerPyx: Impounded Vehicle walkthrough",
+          "url": "https://powerpyx.com/gta-6-impounded-vehicle-walkthrough"
         }
-      ]
+      ],
+      "updated": "2026-12-09"
     },
     {
       "slug": "gta-6-mission-afternoon-delight",
@@ -2805,10 +2809,10 @@
         ],
         [
           "Next",
-          "More jobs towards the $15,000, then the move to Vice City"
+          "More jobs towards the $15,000, then Checking Out"
         ]
       ],
-      "body": "Afternoon Delight is a club robbery with one choice in the middle. It's the biggest single payout towards the $15,000 Vice City fund.\n## How it starts\nAfter Coffee Break, keep working on the money jobs. Vicki calls with a plan to rob her boss and split the takings. Either Jason or Lucia can start it; the other joins you.\n## Objectives\n- Drive to Delights. It's ladies' night, so only Lucia gets in the front door. Don't start a fight with the bouncers; VGC says that fails the mission.\n- As Lucia, talk to Vicki at the bar. She explains the plan and the office safe.\n- As Jason, go round the back. Wait for the two bouncers to wander off, climb the fence and use the open back door.\n- In the male dancers' dressing room you meet Mario and Lucky. A dancer is missing, and Mario asks Jason to fill in. This is the choice (see below).\n- Open the office safe. The code is 2008; VGC, PowerPyx and GIGA all give the same number. GIGA says there's also loose cash on the desk, and at least $1,800 from the club in total.\n- Fight your way out and get to the getaway car.\n- Lose the bikers who chase you, then deliver the bag to Vicki. GIGA places the hand-over at an abandoned spot on the waterfront.\n## The choice: help or don't help\n- Help: Jason goes on stage with Mario and Lucky, using simple button prompts. The route is longer and has more scenes. Afterwards Jason has no clothes, so there's an extra stop at a clothes shop. PowerPyx says the bikers have less time to call for help, so the chase is easier.\n- Don't help: the dancers walk out and the show flops. Jason fires into the ceiling and the robbery starts at once. It's shorter, but security is alerted straight away and PowerPyx and GIGA say the bike chase is rougher.\nBoth routes pay the same and lead to the same next step, so pick whichever you prefer.\n## Tips\n- Shoot the bikers' tyres to stop them quickly (GIGA).\n- Keep off main roads during the escape so the police don't join in.\n- VGC notes that killing the chasing bikers leads to fewer problems than just outrunning them.\n- Making noise before you have the money alerts security early.\n## Rewards\n- Vicki sends $10,000 through BuckMe the next in-game day. All three guides agree on the amount.\n- Plus the cash you grabbed in the club.\n## What happens (spoilers)\n!! On the help route, Lucia slips into the office while Jason is on stage, but two guards catch her. Jason has to fight through the bikers with a pool cue to get her back.\n!! GIGA describes a lap-dance scene for Lucia on this route, with options that affect the couple's relationship.\n!! VGC says this is the last time you see Vicki in person, though you can still phone her.\n## Next\nFinish the remaining jobs to reach $15,000. PowerPyx lists Prepare for Vice City and then Checking Out as the story missions that follow. GIGA lists Thrillbillies as the next numbered mission, since it's open from Coffee Break.",
+      "body": "Afternoon Delight is a club robbery with one choice in the middle. It's the biggest single payout towards the $15,000 Vice City fund.\n## How it starts\nAfter Coffee Break, keep working on the money jobs. Vicki calls with a plan to rob her boss and split the takings. Either Jason or Lucia can start it; the other joins you.\n## Objectives\n- Drive to Delights. It's ladies' night, so only Lucia gets in the front door. Don't start a fight with the bouncers; VGC says that fails the mission.\n- As Lucia, talk to Vicki at the bar. She explains the plan and the office safe.\n- As Jason, go round the back. Wait for the two bouncers to wander off, climb the fence and use the open back door.\n- In the male dancers' dressing room you meet Mario and Lucky. A dancer is missing, and Mario asks Jason to fill in. This is the choice (see below).\n- Open the office safe. The code is 2008; VGC, PowerPyx and GIGA all give the same number. GIGA says there's also loose cash on the desk, and at least $1,800 from the club in total.\n- Fight your way out and get to the getaway car.\n- Lose the bikers who chase you, then deliver the bag to Vicki. GIGA places the hand-over at an abandoned spot on the waterfront.\n## The choice: help or don't help\n- Help: Jason goes on stage with Mario and Lucky, using simple button prompts. The route is longer and has more scenes. Afterwards Jason has no clothes, so there's an extra stop at a clothes shop. PowerPyx says the bikers have less time to call for help, so the chase is easier.\n- Don't help: the dancers walk out and the show flops. Jason fires into the ceiling and the robbery starts at once. It's shorter, but security is alerted straight away and PowerPyx and GIGA say the bike chase is rougher.\nBoth routes pay the same and lead to the same next step, so pick whichever you prefer.\n## Tips\n- Shoot the bikers' tyres to stop them quickly (GIGA).\n- Keep off main roads during the escape so the police don't join in.\n- VGC notes that killing the chasing bikers leads to fewer problems than just outrunning them.\n- Making noise before you have the money alerts security early.\n## Rewards\n- Vicki sends $10,000 through BuckMe the next in-game day. All three guides agree on the amount.\n- Plus the cash you grabbed in the club.\n## What happens (spoilers)\n!! On the help route, Lucia slips into the office while Jason is on stage, but two guards catch her. Jason has to fight through the bikers with a pool cue to get her back.\n!! GIGA describes a lap-dance scene for Lucia on this route, with options that affect the couple's relationship.\n!! VGC says this is the last time you see Vicki in person, though you can still phone her.\n## Next\nFinish the remaining jobs to reach $15,000, then wait for Cal's text, which starts Checking Out, the last mission of Chapter 2. Our Checking Out page lists what to collect at the motel before you go. GIGA lists Thrillbillies as the next numbered mission, since it's open from Coffee Break.",
       "sources": [
         {
           "name": "VGC: Afternoon Delight walkthrough",
@@ -2825,8 +2829,13 @@
         {
           "name": "VGC: Chapter 2 mission list",
           "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        },
+        {
+          "name": "KeenGamer: Prepare for Vice City and starting Checking Out",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
         }
-      ]
+      ],
+      "updated": "2026-12-09"
     },
     {
       "slug": "gta-6-thrillbillies-mud-club-guide",
@@ -2869,7 +2878,7 @@
           "Twist Wrist, Smash, Grab"
         ]
       ],
-      "body": "Thrillbillies is one of the four jobs that open up after Coffee Break. It's a simple race, and it introduces Billy, who has more work for you later.\n## How it starts\nDuring Coffee Break, Wyman stops you at the Starlet Motel and tells you about dirt racing at the Mud Club. The marker then appears in Frogswater, Kelly County. Push Square calls it Check Out the Mud Club; PowerPyx and GIGA list it as Thrillbillies.\n## Objectives\n- Go to the Mud Club. Wyman says you need the right clothes.\n- Buy a top and bottoms for both Jason and Lucia at the shop by the entrance. A T-shirt and shorts will do.\n- Watch the scene that introduces Billy and his crew, Ricky, Brittney and Wyman.\n- Rent a dirt bike at the rental stand. You can choose a Manchez or a Sanchez. The Sanchez is slightly faster and costs a little more; PowerPyx recommends it, and GIGA puts the difference at $50. Push Square gives the rental as $250.\n- Ride to the start line, then complete the race against 13 other riders.\n## Winning the race\n- You don't have to win. All three guides say you only need to avoid finishing last; GIGA says you have to beat at least one of Billy's crew.\n- Keep clear of cars and bigger vehicles. A hit can throw you off the bike.\n- Hang back from the pack in tight corners, where riders pile up.\n- Use the left stick in the air to land with both wheels together.\n- Short taps of the handbrake help you hold the inside line on sharp bends (GIGA).\n## Rewards\n- First place pays $2,500, paid into BuckMe. Lower places pay less.\n- Billy says he'll be in touch, which leads to his next job.\n## Billy's missions\nPowerPyx lists Billy's line as Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler and Hometown Heroes. We'll cover them as guides confirm the details.\n## Not yet confirmed\nGuides disagree on third place: PowerPyx says $625 and GIGA $675.",
+      "body": "Thrillbillies is one of the four jobs that open up after Coffee Break. It's a simple race, and it introduces Billy, who has more work for you later.\n## How it starts\nDuring Coffee Break, Wyman stops you at the Starlet Motel and tells you about dirt racing at the Mud Club. The marker then appears in Frogswater, Kelly County. Push Square calls it Check Out the Mud Club; PowerPyx and GIGA list it as Thrillbillies.\n## Objectives\n- Go to the Mud Club. Wyman says you need the right clothes.\n- Buy a top and bottoms for both Jason and Lucia at the shop by the entrance. A T-shirt and shorts will do.\n- Watch the scene that introduces Billy and his crew, Ricky, Brittney and Wyman.\n- Rent a dirt bike at the rental stand. You can choose a Manchez or a Sanchez. The Sanchez is slightly faster and costs a little more; PowerPyx recommends it, and GIGA puts the difference at $50. Push Square gives the rental as $250.\n- Ride to the start line, then complete the race against 13 other riders.\n## Winning the race\n- You don't have to win. All three guides say you only need to avoid finishing last; GIGA says you have to beat at least one of Billy's crew.\n- Keep clear of cars and bigger vehicles. A hit can throw you off the bike.\n- Hang back from the pack in tight corners, where riders pile up.\n- Use the left stick in the air to land with both wheels together.\n- Short taps of the handbrake help you hold the inside line on sharp bends (GIGA).\n## Rewards\n- First place pays $2,500, paid into BuckMe. Lower places pay less.\n- Billy says he'll be in touch, which leads to his next job.\n## Billy's missions\nPowerPyx lists Billy's line as Thrillbillies, Twist Wrist, Smash, Grab, Mall Rats, The Impaler and Hometown Heroes. The next one, an armored van robbery, arrives by text a few hours after the race: see our Twist Wrist, Smash, Grab walkthrough. We'll cover the rest as guides confirm the details.\n## Not yet confirmed\nGuides disagree on third place: PowerPyx says $625 and GIGA $675.",
       "unconfirmed": true,
       "sources": [
         {
@@ -2883,8 +2892,13 @@
         {
           "name": "GIGA: Thrillbillies solution (German)",
           "url": "https://www.giga.de/games/gta-6-thrillbillys-33-loesung-schaue-beim-mud-club-vorbei--01M8VQRB41JGC8W9712NH4NHTP"
+        },
+        {
+          "name": "PowerPyx: Twist Wrist, Smash, Grab walkthrough",
+          "url": "https://www.powerpyx.com/?p=369774"
         }
-      ]
+      ],
+      "updated": "2026-12-09"
     },
     {
       "slug": "gta-6-hit-avery-pawn-guide",
@@ -2941,6 +2955,288 @@
         {
           "name": "GIGA: Coffee Break solution (German)",
           "url": "https://www.giga.de/games/gta-6-kaffeepause-31-loesung-beste-entscheidung-was-ihr-waehlen-solltet--01M8VDDACKM521H28ZT7W8F9K1"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-hit-kingpin-bowling-guide",
+      "section": "around-town",
+      "kind": "side-quest",
+      "date": "2026-12-09",
+      "title": "GTA 6 Hit Kingpin Bowling guide: safe code, the three valuables and the trophy",
+      "dek": "The toughest of the four jobs that open after Coffee Break: a gang-held bowling alley in Port Gellhorn. Go in with your partner, armor and healing, and grab all three valuables for a trophy.",
+      "facts": [
+        [
+          "Type",
+          "Optional Chapter 2 job"
+        ],
+        [
+          "Giver",
+          "Lucia (after Coffee Break)"
+        ],
+        [
+          "Play as",
+          "Jason or Lucia, with your partner"
+        ],
+        [
+          "Where",
+          "Kingpin Bowling, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Safe",
+          "Code 0300 (two guides) or a sticky bomb"
+        ],
+        [
+          "Wanted level",
+          "Two stars on the way out"
+        ],
+        [
+          "Trophy",
+          "Let's Go Bowling (all three valuables)"
+        ]
+      ],
+      "body": "Kingpin Bowling is a robbery on a gang hideout, not a quiet shop job. Expect a long gunfight. Our Coffee Break page has GIGA's advice to leave it until you have better guns, armor and healing.\n## How it starts\nFinish Coffee Break. The bowling alley is one of the four jobs marked on your map, and either lead can start it. GIGA places it in Port Gellhorn, south of the Pawn & Gun Ammu-Nation.\n## Before you go\n- Bring your partner. PowerPyx, GIGA and KeenGamer all recommend doing it as a pair. Hold right on the D-pad to call them over.\n- Buy body armor at Ammu-Nation and carry healing items. PowerPyx suggests five Zombix from a convenience store.\n- Buy a sticky bomb or two at Ammu-Nation in case the safe code doesn't work for you.\n- Wear a mask, and eat beforehand to top up health, stamina and focus (GIGA).\n## Getting in\n- GIGA says the main door is on the west side, and there's a gap in the fence on the south side if you'd rather sneak in.\n- The building is full of gang members. PowerPyx calls them the Kolts; GIGA names them Kolt & Associates.\n## The three valuables\nAll three sit in the east side of the building. You need every one for the trophy.\n- The watch: a Crowex Octane 'Orca' on a small table in the south-east room near the bar. PowerPyx counts it as a style collectible. GIGA says the room also has cash and a Zombix.\n- The shotgun: a unique Gutterball Moreland 850 on the pool table in the north-east corner, next to the safe office. KeenGamer says you have to pick it up, not just look at it.\n- The safe: in the small north-east office behind the Staff Only counter.\n## Opening the safe\n- GIGA and KeenGamer both give the code as 0300. KeenGamer says a notepad by the safe points you to Brooks Boatworks in northern Port Gellhorn, where a map on an office wall lists it.\n- Or blow it open: plant a sticky bomb on it and step back. PowerPyx only describes this method.\n- Bags of pills behind the wooden partitions in the middle of the hall can be sold to Dunk as extra loot. Focus mode shows them in purple (GIGA).\n## Getting away\nYou leave with two stars of police attention unless nobody saw you. Grab a car and drive off quickly. Sell the goods to Dunk at his trailer; the money counts towards the $15,000 Vice City target.\n## The trophy\nLet's Go Bowling unlocks once you have all three valuables and get clear. PowerPyx says it pops a moment after you drive away; KeenGamer says only once you've lost the police. If you miss something, the site comes back on the map after a long cooldown, so the trophy isn't missable. PowerPyx puts that a few in-game weeks into Chapter 3.\n## Not yet confirmed\n- The safe code: two guides agree on 0300, but the Avery Pawn code changes from game to game, so have a sticky bomb with you just in case.\n- KeenGamer estimates the total take at $15,100 to $25,600, depending on what you grab and what the fence pays. We haven't seen a second figure.",
+      "unconfirmed": true,
+      "checklist": [
+        "Crowex Octane 'Orca' watch",
+        "Gutterball Moreland 850 shotgun",
+        "Safe in the north-east office"
+      ],
+      "sources": [
+        {
+          "name": "PowerPyx: Hit Kingpin Bowling walkthrough",
+          "url": "https://powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough"
+        },
+        {
+          "name": "GIGA: Kingpin Bowling robbery, code and valuables (German)",
+          "url": "https://www.giga.de/games/gta-6-kingpin-bowling-ueberfall-code-alle-wertvollen-gegenstaende--01M8VHDB2TJACCF26D9YDH65NR"
+        },
+        {
+          "name": "KeenGamer: Kingpin Bowling safe code and loot",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-kingpin-bowling-alley-safe-code-and-all-loot-locations/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-impounded-vehicle-guide",
+      "section": "around-town",
+      "kind": "side-quest",
+      "date": "2026-12-09",
+      "title": "GTA 6 Impounded Vehicle guide: getting Lucia's car back (steal it or pay)",
+      "dek": "The easiest of the four jobs after Coffee Break. Lucia's car is sitting in the Port Gellhorn police lot, and the job teaches you how to recover an impounded vehicle.",
+      "facts": [
+        [
+          "Type",
+          "Optional Chapter 2 job"
+        ],
+        [
+          "Giver",
+          "Lucia (after Coffee Break)"
+        ],
+        [
+          "Play as",
+          "Jason or Lucia"
+        ],
+        [
+          "Where",
+          "Police impound lot, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Wanted level",
+          "Two stars if you steal it"
+        ],
+        [
+          "Reward",
+          "Lucia's car back"
+        ]
+      ],
+      "body": "Impounded Vehicle is short and simple. It's really a tutorial for something that can happen to any of your cars for the rest of the game.\n## How it starts\nLucia's own car is impounded automatically after Breakfast Run. Once you've finished Coffee Break, it shows as a green car icon on the map at the police impound beside the Port Gellhorn police station. Of Zen and Computing places the lot off Butternut Rd. Either lead can do it.\n## Stealing it back\n- Go to the impound lot. You can walk in or drive through the gate.\n- Officers will spot you. Both PowerPyx and Of Zen and Computing say this brings two stars.\n- Get in the car quickly, drive out and lose the police. A respray at a Pay 'n' Spray also clears the stars (Of Zen and Computing).\n## Paying instead\nYou can also get impounded cars back through the Scooter Bros app on your phone, which delivers the car for a fee and brings no police. Both guides say a Scooter Bros Premium membership costs $12,500 and gives you free retrievals with a daily allowance.\n## Keeping your car out of the pound\nPowerPyx says that if you commit crimes in your own registered car and leave it inside the police search area, the police will eventually find it and tow it. Stolen cars aren't impounded this way.\n## Not yet confirmed\n- Of Zen and Computing says the Scooter Bros fee starts at about $100 plus a charge for distance, and saw quotes between $550 and $604 for the same car. It also says items in the trunk, such as stash bags and stored weapons, can be lost if you pay rather than steal. We haven't seen this in a second guide.\n- The same guide mentions a mechanic, Joey, who can recover cars for a fee, and extra free deliveries for GTA+ members.\n## Next\nKeep working on the other jobs towards the $15,000. When you're done, see our Checking Out page.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "PowerPyx: Impounded Vehicle walkthrough",
+          "url": "https://powerpyx.com/gta-6-impounded-vehicle-walkthrough"
+        },
+        {
+          "name": "Of Zen and Computing: getting an impounded car back",
+          "url": "https://www.ofzenandcomputing.com/gta-6-guide-how-to-get-your-impounded-car-back/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-twist-wrist-smash-grab-guide",
+      "section": "around-town",
+      "kind": "side-quest",
+      "date": "2026-12-09",
+      "title": "GTA 6 Twist Wrist, Smash, Grab walkthrough: Billy's armored van job",
+      "dek": "Billy's second job after the Mud Club race: a dirt-bike ambush on a security van, a sticky bomb on the back doors and a cross-country escape. It pays $2,000.",
+      "facts": [
+        [
+          "Type",
+          "Side mission (Billy's jobs)"
+        ],
+        [
+          "Giver",
+          "Billy, by text"
+        ],
+        [
+          "Play as",
+          "Either lead can start it"
+        ],
+        [
+          "Where",
+          "Port Gellhorn, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "A few in-game hours after Thrillbillies"
+        ],
+        [
+          "Reward",
+          "$2,000"
+        ],
+        [
+          "Next",
+          "Mall Rats"
+        ]
+      ],
+      "body": "Twist Wrist, Smash, Grab is a short, loud job with Billy's biker crew. You don't need it to finish Chapter 2, but it adds to the Vice City fund.\n## How it starts\nFinish Thrillbillies (Push Square calls it Check Out the Mud Club). A few in-game hours later Billy texts and the job appears in Port Gellhorn. Push Square says the marker is at a building in the middle of town, just north of Avery Pawn; PowerPyx says to sit on the bench there and Billy turns up. It may show on your list as Join Billy on a Job.\n## Objectives\n- Get on the dirt bike Billy hands you and follow him out to the ambush spot.\n- When the armored van passes, chase it with the crew until it crashes off the road.\n- Walk to the back of the van and plant the sticky bomb Billy gives you. Move well away before you set it off. VGC warns that blowing it too close can kill the crew and fail the mission.\n- A security guard comes out. Deal with him how you like: PowerPyx says you can knock him out or leave him be.\n- Take the bag of money and get back on the bike.\n- Follow Billy's escape route and lose the police. VGC describes a run through the hills, a river jump, under a bridge and through tunnels. If you get separated, use the map to catch up.\n- The job ends with a scene where the crew meet on a hilltop.\n## Tips\n- Stay close to Billy. The route is rough, but the bike handles it.\n- Guides disagree on the chase. VGC and Push Square have you shooting at the van; PowerPyx says to leave the gun alone and concentrate on riding. The van crashes either way, so ride first and shoot only if you're comfortable.\n## Rewards\n- $2,000. VGC, Push Square and PowerPyx all agree on the amount. VGC says the bag holds $3,000 and that's your cut.\n- The money counts towards the $15,000 target.\n## Keeping the bike\nVGC says the dirt bike is added to your vehicles and can be called through Scooter Bros. PowerPyx suggests parking it in a garage and registering it with Moses to be sure you keep it.\n## Billy's other jobs\nPowerPyx lists Mall Rats, The Impaler and Hometown Heroes as the jobs that follow. Push Square also names Mall Rats as the next one.",
+      "sources": [
+        {
+          "name": "VGC: Twist Wrist, Smash, Grab walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-twist-wrist-smash-grab-walkthrough/"
+        },
+        {
+          "name": "Push Square: Twist Wrist, Smash, Grab walkthrough",
+          "url": "https://www.pushsquare.com/guides/gta-6-twist-wrist-smash-grab-billy-walkthrough"
+        },
+        {
+          "name": "PowerPyx: Twist Wrist, Smash, Grab walkthrough",
+          "url": "https://www.powerpyx.com/?p=369774"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-checking-out",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 35,
+      "date": "2026-12-09",
+      "title": "GTA 6 Checking Out walkthrough: the $15,000, the point of no return and what to grab first",
+      "dek": "The last mission of Chapter 2. Once it starts there is no way back to the Starlet Motel, so check the missables list and save in a separate slot before you open the bathroom door.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 2 finale"
+        ],
+        [
+          "Play as",
+          "Jason, then Lucia"
+        ],
+        [
+          "Where",
+          "Starlet Motel, Port Gellhorn, Kelly County"
+        ],
+        [
+          "Unlocks",
+          "$15,000 saved, Chapter 2 story jobs done, then a text from Cal"
+        ],
+        [
+          "Warning",
+          "Point of no return: the motel is gone for good"
+        ],
+        [
+          "Reward",
+          "No cash; the move to Vice City"
+        ],
+        [
+          "Next",
+          "Welcome to Vice City (Chapter 3)"
+        ]
+      ],
+      "body": "Checking Out is a long shootout and chase that ends Chapter 2. VGC, GIGA and IBTimes all call it a point of no return: it can't be abandoned once started, and the Starlet Motel stops being your home.\n## How it unlocks\n- After Coffee Break, a standing objective called Prepare for Vice City asks you to save at least $15,000. KeenGamer says to keep it in BuckMe, since cash in your pocket is lost if you die or are arrested.\n- Afternoon Delight is the biggest earner: Vicki sends $10,000 the next day. The four Coffee Break jobs (Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle and Thrillbillies) and Billy's Twist Wrist, Smash, Grab also pay.\n- Clear the remaining Chapter 2 story jobs under Map > Story. PowerPyx and KeenGamer both list Veteran Hunted (Meet Bret), which only Jason can do. KeenGamer says Billy's two jobs don't hold up the finale.\n- Reaching $15,000 doesn't start it straight away. GIGA and KeenGamer both say a text from Cal arrives some time later, then a Move to Vice City marker appears on your motel room.\n- Save in a separate slot. KeenGamer notes there's no mission replay. Interact with the bathroom door to begin; walking into the room does nothing.\n## Before you start: missables\nThese are lost once the motel closes to you. GIGA and KeenGamer both list them.\n- Lucia's necklace: pay Linda the $900 from Behind on Payments, as Lucia. See our Just Moved In page.\n- Collector cards: one on the fridge in the cafeteria and one on the washing machine in the laundry room.\n- Magazines: one at reception and one in the cafeteria.\n- Stock up on food from the motel kitchen and healing items such as Zombix and adrenaline. Spend anything you want to spend in Port Gellhorn.\n## Objectives\n- As Jason, take the shotgun from the bed. GIGA identifies it as a Moreland 850.\n- Fight across the parking lot to the cafeteria, using cover. GIGA counts seven or eight attackers.\n- The game switches you to Lucia. Hold the cafeteria against attackers at the windows and from the street. GIGA says there's a first-aid cabinet between the coffee machine and the sink.\n- Out on the road, Jason takes a car. As Lucia, shoot the biker who blocks you, then take his motorbike.\n- Follow Jason closely. Falling too far behind can fail the mission (VGC, IBTimes).\n- On the road by the railway tracks, ride up alongside his car at speed and press jump when the prompt appears. GIGA gives it as Square on PlayStation and X on Xbox.\n- Jason drives. As Lucia, shoot at the pursuing police from the window. Aim for tyres and engines to stop cars quickly.\n## Tips\n- The shotgun is good at range here, so don't rush out of cover.\n- Use grenades or molotovs on the cafeteria windows if you have them (GIGA).\n- If the biker escapes for too long, reload and try again (GIGA).\n## Rewards\nNo money or vehicle. The reward is the move to Vice City and the start of Chapter 3.\n## What happens (spoilers)\n!! Cal's text is a Leonida Journal story about a couple found murdered near Port Gellhorn. Jason and Lucia realise the people chasing them are close.\n!! The motel is attacked while they're there, and the police arrive in the middle of it.\n!! The chapter ends with the couple driving into Vice City. GIGA and KeenGamer say the motel's doors are locked if you go back, and its residents are gone.\n## Not yet confirmed\n- GIGA lists a third collector card, in the toilet of the room next to reception, and says Port Gellhorn keeps a wanted status on you until later in the game. KeenGamer lists helping Wyman with his car as a missable. We haven't seen these in a second guide.\n## Next\nWelcome to Vice City, the first mission of Chapter 3.",
+      "unconfirmed": true,
+      "checklist": [
+        "$15,000 saved in BuckMe",
+        "Veteran Hunted done (Jason)",
+        "Lucia's necklace bought back from Linda",
+        "Collector card: cafeteria fridge",
+        "Collector card: laundry room washing machine",
+        "Magazine: reception",
+        "Magazine: cafeteria",
+        "Manual save in a separate slot"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Checking Out walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-checking-out-walkthrough/"
+        },
+        {
+          "name": "GIGA: Check-Out solution and missables (German)",
+          "url": "https://www.giga.de/games/gta-6-check-out-35-loesung-verpassbares-point-of-no-return-kapitel-2--01M8VW1ERZAYV0N86075FQNACV"
+        },
+        {
+          "name": "IBTimes UK: Checking Out guide",
+          "url": "https://www.ibtimes.co.uk/gta-6-checking-out-mission-starlet-motel-guide-1833748"
+        },
+        {
+          "name": "KeenGamer: Prepare for Vice City and starting Checking Out",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-prepare-for-vice-city-walkthrough-how-to-get-15000-and-start-checking-out/"
+        },
+        {
+          "name": "PowerPyx: Prepare for Vice City walkthrough",
+          "url": "https://powerpyx.com/gta-6-prepare-for-vice-city-walkthrough"
+        },
+        {
+          "name": "VGC: Chapter 2 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-welcome-to-vice-city",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 36,
+      "date": "2026-12-09",
+      "title": "GTA 6 Welcome to Vice City walkthrough: the Jack of Hearts and the Bayside apartment",
+      "dek": "Chapter 3 opens with a short drive into the city, a meeting at a club and a new home. There's one small choice and no combat.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3, first mission"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Where",
+          "Jack of Hearts, Crosstown, then Bayside Apartments, Vice City"
+        ],
+        [
+          "Unlocks",
+          "Starts straight after Checking Out"
+        ],
+        [
+          "Reward",
+          "The Bayside apartment as your new base"
+        ],
+        [
+          "Next",
+          "Dealer Recommendation"
+        ]
+      ],
+      "body": "Welcome to Vice City is a gentle start to Chapter 3. It introduces you to the people who'll give you work in the city and gives the couple a proper home.\n## How it starts\nIt follows straight on from Checking Out. On the drive in, Jason calls his old friend Dre'Quan, and the GPS takes you to the Jack of Hearts, a strip club. GIGA puts the club in Crosstown.\n## Objectives\n- Park outside. The front door is locked, so walk round to the back entrance.\n- Meet Dre'Quan at the back and follow him through the club to the stairs. GIGA says you can't switch characters here.\n- Optional: take the money Dre'Quan offers and throw it at the dancers (see below), then return to the stairs.\n- Upstairs, meet Dre'Quan's boss, Boobie Ike. A cutscene follows.\n- Drive to Bayside Apartments. Park in the covered lot behind the building in the marked space.\n- Go up to the second floor and into the apartment. GIGA gives it as number 201. A closing scene ends the mission.\n## The choice: the club money\n- Take it: you get a longer optional section in the club. VGC gives the controls as L2 to focus on a dancer and R1 to throw cash.\n- Turn it down: GIGA says Lucia takes the money herself and Jason heads upstairs. You only skip the optional section.\nGIGA says neither choice affects the story, your money or later missions.\n## Rewards\n- The Bayside apartment becomes the couple's base. VGC says time spent there together raises their relationship.\n- VGC adds that Pay 'n' Spray garages can now buy and register cars with Standard Trackers.\n## Getting a car\nGIGA says an optional objective called Get a Vehicle appears afterwards in the story list, with no map marker. You can pay to have your old car delivered through the Scooter Bros app, or steal another one and register it at a Pay 'n' Spray if you have garage space.\n## What happens (spoilers)\n!! Boobie offers Jason and Lucia somewhere to stay, which is how they end up at Bayside.\n!! GIGA says the couple's old cars were seized by the police after the events of Chapter 2.\n## Not yet confirmed\n- GIGA puts the Scooter Bros fee for your old car at about $700 to $900 with delivery.\n- GIGA says a puzzle on the apartment laptop rewards a pink Pfister Growler, and that Ultimate Edition owners can now pick up a 1955 Vapid Stanier and the Shore Court garage near the Ocean View Hotel in Ocean Beach. We haven't seen these in a second guide.\n## Next\nGIGA names Dealer Recommendation as the next story mission.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Welcome to Vice City walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-welcome-to-vice-city-mission-walkthrough/"
+        },
+        {
+          "name": "GIGA: Welcome to Vice City solution (German)",
+          "url": "https://www.giga.de/games/gta-6-welcome-to-vice-city-36-loesung-geld-annehmen-oder-nicht--01M8XPSKRZ0R3F1RSB7SBNDJHQ"
         }
       ]
     }
