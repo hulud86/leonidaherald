@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-10",
+  "edition": "2026-12-11",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -3224,10 +3224,10 @@
         ],
         [
           "Next",
-          "Dealer Recommendation"
+          "Dealer's Choice"
         ]
       ],
-      "body": "Welcome to Vice City is a gentle start to Chapter 3. It introduces you to the people who'll give you work in the city and gives the couple a proper home.\n## How it starts\nIt follows straight on from Checking Out. On the drive in, Jason calls his old friend Dre'Quan, and the GPS takes you to the Jack of Hearts, a strip club. GIGA puts the club in Crosstown.\n## Objectives\n- Park outside. The front door is locked, so walk round to the back entrance.\n- Meet Dre'Quan at the back and follow him through the club to the stairs. GIGA says you can't switch characters here.\n- Optional: take the money Dre'Quan offers and throw it at the dancers (see below), then return to the stairs.\n- Upstairs, meet Dre'Quan's boss, Boobie Ike. A cutscene follows.\n- Drive to Bayside Apartments. Park in the covered lot behind the building in the marked space.\n- Go up to the second floor and into the apartment. GIGA gives it as number 201. A closing scene ends the mission.\n## The choice: the club money\n- Take it: you get a longer optional section in the club. VGC gives the controls as L2 to focus on a dancer and R1 to throw cash.\n- Turn it down: GIGA says Lucia takes the money herself and Jason heads upstairs. You only skip the optional section.\nGIGA says neither choice affects the story, your money or later missions.\n## Rewards\n- The Bayside apartment becomes the couple's base. VGC says time spent there together raises their relationship.\n- VGC adds that Pay 'n' Spray garages can now buy and register cars with Standard Trackers.\n## Getting a car\nGIGA says an optional objective called Get a Vehicle appears afterwards in the story list, with no map marker. You can pay to have your old car delivered through the Scooter Bros app, or steal another one and register it at a Pay 'n' Spray if you have garage space.\n## What happens (spoilers)\n!! Boobie offers Jason and Lucia somewhere to stay, which is how they end up at Bayside.\n!! GIGA says the couple's old cars were seized by the police after the events of Chapter 2.\n## Not yet confirmed\n- GIGA puts the Scooter Bros fee for your old car at about $700 to $900 with delivery.\n- GIGA says a puzzle on the apartment laptop rewards a pink Pfister Growler, and that Ultimate Edition owners can now pick up a 1955 Vapid Stanier and the Shore Court garage near the Ocean View Hotel in Ocean Beach. We haven't seen these in a second guide.\n## Next\nGIGA names Dealer Recommendation as the next story mission.",
+      "body": "Welcome to Vice City is a gentle start to Chapter 3. It introduces you to the people who'll give you work in the city and gives the couple a proper home.\n## How it starts\nIt follows straight on from Checking Out. On the drive in, Jason calls his old friend Dre'Quan, and the GPS takes you to the Jack of Hearts, a strip club. GIGA puts the club in Crosstown.\n## Objectives\n- Park outside. The front door is locked, so walk round to the back entrance.\n- Meet Dre'Quan at the back and follow him through the club to the stairs. GIGA says you can't switch characters here.\n- Optional: take the money Dre'Quan offers and throw it at the dancers (see below), then return to the stairs.\n- Upstairs, meet Dre'Quan's boss, Boobie Ike. A cutscene follows.\n- Drive to Bayside Apartments. Park in the covered lot behind the building in the marked space.\n- Go up to the second floor and into the apartment. GIGA gives it as number 201. A closing scene ends the mission.\n## The choice: the club money\n- Take it: you get a longer optional section in the club. VGC gives the controls as L2 to focus on a dancer and R1 to throw cash.\n- Turn it down: GIGA says Lucia takes the money herself and Jason heads upstairs. You only skip the optional section.\nGIGA says neither choice affects the story, your money or later missions.\n## Rewards\n- The Bayside apartment becomes the couple's base. VGC says time spent there together raises their relationship.\n- VGC adds that Pay 'n' Spray garages can now buy and register cars with Standard Trackers.\n## Getting a car\nGIGA says an optional objective called Get a Vehicle appears afterwards in the story list, with no map marker. You can pay to have your old car delivered through the Scooter Bros app, or steal another one and register it at a Pay 'n' Spray if you have garage space.\n## What happens (spoilers)\n!! Boobie offers Jason and Lucia somewhere to stay, which is how they end up at Bayside.\n!! GIGA says the couple's old cars were seized by the police after the events of Chapter 2.\n## Not yet confirmed\n- GIGA puts the Scooter Bros fee for your old car at about $700 to $900 with delivery.\n- GIGA says a puzzle on the apartment laptop rewards a pink Pfister Growler, and that Ultimate Edition owners can now pick up a 1955 Vapid Stanier and the Shore Court garage near the Ocean View Hotel in Ocean Beach. We haven't seen these in a second guide.\n## Next\nDealer's Choice, Boobie's drug deal with Dre'Quan. GIGA's German guide translates the name differently, but VGC, PowerPyx and Alucare all use Dealer's Choice.",
       "unconfirmed": true,
       "sources": [
         {
@@ -3237,6 +3237,248 @@
         {
           "name": "GIGA: Welcome to Vice City solution (German)",
           "url": "https://www.giga.de/games/gta-6-welcome-to-vice-city-36-loesung-geld-annehmen-oder-nicht--01M8XPSKRZ0R3F1RSB7SBNDJHQ"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        }
+      ],
+      "updated": "2026-12-11"
+    },
+    {
+      "slug": "gta-6-veteran-hunted-guide",
+      "section": "around-town",
+      "kind": "side-quest",
+      "date": "2026-12-11",
+      "title": "GTA 6 Veteran Hunted guide: meeting Bret and learning to hunt",
+      "dek": "A short Jason-only job in the north of the map that teaches hunting. It pays $500 and a hunting rifle you keep, and opens Bret's run of hunting requests.",
+      "facts": [
+        [
+          "Type",
+          "Strangers and Freaks side mission"
+        ],
+        [
+          "Giver",
+          "Bret Vogel (a text)"
+        ],
+        [
+          "Play as",
+          "Jason only, without Lucia"
+        ],
+        [
+          "Where",
+          "Bret's hut, Lummox County, near Mount Kalaga"
+        ],
+        [
+          "Unlocks",
+          "A text from Bret in Chapter 2, after Coffee Break"
+        ],
+        [
+          "Reward",
+          "$500 and the Killtelligence SM-69 hunting rifle"
+        ],
+        [
+          "Next",
+          "Bret's hunting sets"
+        ]
+      ],
+      "body": "Veteran Hunted, also listed as Meet Bret, is a hunting tutorial with an old army friend of Jason's. It is short and has no fights. PowerPyx and our Checking Out page both note it's one of the Chapter 2 jobs worth clearing before the move to Vice City.\n## How it unlocks\n- Bret texts Jason while you're saving for the move to Vice City. PowerPyx and GIGA both tie this to finishing Coffee Break; Push Square says it opens earlier, after Breakfast Run. If you don't have the text yet, finish Coffee Break.\n- Only Jason gets the text, and Lucia can't be with him when he starts it. GIGA suggests switching to Jason on his own if nothing arrives.\n- Reply to the text to get a marker in the far north, in Lummox County near Mount Kalaga.\n## Objectives\n- Talk to Bret at his roadside hut, then ride out in his truck to the marked patch of woods.\n- Press L3 and R3 together to show scent and tracks. Follow the white trail until it turns yellow; that's your deer.\n- Look at the animal through binoculars or a rifle scope and hold R1 to study it. This logs its weak spots in your animal records (PowerPyx, GIGA).\n- Shoot the deer with the hunting rifle. Push Square says the target is the deer on the left at the river.\n- Pick up the carcass and put it in Bret's truck when he pulls up.\n- Drive back to the hut and drop the deer in the processing area.\n## Tips\n- One clean shot to the head or heart keeps the kill in the best condition. Every extra hit lowers the quality, and lower quality pays less on later hunts (PowerPyx, GIGA).\n- If you lose the rifle from your loadout, PowerPyx says unique weapons can be taken from any weapon locker, including the ones at Ammu-Nation.\n## Rewards\n- $500 from Bret, sent through BuckMe (PowerPyx, Push Square).\n- The Killtelligence SM-69 hunting rifle, which you keep.\n## After this: Bret's hunting sets\n- Bret then texts Jason with sets of animals to bag. Each set marks hunting areas in purple on the map. GIGA counts 15 sets in all.\n- The first set is a white-tailed buck and doe. The second asks for a skunk, a wild turkey and a wild boar; the third for a cane toad, a nutria and a Nile monitor (GIGA).\n- Match the gun to the animal. GIGA recommends the SM-69 for big game and smaller rifles for small animals; the wrong gun usually drops a kill to Good quality, which still counts but pays less.\n- GIGA says big animals only need a photo of the kill, and Bret collects them. Smaller ones go back to the hut. A pickup truck holds several carcasses at once.\n- Heavy rain keeps many animals away. Sleep to move the clock on.\n## Not yet confirmed\n- GIGA's set list stops at set 3 for now, and we haven't seen a second guide confirm the total of 15 sets or what each set pays. We'll add these when they're confirmed.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "PowerPyx: Veteran Hunted (Meet Bret) walkthrough",
+          "url": "https://powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough"
+        },
+        {
+          "name": "Push Square: Veteran Hunted walkthrough",
+          "url": "https://www.pushsquare.com/guides/gta-6-veteran-hunted-bret-walkthrough"
+        },
+        {
+          "name": "GIGA: all hunting sets for Bret Vogel (German)",
+          "url": "https://www.giga.de/games/gta-6-alle-15-jagdsets-fuer-bret-vogel-abschliessen--01M8PD534GDH5NSGAFXH7ZBG29"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-dealers-choice",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 37,
+      "date": "2026-12-11",
+      "title": "GTA 6 Dealer's Choice walkthrough: Cut or Pure?",
+      "dek": "Boobie calls in a favour and sends Jason on a deal with Dre'Quan. Pure is the smooth route; Cut means a stand-off. Neither changes the story.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Giver",
+          "Boobie, through Dre'Quan"
+        ],
+        [
+          "Play as",
+          "Jason, with a switch to Lucia at the end"
+        ],
+        [
+          "Where",
+          "Jack of Hearts, Crosstown, Vice City"
+        ],
+        [
+          "Unlocks",
+          "Finishing Welcome to Vice City"
+        ],
+        [
+          "Choice",
+          "Cut or Pure product"
+        ],
+        [
+          "Reward",
+          "The cash from the deal; amounts vary by guide"
+        ],
+        [
+          "Next",
+          "Meet the Heders"
+        ]
+      ],
+      "body": "Dealer's Choice is the first real job in Vice City: a drug sale for Boobie, with Dre'Quan riding along. The only decision is what product to take, and VGC and PowerPyx both say it has no lasting effect.\n## How it starts\nFinish Welcome to Vice City, then head to the Jack of Hearts club. Go up the stairs to the recording studio, where Dre'Quan is working with Real Dimez.\n## Objectives\n- Wait for the recording session to end. VGC notes you get to pick a lyric.\n- Walk with Dre'Quan to Boobie's office. Boobie reminds Jason he owes him.\n- Drive with Dre'Quan to the pickup, a second-floor apartment nearby, and meet Tyrone, the supplier. You can cut the chat short if you don't want to wait (PowerPyx).\n- Pick Cut or Pure (see below).\n- Drive to the marked spot a short way south of the club and follow Dre'Quan to the buyers.\n- Hand over the bag and collect the backpack of money. You can tell the buyer to hurry up the testing.\n- Lose any police or gang members, then drive Dre'Quan to the marker. A cutscene ends the mission on the way.\n## The choice: Cut or Pure\n- Pure: the buyers test it, are happy and pay. VGC recommends this for the easiest run.\n- Cut: Boobie says it earns a little more, but the buyers spot it during the test and guns come out. You can offer half price to calm things down, or refuse and fight. Alucare says refusing is the default if you don't pick, and that a shootout can bring two or three wanted stars.\n- Both lead to the same next mission.\n## Tips\n- Settling the deal without violence earns a Professional bonus (PowerPyx).\n- If the deal turns ugly, react fast; Alucare warns there's a moment where Jason can be shot if you hesitate.\n- Don't leave Dre'Quan behind. Any car will do as long as he's near enough to get in; if you drive off without him he sends an angry text (Alucare).\n- PowerPyx says passing a football to kids in the park nearby gives a short tutorial.\n## Rewards\n- The money from the sale. PowerPyx lists $1,500 for the Pure route, but VGC and Alucare give no figure and PowerPyx's own walkthrough isn't consistent, so treat the amount as unconfirmed.\n## What happens (spoilers)\n!! Boobie wants the job done as payback for putting Jason and Lucia up in his Bayside apartment.\n!! Tyrone becomes a buyer you can sell to later (VGC).\n!! The next morning, Cal turns up at the apartment and tries to crack the hard drive. He can't, but remembers Brian had a capable contact in Vice City who might.\n## Next\nMeet the Heders. VGC and Alucare both put it next. PowerPyx goes straight to Dubious Provenance, since both open after this mission.",
+      "unconfirmed": true,
+      "sources": [
+        {
+          "name": "VGC: Dealer's Choice walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-dealers-choice-walkthrough-should-you-choose-cut-or-pure/"
+        },
+        {
+          "name": "PowerPyx: Dealer's Choice walkthrough",
+          "url": "https://www.powerpyx.com/?p=369783"
+        },
+        {
+          "name": "Alucare: Dealer's Choice walkthrough",
+          "url": "https://www.alucare.fr/en/gta-6-soluce-mission-dealers-choice/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-meet-the-heders",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 38,
+      "date": "2026-12-11",
+      "title": "GTA 6 Meet the Heders walkthrough: dinner with Brian and the dockyard container",
+      "dek": "Dinner with Brian and Lori leads to a car theft at the Vice City docks. You come away with the cut-off tool, which opens SCOOP containers all over the map.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Giver",
+          "Brian Heder"
+        ],
+        [
+          "Play as",
+          "Jason at dinner, then Lucia"
+        ],
+        [
+          "Where",
+          "Bayside, then the Vice City docks"
+        ],
+        [
+          "Unlocks",
+          "Dealer's Choice, then a call from Brian a day or two later"
+        ],
+        [
+          "Reward",
+          "Cut-off tool for both characters"
+        ],
+        [
+          "Next",
+          "Dubious Provenance"
+        ]
+      ],
+      "body": "Meet the Heders starts as a dinner and turns into a container heist. It's worth doing early because of the tool it gives you.\n## How it unlocks\n- Finish Dealer's Choice. PowerPyx says Cal needs to have visited the Bayside apartment first, and then Brian gets in touch a day or two later.\n- Start it from the bag of clothes in the apartment bedroom. Jason or Lucia can begin it.\n## Objectives\n- Drive to the restaurant on the east side of the city and meet Brian at the bar.\n- Sit down with Brian and Lori. The game hands Lucia the rest of the job.\n- As Lucia, find the van in the car park across the bridge and open its back doors. This puts her in a disguise and in the driver's seat.\n- Drive to the docks and look for the orange SCOOP containers.\n- Cut into the container at the top of the central stack with the cut-off tool, and get into the car inside. Alucare identifies it as a Pegassi Tempesta.\n- The container is loaded onto a truck and driven off. Chase it on a bike and jump onto the back.\n- Break the car loose from the container.\n- Lose the police, then take the car to the lock-up in the north-west of the city.\n## Choices\n- At the table, ordering the Surf and Turf that Lucia asks for is good for the relationship; rushing her is not (PowerPyx, Alucare).\n- You can bring Lucia a drink from the bar and accept or turn down Brian's cigar. Neither seems to change the mission.\n## Tips\n- Cutting a lock: PowerPyx says hold the trigger (R2 or RT) and keep the bar lined up; Alucare adds that steady, accurate cutting is quicker than forcing it.\n- Jumping onto the truck: ride close to the back and hold Square on PlayStation or X on Xbox.\n- Freeing the car: interact with it, then hold L2 or LT.\n- Stay on the highway and avoid crashing the car during the escape.\n- The other dock containers are optional. PowerPyx found a cigar and about $600 in the first one.\n- Alucare says that if you lose the truck it heads to a compound in Salton, where you can still take the car back by force.\n## Rewards\n- The cut-off tool, kept by both Jason and Lucia. It opens SCOOP containers around Leonida.\n- No cash payout is listed by either guide.\n## What happens (spoilers)\n!! Brian agrees to put the couple in touch with Raul Bautista, who might crack the hard drive and find them work. Raul's price is a car stolen from the port.\n!! The container is being moved by the Guardia brothers while Lucia is inside (Alucare).\n!! PowerPyx says Lucia finds a severed head in the car's boot, and Raul later sends her security footage of the theft. Alucare describes Lucia starting to work out what Raul really wanted.\n## Next\nDubious Provenance, started from the bag in the apartment's closet. Alucare also notes that stealing a Schafter V12 from a Salton garage as Lucia opens Car Service, a Lucia-only mission.",
+      "sources": [
+        {
+          "name": "PowerPyx: Meet the Heders walkthrough",
+          "url": "https://powerpyx.com/gta-6-meet-the-heders-walkthrough"
+        },
+        {
+          "name": "Alucare: Meet the Heders walkthrough",
+          "url": "https://www.alucare.fr/en/gta-6-soluce-mission-meet-the-heders/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-dubious-provenance",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 39,
+      "date": "2026-12-11",
+      "title": "GTA 6 Dubious Provenance walkthrough: should you give Halifax the statue?",
+      "dek": "A three-part job about a bronze statue and a slippery art dealer in Capri. Hand it over to get a watch you can otherwise miss; either way you end up with $2,500, a car and the statue.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3, in three parts"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Where",
+          "Bayside, then Capri, Mariana County"
+        ],
+        [
+          "Unlocks",
+          "After Dealer's Choice; start from the bag in the apartment closet"
+        ],
+        [
+          "Missable",
+          "Crowex Octane watch if you refuse Halifax"
+        ],
+        [
+          "Reward",
+          "About $2,500 in cash and jewellery, a '32 Hustler and the statue"
+        ],
+        [
+          "Next",
+          "Mami Knows Best"
+        ]
+      ],
+      "body": "Dubious Provenance has two choices and one missable item. KeenGamer warns there's no mission replay and you can't save manually during it, so save before each part if you want to see both outcomes.\n## How it starts\n- Finish Dealer's Choice. KeenGamer and VGC's list place it after Meet the Heders.\n- Interact with the bag in the Bayside apartment closet, then go to Evelyn Andrews Antiques on South Cunningham Drive in Capri.\n## Part 1: the appraisal\n- Show Evelyn the statue. She won't touch it.\n- A dealer called Halifax offers to value it privately and leaves his watch as security.\n- Choice: give him the statue or keep it (see below).\n- There's an optional objective to look around Capri. It disappears if you go into a shop or leave the town (PowerPyx).\n## Part 2: the antique shop\n- Get into the shop. You can break down the front door, or go round the back, climb the stairs, drop onto the lower roof and get in through the window over the air-conditioning unit.\n- Let your partner in and search. The key item is in the desk drawer in the north corner (PowerPyx); wait long enough and your partner finds Halifax's planner for you (Alucare).\n- Leave before Evelyn returns, then find Halifax at the motel. Alucare gives it as Room 111 at the Sweet Bay Inn.\n- Choice: trust Halifax or not. Trusting him pauses the mission until Evelyn gets in touch; not trusting him goes straight to the chase. KeenGamer recommends not trusting him to save time.\n## Part 3: the chase\n- Go to the house Evelyn points you to.\n- Halifax runs. Stay close; you lose if he gets out of sight (Alucare). The chase switches between Jason and Lucia.\n- To board his boat, get alongside and hold jump. When he's on foot, shoot him in the leg.\n- Call Jason over when you have him. Then decide whether to shoot or spare Halifax.\n## The choices\n- Give or keep the statue: giving it earns the Crowex Octane watch. If you refuse, Halifax texts later with an optional call-back. Ignore it and it expires when Chapter 3 ends, and you lose the rest of the mission (PowerPyx, KeenGamer).\n- Shoot or spare: KeenGamer says this only affects your Criminal Profile. It recommends sparing him.\n## Rewards\n- Crowex Octane watch, only if you hand over the statue. KeenGamer says it's the only missable reward.\n- About $2,500 in jewellery and cash, a '32 Hustler you can keep or sell, and the statue back, all from Halifax's storage unit (PowerPyx, KeenGamer).\n## What happens (spoilers)\n!! Evelyn thinks the statue is either a brilliant fake or stolen goods. Once Halifax has it, he goes quiet.\n!! Halifax attacks Evelyn and runs for it. In the chase he crashes his boat, takes a golf cart and pepper-sprays Jason before he's stopped.\n!! Cornered, he leads the couple to his lock-up, where they get the statue back along with his stash.\n## Not yet confirmed\n- Alucare mentions a mission called Caught Off Guard that changes where the statue starts. We haven't seen it in another guide.\n## Next\nMami Knows Best, a Lucia mission (PowerPyx, KeenGamer, Alucare).",
+      "unconfirmed": true,
+      "checklist": [
+        "Saved before Part 1",
+        "Statue given to Halifax (watch)",
+        "Shop searched and planner found",
+        "Halifax caught",
+        "Storage unit emptied: cash, '32 Hustler, statue"
+      ],
+      "sources": [
+        {
+          "name": "PowerPyx: Dubious Provenance walkthrough",
+          "url": "https://powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough"
+        },
+        {
+          "name": "KeenGamer: Dubious Provenance walkthrough",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-benedict-halifax-full-dubious-provenance-walkthrough/"
+        },
+        {
+          "name": "Alucare: Dubious Provenance walkthrough",
+          "url": "https://www.alucare.fr/en/gta-6-soluce-mission-dubious-provenance/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
         }
       ]
     }
