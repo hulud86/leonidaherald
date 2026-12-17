@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-16",
+  "edition": "2026-12-17",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -4064,7 +4064,7 @@
           "Crosstown Traffic"
         ]
       ],
-      "body": "Raul's first job for the pair together. Most of it is one long chase, with Lucia driving and Jason shooting. Ammo is unlimited while Jason is shooting from the car (VGC).\n## How it starts\n- VGC, PowerPyx and gta.wiki all list Car Service as the unlock. Raul gets in touch and asks you to collect a car and meet him.\n- Go to the marker on Waxman Island with both Jason and Lucia.\n## Objectives\n- Enter 2404 on the keypad by the garage door (VGC, PowerPyx). The car inside is the Schafter V12 from Car Service, according to gta.wiki.\n- As Lucia, drive to the meeting point in the south of Ocean Beach.\n- Hold off the police. The game switches you to Jason, who shoots from the car while Lucia drives.\n- After the car comes to a stop, Jason fights on foot for a short while. Use healing items from your inventory if you need them.\n- Back as Lucia, reverse out to the street and drive to the Rialto Islands, dodging police cars while Jason and Raul shoot.\n- Jump the partly raised bridge. VGC and PowerPyx both say this shakes off the police.\n- Go to the parking lot, get out and destroy the car. gta.wiki lists the objective as torching it; VGC says any method works, from a molotov to a sticky bomb.\n- Get in the van parked nearby (a Burrito, per gta.wiki) and drive Raul to the drop-off in Bayside. He gets out and the mission ends.\n## Tips\n- Shoot tyres and engines, not drivers. PowerPyx says that keeps your criminal rating at Professional or Hardened, while killing officers tends to push it to Violent.\n- Officers on foot can be stopped with shots to the legs (VGC, PowerPyx).\n- As Lucia, concentrate on driving; the shooting happens without you.\n## Rewards\n- $3,000 (VGC, PowerPyx).\n## What happens (spoilers)\n!! Raul has just robbed a Fleeca bank on his own, and the police are right behind him when he jumps in the car.\n!! Once they're clear, he tells the pair the robbery was a distraction for a bigger job his crew was pulling. He pays them in cash and says he'll call with more work (gta.wiki).\n## Next\n- Crosstown Traffic, another job for Raul (PowerPyx, gta.wiki).\n- gta.wiki says Caught Slipping opens if you've also finished Boobie Time. That hasn't been confirmed in a second guide yet.",
+      "body": "Raul's first job for the pair together. Most of it is one long chase, with Lucia driving and Jason shooting. Ammo is unlimited while Jason is shooting from the car (VGC).\n## How it starts\n- VGC, PowerPyx and gta.wiki all list Car Service as the unlock. Raul gets in touch and asks you to collect a car and meet him.\n- Go to the marker on Waxman Island with both Jason and Lucia.\n## Objectives\n- Enter 2404 on the keypad by the garage door (VGC, PowerPyx). The car inside is the Schafter V12 from Car Service, according to gta.wiki.\n- As Lucia, drive to the meeting point in the south of Ocean Beach.\n- Hold off the police. The game switches you to Jason, who shoots from the car while Lucia drives.\n- After the car comes to a stop, Jason fights on foot for a short while. Use healing items from your inventory if you need them.\n- Back as Lucia, reverse out to the street and drive to the Rialto Islands, dodging police cars while Jason and Raul shoot.\n- Jump the partly raised bridge. VGC and PowerPyx both say this shakes off the police.\n- Go to the parking lot, get out and destroy the car. gta.wiki lists the objective as torching it; VGC says any method works, from a molotov to a sticky bomb.\n- Get in the van parked nearby (a Burrito, per gta.wiki) and drive Raul to the drop-off in Bayside. He gets out and the mission ends.\n## Tips\n- Shoot tyres and engines, not drivers. PowerPyx says that keeps your criminal rating at Professional or Hardened, while killing officers tends to push it to Violent.\n- Officers on foot can be stopped with shots to the legs (VGC, PowerPyx).\n- As Lucia, concentrate on driving; the shooting happens without you.\n## Rewards\n- $3,000 (VGC, PowerPyx).\n## What happens (spoilers)\n!! Raul has just robbed a Fleeca bank on his own, and the police are right behind him when he jumps in the car.\n!! Once they're clear, he tells the pair the robbery was a distraction for a bigger job his crew was pulling. He pays them in cash and says he'll call with more work (gta.wiki).\n## Next\n- Crosstown Traffic, another job for Raul (PowerPyx, gta.wiki, VGC). Our walkthrough is now up.\n- Caught Slipping needs both First Impressions and Boobie Time finished (gta.wiki, VGC, PowerPyx). It triggers when you next go home to the Bayside apartment, so you may meet it a little later in the story.",
       "unconfirmed": true,
       "checklist": [
         "Garage opened with 2404",
@@ -4086,6 +4086,203 @@
         {
           "name": "gta.wiki: First Impressions",
           "url": "https://gta.wiki/wiki/First_Impressions"
+        },
+        {
+          "name": "VGC: Caught Slipping walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-caught-slipping-walkthrough/"
+        },
+        {
+          "name": "VGC: Crosstown Traffic walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-crosstown-traffic-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Caught Slipping walkthrough",
+          "url": "https://www.powerpyx.com/?p=369808"
+        }
+      ],
+      "updated": "2026-12-17"
+    },
+    {
+      "slug": "gta-6-mission-crosstown-traffic",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 47,
+      "date": "2026-12-17",
+      "title": "GTA 6 Crosstown Traffic walkthrough: the metro, the boat convoy and the Coast Guard",
+      "dek": "Raul splits the pair across Vice City: Jason tails a boat convoy while Lucia chases down a metro train. Move fast on the train section, and aim for drivers when the Coast Guard arrives.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia (switches back and forth)"
+        ],
+        [
+          "Giver",
+          "Raul Bautista"
+        ],
+        [
+          "Start",
+          "Lucia at the Courtyard Bar in Stockyard, or Jason at the boatyard in La Perle"
+        ],
+        [
+          "Unlocks",
+          "After First Impressions; Raul calls"
+        ],
+        [
+          "Reward",
+          "$3,000"
+        ],
+        [
+          "Next",
+          "Clonin' Keys, Makin' Gs and Credit Check"
+        ]
+      ],
+      "body": "Raul's second job for the pair. The game cuts between Jason on the water and Lucia on the metro, and it ends with a long gunfight on a boat. VGC and gta.wiki both describe the same run of objectives.\n## How it starts\n- Finish First Impressions and wait for Raul's call (VGC, gta.wiki).\n- You can start from either side: Lucia meets Raul at the Courtyard Bar in Stockyard, or Jason meets Karim at the boatyard in La Perle. VGC says the choice makes no difference to the mission or the pay.\n## Objectives\n- As Jason, follow the boats on a motorbike along the dirt tracks beside the river. You can't attack them yet. VGC says losing them or ending up in the water fails the mission.\n- As Lucia, you miss the train. Run along under the elevated track to the next station; VGC suggests grabbing a car or a rental scooter if one is close. Get on the metro.\n- Walk to the front carriage and lean on the Guardia Brothers man there. Take his phone and make him call the boat crew. VGC says either dialogue option works.\n- Back as Jason, deal with the two armed men on the dock, then follow the boats again, taking Karim's directions (including the turn at the bridge). A ramp launches you onto one of the boats; clear its crew and jump across to the one carrying the shipment.\n- As Lucia, fight off the gang on the train hand to hand, then hit the emergency stop button near the rear before the next station (VGC, gta.wiki). gta.wiki lists opening the train door as the next step.\n- With both of them on the boat, hold off jet skis, gunboats and a Coast Guard helicopter until the mission plays out.\n## Tips\n- Be quick on the metro section. The longer you take, the harder it is to catch the train, and VGC warns you can fail by falling too far behind.\n- Before the boat fight, check the back seats: VGC says there's an assault rifle and body armour there.\n- Ammo is unlimited during the boat defence, though you still reload every 30 rounds (VGC).\n- Shoot the drivers of chasing boats and jet skis rather than the vehicles; VGC says they crash straight away. For the helicopter, aim at the pilot through the windscreen.\n## Rewards\n- $3,000 (VGC, gta.wiki).\n## What happens (spoilers)\n!! The cargo belongs to the Guardia Brothers. gta.wiki says Raul and Lucia set the job up to grab their money.\n!! Karim ends the chase by dropping containers from a bridge (VGC); gta.wiki describes him closing a drawbridge to cut off the Coast Guard.\n!! At Peacock Bay Marina, Raul won't say why he's going after the Guardia Brothers. gta.wiki says they move drugs for the Polilla Negra cartel.\n## Next\n- gta.wiki says this mission opens both Clonin' Keys, Makin' Gs and Credit Check, and VGC's Credit Check guide agrees that one follows Crosstown Traffic.",
+      "checklist": [
+        "Kept up with the boats on the bike",
+        "Lucia made it onto the metro",
+        "Guardia Brothers man made the call",
+        "Jumped onto the shipment boat",
+        "Emergency stop pulled",
+        "Fought off the Coast Guard"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Crosstown Traffic walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-crosstown-traffic-walkthrough/"
+        },
+        {
+          "name": "gta.wiki: Crosstown Traffic",
+          "url": "https://gta.wiki/wiki/Crosstown_Traffic"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-clonin-keys-makin-gs",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 48,
+      "date": "2026-12-17",
+      "title": "GTA 6 Clonin' Keys, Makin' Gs walkthrough: getting the Key Cloner and Randy's Zorrusso",
+      "dek": "Randy puts the Key Cloner app on your phone and sends you after a Zorrusso in an Ocean Beach garage. Keep your speed up on the drive back, or the car's tracker calls the police.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Play as",
+          "Jason or Lucia"
+        ],
+        [
+          "Giver",
+          "Randy Kozlov"
+        ],
+        [
+          "Where",
+          "Hathaway Apartments garage, Ocean Beach, then Leonida Auto World in Balsero"
+        ],
+        [
+          "Unlocks",
+          "After Crosstown Traffic; Randy gets in touch"
+        ],
+        [
+          "Unlocks for you",
+          "Key Cloner phone app; Randy's Wish List"
+        ],
+        [
+          "Reward",
+          "Around $20,000, depending on the car's condition"
+        ]
+      ],
+      "body": "A short car theft for Randy, the dealer at Leonida Auto World you met at the end of Car Service. It matters more than its length suggests, because it gives you the Key Cloner app, which you keep for the rest of the game.\n## How it starts\n- Finish Crosstown Traffic, then wait for Randy to get in touch (gta.wiki, theclick, Magic Game World). Either Jason or Lucia can take it.\n- Head for the Hathaway Apartments in Ocean Beach. Magic Game World says you climb the wall to get into the walled garage.\n## Objectives\n- Take Randy's call and install the Key Cloner from your phone. theclick and Magic Game World both say that once it's installed, both characters have it.\n- Find the Zorrusso. Three guides put it on the ground floor of the garage, towards the east side.\n- Go to the driver's door and choose to clone the key. Hold the right stick in the direction the prompt shows until the meter fills; the prompt turns pink when you have it right (theclick, Magic Game World).\n- Drive the car out and head for Randy's showroom. The Zorrusso has a tracker: a red icon above the minimap fills when you drive slowly, and if it fills completely the police are called (theclick, Magic Game World).\n- The tracker icon goes grey as you get near the showroom, so you can ease off for the last stretch. Drive round to the garage door and into the workshop. Randy looks the car over and pays you.\n## Tips\n- Plan a street ahead so you can pass slow traffic without braking hard at junctions.\n- Crashes cost you twice: they slow you down for the tracker and they cut what Randy pays. allthings.how notes he warns you that damage means less money.\n- Don't swing into the garage at the last moment; Magic Game World says a late turn is an easy way to scrape the car.\n## Rewards\n- About $20,000. allthings.how recorded $20,250 after going off the road; Magic Game World and theclick give $21,250. Magic Game World also mentions a bonus of up to $10,000 for a car in very good condition, which we haven't seen confirmed elsewhere.\n- The Key Cloner stays on your phone afterwards, and Randy's Wish List of cars to steal opens up (Magic Game World, theclick).\n## What happens (spoilers)\n!! Randy takes the Zorrusso off your hands and shows the pair a list of further cars he needs for one buyer (gta.wiki).\n## Next\n- allthings.how lists Credit Check after this mission. Credit Check is also available straight after Crosstown Traffic, so you can play the two in either order, according to gta.wiki.",
+      "unconfirmed": true,
+      "checklist": [
+        "Key Cloner installed",
+        "Found the Zorrusso",
+        "Key cloned",
+        "Kept ahead of the tracker",
+        "Delivered to Randy"
+      ],
+      "sources": [
+        {
+          "name": "gta.wiki: Clonin' Keys, Makin' Gs",
+          "url": "https://gta.wiki/wiki/Clonin%27_Keys,_Makin%27_Gs"
+        },
+        {
+          "name": "Magic Game World: Clonin' Keys, Makin' Gs walkthrough",
+          "url": "https://www.magicgameworld.com/gta-6-clonin-keys-makin-gs-walkthrough-steal-randys-zorrusso/"
+        },
+        {
+          "name": "allthings.how: Clonin' Keys, Makin' Gs walkthrough",
+          "url": "https://allthings.how/?p=374789"
+        },
+        {
+          "name": "theclick: Clonin' Keys, Makin' Gs walkthrough",
+          "url": "https://www.theclick.gg/?p=119727"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-credit-check",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 49,
+      "date": "2026-12-17",
+      "title": "GTA 6 Credit Check walkthrough: three Fleeca banks and the Dye Pack Jammer",
+      "dek": "Raul's crew sends Jason and Lucia on a run of three Fleeca bank robberies in one go. Threaten guards before they draw, use the jammer to keep the cash clean, and split up for the getaway.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Giver",
+          "Raul Bautista, by group text"
+        ],
+        [
+          "Start",
+          "Raul's place in Stockyard, behind Vice Vinyl"
+        ],
+        [
+          "Unlocks",
+          "After Crosstown Traffic"
+        ],
+        [
+          "Banks",
+          "Washington Beach, a second Fleeca, then Thompson"
+        ],
+        [
+          "Reward",
+          "$6,000 and the Dye Pack Jammer"
+        ]
+      ],
+      "body": "The pair's first proper bank job: three Fleeca branches back to back, with Raul's crew backing them up. It's the mission that teaches you how bank robbery works, and the Dye Pack Jammer it hands you stays useful afterwards.\n## How it starts\n- Finish Crosstown Traffic. Raul messages both of them to come and meet his crew (VGC, allthings.how). You need both Jason and Lucia.\n- Go to Raul's gate in Stockyard, behind Vice Vinyl. allthings.how says only Lucia gets the prompt to use the intercom.\n## Objectives\n- Talk to Andrea and pick a set of masks. VGC says the choice is cosmetic.\n- Collect the Dye Pack Jammer from Karim. There are sticky bombs on a desk nearby; they're optional but handy for the safes.\n- Get in the getaway car and drive to the first bank, the Fleeca in Washington Beach. Put your mask on, threaten the guards and empty the four marked cash drawers. Then get away and lose the police.\n- Karim gives you the second bank. VGC says to steer clear of the police search area on the way and to send your partner to wait in the car while you go in. Get the safe combination from a teller, or blow the smaller safe with a sticky bomb.\n- The third and biggest bank is the Fleeca on Thompson (allthings.how). Deal with the guards quickly and clear the four drawers. VGC says extra guards turn up partway through, and suggests leaving the inner safe if it looks risky.\n- Send your partner off separately to split the police chase, lose your wanted level, then go back to the Bayside apartment and answer the door to finish (VGC, allthings.how).\n## Tips\n- Threaten guards before they get their guns out. VGC says the job gets much harder once they draw.\n- Each bank has its own safe code. allthings.how says it shows on screen once you threaten a member of staff, and Focus mode (L3 and R3) highlights who might know it.\n- allthings.how says you have about 20 seconds after the alarm before the first police car arrives.\n- Hurting customers or staff counts against your criminal profile (VGC). Customers may pull guns if you stand too close, so keep your distance (allthings.how).\n- If one character's bag is full, swap to the other (VGC).\n## Rewards\n- $6,000 (VGC, allthings.how). allthings.how says it's paid through BuckMe.\n- The Dye Pack Jammer is yours to keep. VGC says it lets you take marked cash from banks and Payday Loans stores without the dye packs spoiling it.\n- allthings.how also reports that BuckMe upgrades you to a Gold Checking Account with a $500,000 limit. That hasn't been confirmed by a second guide yet.\n## Next\n- allthings.how names Scope Out the Bank as the next mission. We'll confirm that before writing it up.",
+      "unconfirmed": true,
+      "checklist": [
+        "Masks chosen",
+        "Dye Pack Jammer collected",
+        "Washington Beach Fleeca robbed",
+        "Second Fleeca robbed",
+        "Thompson Fleeca robbed",
+        "Lost the police",
+        "Answered the door at Bayside"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Credit Check walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-credit-check-walkthrough"
+        },
+        {
+          "name": "allthings.how: Credit Check walkthrough",
+          "url": "https://allthings.how/gta-6-credit-check-walkthrough/"
         }
       ]
     }
