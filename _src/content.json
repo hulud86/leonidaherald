@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-18",
+  "edition": "2026-12-19",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -4264,7 +4264,7 @@
           "$6,000 and the Dye Pack Jammer"
         ]
       ],
-      "body": "The pair's first proper bank job: three Fleeca branches back to back, with Raul's crew backing them up. It's the mission that teaches you how bank robbery works, and the Dye Pack Jammer it hands you stays useful afterwards.\n## How it starts\n- Finish Crosstown Traffic. Raul messages both of them to come and meet his crew (VGC, allthings.how). You need both Jason and Lucia.\n- Go to Raul's gate in Stockyard, behind Vice Vinyl. allthings.how says only Lucia gets the prompt to use the intercom.\n## Objectives\n- Talk to Andrea and pick a set of masks. VGC says the choice is cosmetic.\n- Collect the Dye Pack Jammer from Karim. There are sticky bombs on a desk nearby; they're optional but handy for the safes.\n- Get in the getaway car and drive to the first bank, the Fleeca in Washington Beach. Put your mask on, threaten the guards and empty the four marked cash drawers. Then get away and lose the police.\n- Karim gives you the second bank. VGC says to steer clear of the police search area on the way and to send your partner to wait in the car while you go in. Get the safe combination from a teller, or blow the smaller safe with a sticky bomb.\n- The third and biggest bank is the Fleeca on Thompson (allthings.how). Deal with the guards quickly and clear the four drawers. VGC says extra guards turn up partway through, and suggests leaving the inner safe if it looks risky.\n- Send your partner off separately to split the police chase, lose your wanted level, then go back to the Bayside apartment and answer the door to finish (VGC, allthings.how).\n## Tips\n- Threaten guards before they get their guns out. VGC says the job gets much harder once they draw.\n- Each bank has its own safe code. allthings.how says it shows on screen once you threaten a member of staff, and Focus mode (L3 and R3) highlights who might know it.\n- allthings.how says you have about 20 seconds after the alarm before the first police car arrives.\n- Hurting customers or staff counts against your criminal profile (VGC). Customers may pull guns if you stand too close, so keep your distance (allthings.how).\n- If one character's bag is full, swap to the other (VGC).\n## Rewards\n- $6,000 (VGC, allthings.how). allthings.how says it's paid through BuckMe.\n- The Dye Pack Jammer is yours to keep. VGC says it lets you take marked cash from banks and Payday Loans stores without the dye packs spoiling it.\n- allthings.how also reports that BuckMe upgrades you to a Gold Checking Account with a $500,000 limit. That hasn't been confirmed by a second guide yet.\n## Next\n- allthings.how names Scope Out the Bank as the next mission. We'll confirm that before writing it up.",
+      "body": "The pair's first proper bank job: three Fleeca branches back to back, with Raul's crew backing them up. It's the mission that teaches you how bank robbery works, and the Dye Pack Jammer it hands you stays useful afterwards.\n## How it starts\n- Finish Crosstown Traffic. Raul messages both of them to come and meet his crew (VGC, allthings.how). You need both Jason and Lucia.\n- Go to Raul's gate in Stockyard, behind Vice Vinyl. allthings.how says only Lucia gets the prompt to use the intercom.\n## Objectives\n- Talk to Andrea and pick a set of masks. VGC says the choice is cosmetic.\n- Collect the Dye Pack Jammer from Karim. There are sticky bombs on a desk nearby; they're optional but handy for the safes.\n- Get in the getaway car and drive to the first bank, the Fleeca in Washington Beach. Put your mask on, threaten the guards and empty the four marked cash drawers. Then get away and lose the police.\n- Karim gives you the second bank. VGC says to steer clear of the police search area on the way and to send your partner to wait in the car while you go in. Get the safe combination from a teller, or blow the smaller safe with a sticky bomb.\n- The third and biggest bank is the Fleeca on Thompson (allthings.how). Deal with the guards quickly and clear the four drawers. VGC says extra guards turn up partway through, and suggests leaving the inner safe if it looks risky.\n- Send your partner off separately to split the police chase, lose your wanted level, then go back to the Bayside apartment and answer the door to finish (VGC, allthings.how).\n## Tips\n- Threaten guards before they get their guns out. VGC says the job gets much harder once they draw.\n- Each bank has its own safe code. allthings.how says it shows on screen once you threaten a member of staff, and Focus mode (L3 and R3) highlights who might know it.\n- allthings.how says you have about 20 seconds after the alarm before the first police car arrives.\n- Hurting customers or staff counts against your criminal profile (VGC). Customers may pull guns if you stand too close, so keep your distance (allthings.how).\n- If one character's bag is full, swap to the other (VGC).\n## Rewards\n- $6,000 (VGC, allthings.how). allthings.how says it's paid through BuckMe.\n- The Dye Pack Jammer is yours to keep. VGC says it lets you take marked cash from banks and Payday Loans stores without the dye packs spoiling it.\n- allthings.how also reports that BuckMe upgrades you to a Gold Checking Account with a $500,000 limit. That hasn't been confirmed by a second guide yet.\n## Next\n- Sinfrontera National Bank, listed on the story list as Scope Out the Bank. VGC, PowerPyx and allthings.how all agree it follows Credit Check. See our Sinfrontera National Bank walkthrough.\n- Dre'Quan's Ride or Die also opens up for Jason around now. See our Ride or Die walkthrough.",
       "unconfirmed": true,
       "checklist": [
         "Masks chosen",
@@ -4283,6 +4283,301 @@
         {
           "name": "allthings.how: Credit Check walkthrough",
           "url": "https://allthings.how/gta-6-credit-check-walkthrough/"
+        },
+        {
+          "name": "VGC: Sinfrontera National Bank walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough/"
+        }
+      ],
+      "updated": "2026-12-19"
+    },
+    {
+      "slug": "gta-6-mission-caught-slipping",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 46.5,
+      "date": "2026-12-19",
+      "title": "GTA 6 Caught Slipping walkthrough: catching the Bayside burglars and the Big House Storage unit",
+      "dek": "Someone has broken into the Bayside apartment. Chase down two thieves, check what they took, then move the valuables into a storage unit across town.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Play as",
+          "Jason, then Lucia"
+        ],
+        [
+          "Giver",
+          "None; starts at the apartment door"
+        ],
+        [
+          "Start",
+          "The Bayside apartment, Vice City"
+        ],
+        [
+          "Unlocks",
+          "After Boobie Time and First Impressions"
+        ],
+        [
+          "Ends at",
+          "Big House Storage"
+        ],
+        [
+          "Reward",
+          "No cash"
+        ]
+      ],
+      "body": "A short, mostly on-foot mission with two chases and a drive. Nobody calls you about it: it simply starts when you next go home after the right missions.\n## How it starts\n- VGC and PowerPyx both say it unlocks once you've finished Boobie Time and First Impressions. It triggers when you go back to the Bayside apartment and find the door jammed.\n- Because it waits for you to go home, it can turn up later than that. allthings.how places it much further into Chapter 3, which suggests the timing depends on when you return to the apartment.\n## Objectives\n- Chase the first thief down the stairs and through the building site next door. PowerPyx and VGC say to use Focus (L3 and R3) and aim for the legs to bring them down. allthings.how suggests R3 to keep the camera locked on them.\n- Search the bag the thief drops.\n- The mission switches to Lucia for the second thief. Stop them the same way and search their bag. allthings.how says you can also corner Lucia's thief by a parked car and threaten them instead.\n- Meet up outside the apartment, then drive south to Big House Storage, the yellow building with the name on its side (allthings.how).\n- Go in with Jason, check in at reception and take the lift up to his new unit to put things away. allthings.how gives it as unit A726 on the seventh floor; we haven't seen that confirmed elsewhere yet.\n## Tips\n- Leg shots are the clean way to stop both thieves. VGC says killing them doesn't fail the mission but counts against your criminal profile.\n- If the second thief gets away, VGC says he holes up in a pawn shop and ambushes you there. Win the fight and he drops the bag.\n- Guides disagree on exactly how the two chases are split between Jason and Lucia. If one thief escapes, switch characters and keep going; the mission carries on.\n## Rewards\n- No cash (VGC, PowerPyx). You come away with a storage unit for the couple's valuables.\n## Story notes (spoilers)\n!! The thieves didn't get anything that matters. PowerPyx says they were after things the previous tenant left behind, and allthings.how says Lucia's thief only had clothes.\n!! The hard drive, the statue and the go bag are all still in the apartment. The break-in convinces the pair they've been found, so they move everything to storage.\n## Next\n- Carry on with the Chapter 3 story list. If you haven't yet, Crosstown Traffic is the next main mission in VGC's order.",
+      "unconfirmed": true,
+      "checklist": [
+        "First thief stopped",
+        "First bag searched",
+        "Second thief stopped",
+        "Second bag searched",
+        "Drove to Big House Storage",
+        "Valuables stored in the unit"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Caught Slipping walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-caught-slipping-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Caught Slipping walkthrough",
+          "url": "https://www.powerpyx.com/?p=369808"
+        },
+        {
+          "name": "allthings.how: Caught Slipping walkthrough",
+          "url": "https://allthings.how/gta-6-caught-slipping-walkthrough/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-sinfrontera-national-bank",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 50,
+      "date": "2026-12-19",
+      "title": "GTA 6 Sinfrontera National Bank walkthrough: scoping out the bank (all targets)",
+      "dek": "Raul wants a closer look at a bank in Tequesta. Blend in with the customers, study the security with Focus, then join Raul upstairs. No shooting, no reward, and it runs straight into Security Expert.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3 (The Cartel Heist)"
+        ],
+        [
+          "Also listed as",
+          "Scope Out the Bank"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Giver",
+          "Raul Bautista"
+        ],
+        [
+          "Start",
+          "Sinfrontera National Bank, Tequesta, Vice City"
+        ],
+        [
+          "Unlocks",
+          "After Credit Check"
+        ],
+        [
+          "Reward",
+          "No cash"
+        ],
+        [
+          "Next",
+          "Security Expert (starts straight away)"
+        ]
+      ],
+      "body": "The first step towards the chapter's big job. It's a quiet reconnaissance mission: you walk around a bank looking like a customer and take note of its security.\n## How it starts\n- Finish Credit Check. Raul then asks the pair to meet him at the bank in Tequesta (VGC, PowerPyx). On the story list it may appear as Scope Out the Bank.\n- allthings.how says the bank stands next to Tequesta station on the City Mule metro line, so the metro is an easy way there.\n- You need both Jason and Lucia. Guides disagree on who you control: VGC and PowerPyx have you as Lucia following Jason, while allthings.how has Jason following Lucia. It likely depends on who starts it; the steps are the same.\n## Objectives\n- Climb the front steps and go in through the main entrance.\n- Follow your partner to a table in the hall and lean on it to blend in.\n- Turn on Focus (L3 and R3) and study each highlighted target. Hold to inspect it: allthings.how and PowerPyx give R1 (RB on Xbox), with L2 to zoom.\n- When you've studied them all, Raul calls you upstairs. Go to the seating area, sit next to Raul and Andrea and watch the scene that ends the mission.\n## The targets\nAll three guides agree on the first four. allthings.how and VGC also mention the tellers.\n- The security cameras, high up above the counter.\n- A man in a pink suit near your table.\n- The guards by the lifts at the far end of the hall.\n- The security panel between the lift doors.\n- The staff at the counter. VGC says to try them if the mission doesn't move on after the others.\n## Tips\n- Study from a distance. allthings.how says staring at a guard up close gets you confronted, and VGC says to keep away from the lifts and restricted areas.\n- Your characters usually remark on each target once it counts. If Raul doesn't call, go back over the list (VGC).\n## Rewards\n- None in cash (VGC, PowerPyx).\n## Story notes (spoilers)\n!! The bank is a front for the cartel La Polilla Negra, which uses it to move and clean its money (PowerPyx, allthings.how). The man in pink and the guards are cartel muscle.\n!! Raul's plan is to empty the vault. To get in, the crew need the bank's security expert, Nicole Park, which sets up the next mission.\n## Next\n- Security Expert begins as soon as this ends, with no break (VGC, allthings.how). See our Security Expert walkthrough.",
+      "checklist": [
+        "Entered the bank",
+        "Leaned at the table",
+        "Cameras studied",
+        "Man in pink studied",
+        "Guards studied",
+        "Security panel studied",
+        "Sat with Raul"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Sinfrontera National Bank walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-sinfrontera-national-bank-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Sinfrontera National Bank walkthrough",
+          "url": "https://www.powerpyx.com/?p=369806"
+        },
+        {
+          "name": "allthings.how: Scope Out the Bank walkthrough",
+          "url": "https://allthings.how/gta-6-scope-out-the-bank-walkthrough/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-security-expert",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 51,
+      "date": "2026-12-19",
+      "title": "GTA 6 Security Expert walkthrough: getting Nicole out and back to Raul",
+      "dek": "Straight after the bank, Jason and Lucia head out of the city to pick up the one person who can open its vault. Case the house, sneak in, and get her to Raul's planning room in Stockyard.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3 (The Cartel Heist)"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia"
+        ],
+        [
+          "Giver",
+          "Raul Bautista"
+        ],
+        [
+          "Start",
+          "Begins automatically after Sinfrontera National Bank"
+        ],
+        [
+          "Where",
+          "A guarded house in Leonard County (see below)"
+        ],
+        [
+          "Ends at",
+          "Raul's planning room, Stockyard"
+        ],
+        [
+          "Reward",
+          "No cash; Nicole joins the crew"
+        ]
+      ],
+      "body": "A stealth-first mission that can turn into a gunfight. The aim is simple: get Nicole, the bank's security expert, away from her guards and deliver her to Raul.\n## How it starts\n- It follows on directly from Sinfrontera National Bank. There's no marker to find (VGC, PowerPyx, allthings.how).\n- VGC and PowerPyx put the house in Waning Sands, Leonard County. allthings.how describes it as a gated estate on the west side of Lake Bonner. We haven't been able to confirm whether those are the same place, so follow the marker.\n## Objectives\n- Drive to the house and roll past it slowly so Jason can size up the guards (VGC, PowerPyx).\n- Park nearby on the marked spot and get out.\n- Sneak in behind Jason. PowerPyx says to wait for a guard to step out of the back door and slip in while he's outside, then head for the closed bedroom in the north-east corner.\n- Find Nicole and carry her out. Stay right behind Jason as you go round the back and down the side of the house, then put her in the car.\n- Get clear of the area to lose the guards, then drive to Raul's planning room in Stockyard and pull into the gated lot to finish. allthings.how says Auto Drive is available for this leg.\n## If it turns into a fight\n- allthings.how's run includes shootouts at the open garage and in the kitchen; VGC and PowerPyx describe a clean stealth route. VGC doesn't say whether being spotted fails the mission, so treat the fight as what happens if stealth breaks down.\n- If shooting starts, turn on Focus first to see guards through walls, and hold the corner of the kitchen by the fridge so the cartel men come to you through the archway (allthings.how).\n- allthings.how also recommends Adrenaline (hold L1 and press Triangle) to cut the damage you take.\n## Rewards\n- No cash (VGC, PowerPyx). The payoff is a new member of Raul's crew.\n## Story notes (spoilers)\n!! Nicole has been skimming money from La Polilla Negra, and VGC says the cartel means to kill her once her current job is done. Raul knows all about it.\n!! Raul offers her a way out if she opens the vault she designed. She agrees and joins the crew.\n## Next\n- New heist preparation jobs appear on the story list. Guides don't agree on what comes next: allthings.how points to Company Property, PowerPyx to Caught Slipping (if you haven't done it), and VGC's Chapter 3 list has Ride or Die. See our Ride or Die walkthrough.",
+      "unconfirmed": true,
+      "checklist": [
+        "Drove past the house",
+        "Parked on the marker",
+        "Got inside unseen",
+        "Found Nicole",
+        "Got Nicole to the car",
+        "Lost the guards",
+        "Delivered Nicole to Stockyard"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Security Expert walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-security-expert-mission-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Security Expert walkthrough",
+          "url": "https://www.powerpyx.com/?p=369807"
+        },
+        {
+          "name": "allthings.how: Security Expert walkthrough",
+          "url": "https://allthings.how/gta-6-security-expert-walkthrough/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-ride-or-die",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 52,
+      "date": "2026-12-19",
+      "title": "GTA 6 Ride or Die walkthrough: DWNPLY's sneakers, the keys and the Schutzen",
+      "dek": "Dre'Quan wants payback on the rapper DWNPLY. Get a pair of his sneakers, use them to get close at the Jagua Club, take his keys and drive off in his car.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Play as",
+          "Jason only"
+        ],
+        [
+          "Giver",
+          "Dre'Quan Priest"
+        ],
+        [
+          "Start",
+          "Outside the Jack of Hearts, Crosstown"
+        ],
+        [
+          "Unlocks",
+          "After Credit Check (Meet Dre'Quan on the story list)"
+        ],
+        [
+          "Cost",
+          "$1,580 if you buy the sneakers"
+        ],
+        [
+          "Car",
+          "Benefactor Schutzen"
+        ],
+        [
+          "Ends at",
+          "Stockyard Speedshop"
+        ],
+        [
+          "Reward",
+          "No cash"
+        ]
+      ],
+      "body": "A Jason-only job for Dre'Quan that's part shopping trip, part car theft. The only real decision is how you get the sneakers.\n## How it starts\n- It appears as Meet Dre'Quan on Jason's story list after Credit Check (gtaboss, allthings.how). Magic Game World says Dre'Quan texts about a day later.\n- Go alone to the Jack of Hearts in Crosstown. If Dre'Quan isn't outside, sit on the ledge by the entrance and wait for him (gtaboss, Magic Game World).\n## Objectives\n- Drive to the Eris store in Downtown and get a pair of DWNPLY sneakers. They aren't on the ground floor.\n- Take them back to Dre'Quan, who waits near the exit.\n- Follow him to the Jagua Club. Show the bouncer the shoes to get in.\n- Find DWNPLY in the VIP area upstairs, give him the shoes and take his keys. Keep holding the button: he stops to ask who the autograph is for, and gtaboss and Alucare say For My Nephew is the quickest answer. allthings.how says either answer works.\n- Run to the parking garage with Dre'Quan. Use the keys to find the car in the lit VIP bays; allthings.how says it's in bay VIP 01.\n- Escape in the Benefactor Schutzen, shake off the pursuers and drive to the Stockyard Speedshop to finish. allthings.how says Auto Drive is available.\n## Getting the sneakers\n- Buy them from the reseller upstairs, a man with a gold bag near the DJ, for $1,580. allthings.how, gtaboss and Magic Game World all give that price. Hold the button to accept; a quick tap can pick Haggle instead.\n- gtaboss and Alucare say you can also take a pair from the staff room or talk a couple in the store into handing theirs over. Magic Game World describes letting the reseller walk off after a failed haggle and making him drop the bag outside. We haven't seen these routes in every guide, so the purchase is the safe option.\n- Alucare says the staff room also holds a collectible card.\n## Tips\n- Make sure you have $1,580 in BuckMe before you set off if you plan to pay (allthings.how).\n- Without the shoes, gtaboss says the bouncer wants $250 and DWNPLY signs a coaster instead.\n- On the way out a man jumps on the bonnet. allthings.how says to keep your speed up or Jason gets hit through the windscreen. Shooting out the chasers' tyres helps (Alucare), and leaving the red search area loses them (gtaboss).\n## Rewards\n- No cash or items (gtaboss). Dre'Quan calls once the car is ready, which leads on to the music video mission Cooties (allthings.how).\n## Next\n- Guides disagree on what the game offers next. allthings.how points to the music video and Cooties; Alucare to Company Property; gtaboss to Destroy Synthetics Lab. Several Chapter 3 jobs are open at once at this point, so you can take them in the order you like.",
+      "unconfirmed": true,
+      "checklist": [
+        "Met Dre'Quan at the Jack of Hearts",
+        "Got the DWNPLY sneakers",
+        "Got past the bouncer",
+        "Took DWNPLY's keys",
+        "Found the car",
+        "Lost the pursuers",
+        "Delivered the car to Stockyard Speedshop"
+      ],
+      "sources": [
+        {
+          "name": "allthings.how: Ride or Die walkthrough",
+          "url": "https://allthings.how/gta-6-ride-or-die-walkthrough/"
+        },
+        {
+          "name": "gtaboss: Ride or Die walkthrough",
+          "url": "https://www.gtaboss.gg/gta-6/guides/gta-6-mission-ride-or-die"
+        },
+        {
+          "name": "Magic Game World: Ride or Die walkthrough",
+          "url": "https://www.magicgameworld.com/?p=151367"
+        },
+        {
+          "name": "Alucare: Ride or Die walkthrough",
+          "url": "https://www.alucare.fr/en/gta-6-soluce-mission-ride-or-die/"
+        },
+        {
+          "name": "VGC: Chapter 3 mission list",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-chapter-3-mission-list/"
+        },
+        {
+          "name": "allthings.how: Chapter 3 missions list",
+          "url": "https://allthings.how/gta-6-chapter-3-missions-list/"
         }
       ]
     }
