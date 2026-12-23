@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-22",
+  "edition": "2026-12-23",
   "articles": [
     {
       "slug": "gta-6-launch-day-guide",
@@ -4685,7 +4685,7 @@
           "Explosive charges for Hidden Charges (up to three)"
         ]
       ],
-      "body": "A three-part mission: a gunfight on foot, a takeoff, and a turret section on the back of a truck. The turret section matters most, because every crate you lose costs you a charge in the next mission.\n## How it starts\n- It opens up after Security Expert and appears as Meet Brian on the story list (VGC, PowerPyx).\n- Go to Skeeter's bar in Hamlet. allthings.how says you get in round the side of the building. Brian explains that he's doing Raul a favour and has set up a shipment of weapons with Pilot Pete, whom you met in Clear Skies.\n## Objectives\n- Follow Brian out and get into his pickup, then drive to the airfield south of Hamlet. allthings.how names it Southpoint Airfield and says there's a reset prompt if the truck gets stuck.\n- Wait for Pete to land, then carry the crates from the plane to the back of the truck one at a time.\n- Agents from the IAA arrive. Lucia and Brian drive off with the cargo, and you carry on as Jason. allthings.how says you start at four stars.\n- Follow Pete through the garage door into the hangar. VGC and PowerPyx both point out an assault rifle and health items on the far side of the entrance; take them before you fight.\n- Clear the agents, then follow Pete out the back, south along the road, over a roof and across the runway to a second hangar. If Pete dies or you leave him behind, the mission fails (VGC, allthings.how).\n- Jason boards the plane automatically. Taxi out, turn left onto the runway, go to full throttle and pull up early. VGC says hitting the police and IAA cars on the runway throws you off course, and failing to take off sends you back to the woods checkpoint.\n- Control switches to Lucia on the mounted machine gun in the back of Brian's truck. Stop the chasing cars before they ram you.\n- allthings.how says the truck heads for Raul's planning room afterwards, dropping Brian off on the way.\n- Back as Jason, the damaged plane can't reach an airport. Bring it down in the brightly coloured field to the right of the river. A rough landing still counts.\n## Keeping the cargo\n- The gun has unlimited ammo. Reload only when nothing is right behind the truck (VGC, PowerPyx).\n- Deal with the nearest car first, especially anything directly behind you. allthings.how suggests taking them one at a time.\n- VGC says shooting the drivers in Focus mode works better than shooting the engines: the car swerves off and can take others with it.\n- A Cargo Lost counter shows how you're doing (allthings.how).\n## Rewards\n- No cash is mentioned in any guide we checked. Your crates turn into explosive charges for Hidden Charges: VGC gives three for a clean run, two if you lose one crate and one if you lose two.\n- Keeping every crate also earns a Professional bonus on your criminal profile (VGC, PowerPyx).\n## Next\n- Guides disagree here because several heist jobs open at once. allthings.how points to the practice safe mission Safe Word; VGC and PowerPyx say Company Property and Cooties together lead to Hidden Charges. See our Hidden Charges walkthrough.",
+      "body": "A three-part mission: a gunfight on foot, a takeoff, and a turret section on the back of a truck. The turret section matters most, because every crate you lose costs you a charge in the next mission.\n## How it starts\n- It opens up after Security Expert and appears as Meet Brian on the story list (VGC, PowerPyx).\n- Go to Skeeter's bar in Hamlet. allthings.how says you get in round the side of the building. Brian explains that he's doing Raul a favour and has set up a shipment of weapons with Pilot Pete, whom you met in Clear Skies.\n## Objectives\n- Follow Brian out and get into his pickup, then drive to the airfield south of Hamlet. allthings.how names it Southpoint Airfield and says there's a reset prompt if the truck gets stuck.\n- Wait for Pete to land, then carry the crates from the plane to the back of the truck one at a time.\n- Agents from the IAA arrive. Lucia and Brian drive off with the cargo, and you carry on as Jason. allthings.how says you start at four stars.\n- Follow Pete through the garage door into the hangar. VGC and PowerPyx both point out an assault rifle and health items on the far side of the entrance; take them before you fight.\n- Clear the agents, then follow Pete out the back, south along the road, over a roof and across the runway to a second hangar. If Pete dies or you leave him behind, the mission fails (VGC, allthings.how).\n- Jason boards the plane automatically. Taxi out, turn left onto the runway, go to full throttle and pull up early. VGC says hitting the police and IAA cars on the runway throws you off course, and failing to take off sends you back to the woods checkpoint.\n- Control switches to Lucia on the mounted machine gun in the back of Brian's truck. Stop the chasing cars before they ram you.\n- allthings.how says the truck heads for Raul's planning room afterwards, dropping Brian off on the way.\n- Back as Jason, the damaged plane can't reach an airport. Bring it down in the brightly coloured field to the right of the river. A rough landing still counts.\n## Keeping the cargo\n- The gun has unlimited ammo. Reload only when nothing is right behind the truck (VGC, PowerPyx).\n- Deal with the nearest car first, especially anything directly behind you. allthings.how suggests taking them one at a time.\n- VGC says shooting the drivers in Focus mode works better than shooting the engines: the car swerves off and can take others with it.\n- A Cargo Lost counter shows how you're doing (allthings.how).\n## Rewards\n- No cash is mentioned in any guide we checked. Your crates turn into explosive charges for Hidden Charges: VGC gives three for a clean run, two if you lose one crate and one if you lose two.\n- Keeping every crate also earns a Professional bonus on your criminal profile (VGC, PowerPyx).\n## Next\n- Guides disagree here because several heist jobs open at once. allthings.how points to the practice safe mission Safe Word; VGC and PowerPyx say Company Property and Cooties together lead to Hidden Charges. Safe Word and The Missing Link also open once this job is done. See our Safe Word, The Missing Link and Hidden Charges walkthroughs.",
       "unconfirmed": true,
       "checklist": [
         "Met Brian at Skeeter's",
@@ -4709,7 +4709,8 @@
           "name": "allthings.how: Company Property walkthrough",
           "url": "https://allthings.how/gta-6-company-property-walkthrough/"
         }
-      ]
+      ],
+      "updated": "2026-12-23"
     },
     {
       "slug": "gta-6-mission-hidden-charges",
@@ -4749,7 +4750,7 @@
           "Extra time in the Cartel Heist for each charge"
         ]
       ],
-      "body": "A rooftop route-finding job with very little shooting, unless you get spotted on the last tower. Each charge you plant buys more time in the heist, so it's worth doing carefully.\n## How it starts\n- It appears as Prepping the Explosives once Company Property and Cooties are done, and Karim gets in touch (VGC, PowerPyx).\n- Go to Raul's planning room in Stockyard. Alucare says to use the intercom and head up to the office.\n## How many charges you get\n- This depends on how many crates you saved in Company Property. VGC: all of them gives three charges, one lost gives two, two lost gives one.\n## Objectives\n- Get in the van and drive to the garage in a downtown alley. Alucare places it beside the Vice City Courthouse. Park in the marked bay.\n- Choose whether to do it alone or with Lucia. VGC and PowerPyx both recommend teaming up: it's quicker, because you swap characters instead of running back to the van, and VGC says it helps your relationship with Lucia.\n- Plant the charges in the order below, then get clear of the police search to finish.\n## East tower (do this first)\n- It's right above the garage. Go to the building just west of it, which has a helipad on the map, and take the lift to the roof.\n- Climb the stairs towards the helipad, cross the walkway to the next roof and climb up to the tower. Interact with the equipment to plant the charge.\n- Alucare says to keep away from the Fleeca back door, which starts a search and doesn't lead to the roof, and that a toolbox by the ladder can hold a collectible card or other loot.\n## South tower\n- Switch to the other character. Go past the swimming pool to the lift and ride it to the roof; don't cause a scene in the lobby.\n- The ladder to the tower is on the far side of the roof from where you come out. Alucare says there's a box of parachutes nearby.\n## West tower (third charge only)\n- This one is on a closed building site, and the workers report you as soon as they see you. Get in quickly through the north side and take the lift on the left (VGC, PowerPyx). Alucare says sneaking through the main entrance is possible but hard, and that dashing for the lift costs a wanted star.\n- On the roof, go round the far side of the large grey tower, climb the ladder and plant the charge on the box.\n- PowerPyx suggests grabbing a parachute from the roof and jumping off to get away. If you're wanted, VGC says driving out of the city works; the mission ends once the police stop looking.\n## Tips\n- Alucare says a charge is gone for good if you die or get arrested while carrying it.\n- The guides describe the same towers but slightly different routes up each building. Follow the in-game markers if a door doesn't match.\n## Rewards\n- No cash. Each charge adds time before police can respond during the Cartel Heist; VGC says all three add almost 11 minutes.\n## Story notes (spoilers)\n!! During the briefing Jason and Lucia tell Raul about their trouble with Tomas and the hard drive, and PowerPyx says he promises to help once the bank job is done.\n## Next\n- The Cartel Heist itself, the robbery of Sinfrontera National Bank that ends Chapter 3, per Alucare. PowerPyx lists Bricked Up as its next guide, so other jobs may come first.",
+      "body": "A rooftop route-finding job with very little shooting, unless you get spotted on the last tower. Each charge you plant buys more time in the heist, so it's worth doing carefully.\n## How it starts\n- It appears as Prepping the Explosives once Company Property and Cooties are done, and Karim gets in touch (VGC, PowerPyx).\n- Go to Raul's planning room in Stockyard. Alucare says to use the intercom and head up to the office.\n## How many charges you get\n- This depends on how many crates you saved in Company Property. VGC: all of them gives three charges, one lost gives two, two lost gives one.\n## Objectives\n- Get in the van and drive to the garage in a downtown alley. Alucare places it beside the Vice City Courthouse. Park in the marked bay.\n- Choose whether to do it alone or with Lucia. VGC and PowerPyx both recommend teaming up: it's quicker, because you swap characters instead of running back to the van, and VGC says it helps your relationship with Lucia.\n- Plant the charges in the order below, then get clear of the police search to finish.\n## East tower (do this first)\n- It's right above the garage. Go to the building just west of it, which has a helipad on the map, and take the lift to the roof.\n- Climb the stairs towards the helipad, cross the walkway to the next roof and climb up to the tower. Interact with the equipment to plant the charge.\n- Alucare says to keep away from the Fleeca back door, which starts a search and doesn't lead to the roof, and that a toolbox by the ladder can hold a collectible card or other loot.\n## South tower\n- Switch to the other character. Go past the swimming pool to the lift and ride it to the roof; don't cause a scene in the lobby.\n- The ladder to the tower is on the far side of the roof from where you come out. Alucare says there's a box of parachutes nearby.\n## West tower (third charge only)\n- This one is on a closed building site, and the workers report you as soon as they see you. Get in quickly through the north side and take the lift on the left (VGC, PowerPyx). Alucare says sneaking through the main entrance is possible but hard, and that dashing for the lift costs a wanted star.\n- On the roof, go round the far side of the large grey tower, climb the ladder and plant the charge on the box.\n- PowerPyx suggests grabbing a parachute from the roof and jumping off to get away. If you're wanted, VGC says driving out of the city works; the mission ends once the police stop looking.\n## Tips\n- Alucare says a charge is gone for good if you die or get arrested while carrying it.\n- The guides describe the same towers but slightly different routes up each building. Follow the in-game markers if a door doesn't match.\n## Rewards\n- No cash. Each charge adds time before police can respond during the Cartel Heist; VGC says all three add almost 11 minutes.\n## Story notes (spoilers)\n!! During the briefing Jason and Lucia tell Raul about their trouble with Tomas and the hard drive, and PowerPyx says he promises to help once the bank job is done.\n## Next\n- Bricked Up, Boobie's pickup at Venture Apartments, then the Cartel Heist itself, the Sinfrontera National Bank robbery that ends Chapter 3. VGC and PowerPyx both place Bricked Up after this job. See our Bricked Up and Cartel Heist walkthroughs.",
       "unconfirmed": true,
       "checklist": [
         "Met Karim at the planning room",
@@ -4771,6 +4772,269 @@
         {
           "name": "Alucare: Hidden Charges walkthrough",
           "url": "https://www.alucare.fr/en/gta-6-soluce-mission-hidden-charges/"
+        }
+      ],
+      "updated": "2026-12-23"
+    },
+    {
+      "slug": "gta-6-mission-safe-word",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 54.3,
+      "date": "2026-12-23",
+      "title": "GTA 6 Safe Word walkthrough: stealing Gil's practice safe",
+      "dek": "Nicole needs a safe like the one in the bank vault to train on. Talk your way onto a film shoot at a Peacock Estates mansion, winch the safe out of a window and get it back to Felipe.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3 (Cartel Heist setup)"
+        ],
+        [
+          "Play as",
+          "Jason inside the house, Lucia at the truck"
+        ],
+        [
+          "Giver",
+          "Nicole, at Raul's compound in Stockyard"
+        ],
+        [
+          "Unlocks",
+          "After Company Property"
+        ],
+        [
+          "Target",
+          "Gil's mansion, Peacock Estates"
+        ],
+        [
+          "Reward",
+          "$1,500 and Gil's Kalinga .50 pistol variant"
+        ]
+      ],
+      "body": "A light, mostly comic job with a car chase at the end, followed by the safecracking practice that matters for the heist. Do the practice: it is the same minigame you will face in the bank vault.\n## How it starts\n- VGC, PowerPyx and Magic Game World all say it opens after Company Property. Go back to Raul's compound in Stockyard and speak to Nicole.\n- Guides list it alongside The Missing Link and Cooties, which open around the same time, so the order you play them in can vary.\n## Getting in\n- Take the big truck outside the compound and drive to Gil's mansion in Peacock Estates, in the south of Vice City.\n- VGC warns you to slow down at the barrier onto the island: crashing through it brings the police and interrupts the mission.\n- As Jason, crouch through the front gate and go round the right-hand side of the house. Gil's assistant takes you for one of the crew and leads you to a shoot in the back garden.\n## On the set\n- Work through the prompts: skim the pool, look at Samantha, put lotion on Sasha, then stage a fight with Rodney. Let him land some punches before you knock him out.\n- You are then asked whether you want to take part further. VGC and PowerPyx both suggest saying no, because saying yes annoys Lucia and costs relationship points.\n## Taking the safe\n- Head back into the house through the double doors and find Gil's office off the hall on the right.\n- The remote that reveals the safe is in the left-hand drawer of the desk. The safe is hidden behind a large picture.\n- Open the window, hook the truck's winch to the safe, then switch to Lucia and pull it out. Jason jumps out after it.\n## The getaway\n- Drive to Felipe's garage with the safe swinging behind the truck. You can swing it into chasing cars to knock them away.\n- Leave plenty of room when turning, and steer clear of cyclists and the gravestones on the cemetery stretch. PowerPyx says hitting them pushes your criminal profile towards Psycho.\n## Safe practice\n- Back at Raul's compound, Nicole runs you through three stages: drilling, guiding a camera cable through the lock, and hooking the mechanism while she works the dial.\n- Drilling: hold the right-hand gauge steady and nudge the left one in small steps. Ease off before the drill light turns red.\n- Cable: don't let it touch the walls. Follow it to the gold ring and use the hook prompt there.\n- Practice is unlimited. Guides covering the heist (KeenGamer, esports.gg, FandomWire) say you should keep going until Nicole calls it a perfect run, because that feeds into the best result in the Cartel Heist.\n- PowerPyx says you can skip the practice for now, but if you haven't done it by the end of Chapter 3 you lose the pistol reward.\n## Rewards\n- $1,500 and Gil's Kalinga .50, a pistol variant, both taken from the safe once you finish the practice (VGC, PowerPyx, Magic Game World).\n## Next\n- The Missing Link, Cooties and Hidden Charges, then the Cartel Heist. PowerPyx lists The Missing Link next; Alucare plays them the other way round.",
+      "checklist": [
+        "Talked to Nicole at Raul's compound",
+        "Got onto the film set",
+        "Found the remote in Gil's office",
+        "Winched the safe out",
+        "Delivered the safe to Felipe",
+        "Got a perfect run on the practice safe"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Safe Word walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-safe-word-mission-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Safe Word walkthrough",
+          "url": "https://powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough"
+        },
+        {
+          "name": "Magic Game World: Safe Word walkthrough",
+          "url": "https://www.magicgameworld.com/?p=151090"
+        },
+        {
+          "name": "FandomWire: how to save Nicole in the Cartel Heist",
+          "url": "https://fandomwire.com/gta-6-how-to-save-nicole-park-during-the-cartel-heist-in-chapter-3/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-the-missing-link",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 54.6,
+      "date": "2026-12-23",
+      "title": "GTA 6 The Missing Link walkthrough: Monty, the warehouse and the gator pool",
+      "dek": "Lucia and Andrea go after a cartel man who knows the bank's secrets. Get him out of a hostile warehouse, then help Raul question him without letting him drop.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3 (Cartel Heist setup)"
+        ],
+        [
+          "Play as",
+          "Lucia, then Jason"
+        ],
+        [
+          "Giver",
+          "Andrea"
+        ],
+        [
+          "Start",
+          "Sloppy Molly's, Watson Bay (Lucia alone)"
+        ],
+        [
+          "Unlocks",
+          "After Company Property"
+        ],
+        [
+          "Reward",
+          "No cash; Monty's pistol variant (missable)"
+        ]
+      ],
+      "body": "A short undercover scene, a big indoor gunfight, a drive and a tense interrogation. How you handle the interrogation matters for the Cartel Heist, so take your time with it.\n## How it starts\n- It opens after Company Property (VGC, PowerPyx). Go to Sloppy Molly's in Watson Bay as Lucia, on your own. Andrea is waiting on the terrace.\n## The meeting\n- Lucia changes and follows Andrea to a gathering in a warehouse across the street. You don't have to join in with anything while you wait.\n- When Andrea gets word from her contact, head to the door guarded by the bouncer in the white suit, then follow her to a back room to meet Monty.\n- Monty wants pictures. Any poses will do and there is no time limit. Once the photos are done, knock him out with your fists.\n## Monty's pistol (missable)\n- After the knockout, beat the first enemy that comes at you, then turn back into the photo room. A pistol lies on the floor next to Monty (VGC, PowerPyx, Alucare).\n- VGC says you can't get it once you've moved on; PowerPyx says it can be picked up later. Grab it straight away to be safe. Guides give its name as either the 1992 or the 1922 pistol.\n## Fighting out\n- Clear a way for Andrea through the building and the large main hall. Stay in cover and watch the doorways; more gunmen arrive through the garage on the right.\n- Alucare says shotguns work well in these tight rooms and that you can pick one up during the fight.\n- Put Monty in the boot of the car and follow the route. You'll be chased, but VGC and PowerPyx say the pursuers fall away once you're out of Hamlet. Partway through the drive the game switches you to Jason.\n## The interrogation\n- As Jason, take Monty out of the boot and march him round to the back garden at gunpoint. Knock him down when Raul tells you.\n- Use the loader to hold Monty over a pool full of alligators while Raul asks the questions. Lower and raise him only when told, and wait for each answer.\n- Never lower him all the way into the water: he dies, you lose the intel and you miss the Professional bonus. Alucare says Raul gets three pieces of information out of him.\n- Heist guides (KeenGamer, FandomWire, esports.gg) say getting everything from Monty is one of the conditions for the best Cartel Heist outcome.\n## The last choice\n- When Raul is done, you choose whether to set Monty down on dry ground or drop him in the pool. Either finishes the mission; VGC says only keeping him alive earns the Professional bonus.\n## Rewards\n- No cash payout. The pistol variant is the main prize.\n## Story notes (spoilers)\n!! Monty has been drugging his guests, and the photo shoot goes wrong when Andrea collapses, which is how the fight starts.\n!! At the end, Karim tells the crew whether they got everything they needed about the bank.\n## Next\n- Cooties, Hidden Charges and the rest of the heist setup, then Bricked Up and the Cartel Heist. Guides list these jobs in different orders because several are open at once.",
+      "unconfirmed": true,
+      "checklist": [
+        "Met Andrea at Sloppy Molly's",
+        "Took Monty's photos",
+        "Picked up Monty's pistol",
+        "Got Monty into the car",
+        "Got all three answers without drowning him"
+      ],
+      "sources": [
+        {
+          "name": "VGC: The Missing Link walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: The Missing Link walkthrough",
+          "url": "https://powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough"
+        },
+        {
+          "name": "Alucare: The Missing Link walkthrough",
+          "url": "https://www.alucare.fr/en/gta-6-soluce-mission-the-missing-link/"
+        },
+        {
+          "name": "KeenGamer: Cartel Heist walkthrough",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-bricked-up",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 56,
+      "date": "2026-12-23",
+      "title": "GTA 6 Bricked Up walkthrough: the Venture Apartments pickup and Boobie's bag",
+      "dek": "Boobie sends Jason and Lucia to collect what the San4San crew owes him in Rockridge. It goes badly. Grab the red bag, fight your way down and get out through a window.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3"
+        ],
+        [
+          "Play as",
+          "Jason or Lucia, switching during the escape"
+        ],
+        [
+          "Giver",
+          "Boobie"
+        ],
+        [
+          "Start",
+          "The Bayside apartment, Vice City"
+        ],
+        [
+          "Unlocks",
+          "After Hidden Charges and the other Chapter 3 setup jobs"
+        ],
+        [
+          "Location",
+          "Venture Apartments, Rockridge"
+        ],
+        [
+          "Reward",
+          "$3,500 if you bring back the red bag"
+        ]
+      ],
+      "body": "One of the last jobs before the Cartel Heist: a pickup that turns into a floor-by-floor shootout and a police chase. The only thing that decides your pay is a bag you can easily walk past in the first room.\n## How it starts\n- VGC and PowerPyx say Boobie gets in touch once Hidden Charges is done and asks you to come back to the Bayside apartment. PowerPyx says the other remaining Chapter 3 jobs need to be finished too.\n- Alucare says Raul texts shortly after this mission to say the heist is on, so expect the Cartel Heist next.\n## Before you go\n- Alucare suggests buying a bulletproof vest at Ammu-Nation. Long guns get taken off you at the door, so put them away before you go in; Alucare says you can collect them afterwards from the weapons locker.\n## Getting there\n- Drive to Venture Apartments in Rockridge. Park outside the red zone on the map: PowerPyx says a car left out front gets impounded during the mission.\n- VGC suggests leaving a getaway car in the car park behind the block.\n## Finding Raymond\n- Talk to the group outside, then ask the man by the lift in the lobby for Raymond. Follow him upstairs to the red door with the viewing slot and knock. A cutscene plays and the building turns on you.\n## The red bag\n- In the first room, pick up the red bag near the end of the table before you leave (VGC, PowerPyx, Alucare). It holds Boobie's goods, and it's what the $3,500 and PowerPyx's Professional bonus depend on.\n## Fighting down\n- You start with pistols only. Take rifles and shotguns from fallen officers, since most wear armour. VGC suggests Focus for headshots.\n- The third floor is unlit. Police guns have a torch on the front, which helps, and Alucare says the mini-map shows which doors along the corridor open.\n- Use the stairs at the end of the hall or the lift. If the lift stops between floors, press the button shown to force the doors.\n- Alucare says petting the pit bull in the common area gives a quick Focus top-up, and that Raymond can help on the lower floors if he's still alive.\n## Out the window\n- On the second floor, Raymond points you to the flat on his left. Help Lucia out of the window.\n- As Lucia, run to the car park on the south side, take a vehicle and pull up under the window to collect Jason.\n- Alucare describes an optional alternative: go to the roof, wait for a police helicopter to land and take it, shooting the pilot with Focus before he can lift off. We haven't seen this in a second guide.\n## Losing the police\n- A helicopter joins the chase almost at once, so this takes a while. Get well away from the building, watch for roadblocks and head for the motorway; VGC says the police are slower to set up there.\n- Once you're clear, drive to the Jack of Hearts and meet Boobie, who is waiting in his car out front.\n## Choices\n- No story choices, but Alucare notes that leaving your partner behind during the escape hurts your relationship, how violent you are shapes your criminal profile, and shooting San4San members makes them hostile.\n## Rewards\n- $3,500 if you brought the red bag out (VGC, PowerPyx, Alucare). Without it you lose that payment.\n## Story notes (spoilers)\n!! The pickup is interrupted by a police raid led by Captain Mendez, and the officers are there to kill rather than arrest.\n!! Afterwards Jason and Lucia agree they need to get out of Boobie's apartment as soon as they can.\n## Next\n- The Cartel Heist, the Sinfrontera National Bank job that ends Chapter 3.",
+      "unconfirmed": true,
+      "checklist": [
+        "Parked outside the red zone",
+        "Found Raymond",
+        "Picked up the red bag",
+        "Got Jason out through the window",
+        "Lost the police",
+        "Met Boobie at the Jack of Hearts"
+      ],
+      "sources": [
+        {
+          "name": "VGC: Bricked Up walkthrough",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-bricked-up-walkthrough/"
+        },
+        {
+          "name": "PowerPyx: Bricked Up walkthrough",
+          "url": "https://www.powerpyx.com/?p=369817"
+        },
+        {
+          "name": "Alucare: Bricked Up walkthrough",
+          "url": "https://www.alucare.fr/en/gta-6-soluce-mission-bricked-up/"
+        }
+      ]
+    },
+    {
+      "slug": "gta-6-mission-the-cartel-heist",
+      "section": "crime-beat",
+      "kind": "mission",
+      "order": 57,
+      "date": "2026-12-23",
+      "title": "GTA 6 The Cartel Heist walkthrough: robbing Sinfrontera National Bank",
+      "dek": "The Chapter 3 finale. Every setup job feeds into this one: here is how the robbery plays out, what a perfect run takes, and what happens if it goes wrong.",
+      "facts": [
+        [
+          "Mission",
+          "Chapter 3 finale"
+        ],
+        [
+          "Play as",
+          "Jason and Lucia (the game switches between them)"
+        ],
+        [
+          "Giver",
+          "Raul, planning room in Stockyard"
+        ],
+        [
+          "Unlocks",
+          "After Hidden Charges, Bricked Up and the other Chapter 3 jobs"
+        ],
+        [
+          "Target",
+          "Sinfrontera National Bank, downtown Vice City"
+        ],
+        [
+          "Crew",
+          "Raul, Andrea, Karim, Nicole, Felipe"
+        ],
+        [
+          "Reward",
+          "Reported $100,000 to $150,000 depending on outcome; Break the Bank trophy"
+        ]
+      ],
+      "body": "The biggest job so far, and one with two quite different endings. Guides agree that the setup missions decide how much time you get and whether a clean escape is possible.\n## Before you start\n- PowerPyx says Hidden Charges and every other Chapter 3 main mission must be done first. Start it from Raul's planning room in Stockyard.\n- KeenGamer calls it a point of no return and story missions can't be replayed, so make a manual save first.\n- Stock up on ammo, armour and health items beforehand; there's no shopping once it starts. All Things How notes your outfits are upstairs if you want to change after the briefing.\n## What the setup jobs change\n- Company Property: each crate you kept becomes one cell tower charge (KeenGamer, FandomWire).\n- Hidden Charges: every tower you blow adds time before police can respond. With all three, PowerPyx, KeenGamer and esports.gg put the clock at just under 11 minutes.\n- The Missing Link: getting all the information from Monty without drowning him (KeenGamer, FandomWire, esports.gg).\n- Safe Word: practising until Nicole calls it a perfect run (KeenGamer, FandomWire, esports.gg).\n- Those three heist guides say all four need to be done in full for the perfect outcome described below.\n## Setting off\n- Get in the car, drive to the spot overlooking the cell towers, park and detonate. The countdown starts.\n- Drive to the bank. esports.gg says how quickly you arrive doesn't matter.\n## The lobby (Jason)\n- Wait for Karim's signal, then knock out the marked guard.\n- Herd the staff and customers into the middle of the room. Karim calls out anyone making for the door; deal with them first. FandomWire also flags someone going for the alarm and a teller hiding under her desk.\n- If someone draws on you, shoot the gun out of their hand rather than killing them: PowerPyx and KeenGamer say this keeps your Professional rating.\n## Upstairs and the roof\n- As Lucia, take the lift with Raul and Nicole, deal with the guard Lex and wait for the Alarm Disabled message before knocking him out (KeenGamer, esports.gg).\n- Handle the La Polilla Negra security, then the game sends Jason up to clear the roof and secure the backup terminal. FandomWire says do this quickly.\n## The vault (Lucia)\n- This is the Safe Word minigame for real. Set both drill gauges, then guide the cable to the gold hook and hold the mechanism while Nicole opens the door.\n- Listen for a chime at the end of the cable section. KeenGamer, esports.gg and FandomWire all say a clean run leaves you 55 seconds in the vault, against roughly half a minute on a flawed one. If you don't hear it, they suggest reloading.\n- The vault holds ten stacks reported at $1,000,000 each. Grab the middle ones first. KeenGamer says the $10 million is the crew's haul, not Jason and Lucia's cut.\n## The perfect run\n- Get all ten stacks out to Felipe's armoured truck before time runs out and the crew drives away with no police fight. PowerPyx confirms a perfect vault can let you escape on the security truck and end the mission there.\n## If it goes wrong\n- Miss stacks or run short of time and the mission becomes a long escape instead (All Things How, PowerPyx):\n- Hold off the police and SWAT from the upper floor, regroup with Raul, then search the SWAT truck at the front for smoke grenades and a launcher. PowerPyx says the launcher has unlimited ammo.\n- Get Lucia onto the bus. As Jason, help Nicole, find the way down to the basement delivery bay and steal the Brigade armoured truck.\n- Back on the bus, fight off police cars and drive back the helicopter. Then, as Jason, catch the bus, pull alongside and jump across, and escape on the freeway.\n- Swap from the shotgun to a rifle or SMG for distant targets, and listen to Raul calling out which side cars are coming from.\n## Rewards\n- Everyone agrees on the bronze trophy Break the Bank, which you get either way.\n- Cash figures vary between guides and haven't been settled: PowerPyx reports $120,000; KeenGamer and FandomWire say $150,000 for a perfect run, and FandomWire says $100,000 otherwise. Part of the money reportedly arrives later as an advance through BuckMe.\n## Story notes (spoilers)\n!! Nicole is shot during the messy escape and doesn't survive it. KeenGamer, FandomWire and esports.gg say a perfect run is the only way to keep her alive, as she leaves in Felipe's truck.\n!! In the failed version, All Things How says the crew finishes on foot through a tunnel, and a few days later Raul calls the job a bust and hands out a small advance.\n!! KeenGamer says Raul then moves the crew into a suite at the Y Hotel.\n## Next\n- Ocean Beach, the opening mission of Chapter 4 (PowerPyx, KeenGamer, eGamers). You can stay in free roam first.",
+      "unconfirmed": true,
+      "checklist": [
+        "Made a manual save",
+        "Blew the cell towers",
+        "Controlled the lobby without killing anyone",
+        "Heard the chime in the vault",
+        "Loaded all ten stacks",
+        "Got away in Felipe's truck"
+      ],
+      "sources": [
+        {
+          "name": "PowerPyx: The Cartel Heist walkthrough",
+          "url": "https://www.powerpyx.com/?p=369819"
+        },
+        {
+          "name": "KeenGamer: Cartel Heist walkthrough and perfect heist",
+          "url": "https://www.keengamer.com/articles/guides/gta-6-cartel-heist-walkthrough-how-to-get-the-perfect-heist-and-save-nicole/"
+        },
+        {
+          "name": "All Things How: The Cartel Heist walkthrough",
+          "url": "https://allthings.how/gta-6-cartel-heist-walkthrough/"
+        },
+        {
+          "name": "esports.gg: how to save Nicole in the bank heist",
+          "url": "https://esports.gg/guides/grand-theft-auto-6/save-nicole-bank-heist/"
+        },
+        {
+          "name": "FandomWire: how to save Nicole in the Cartel Heist",
+          "url": "https://fandomwire.com/gta-6-how-to-save-nicole-park-during-the-cartel-heist-in-chapter-3/"
+        },
+        {
+          "name": "eGamers: Cartel Heist guide",
+          "url": "https://egamers.io/gta-6-cartel-heist-guide-every-prep-mission-the-120000-reward-and-how-the-bank-job-plays-out/"
         }
       ]
     }
